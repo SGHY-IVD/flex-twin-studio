@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flex-twin-studio.local/schemas/asset-manifest.schema.json",
+  "title": "FLEX Twin Studio Asset Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "assets"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "assets": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/asset" }
+    }
+  },
+  "$defs": {
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "label", "profile", "fallback"],
+      "properties": {
+        "key": { "type": "string", "pattern": "^[a-z0-9]+(?:[._-][a-z0-9]+)*$" },
+        "label": { "type": "string", "minLength": 1 },
+        "profile": { "enum": ["semantic-device", "generated-labware", "generic-model", "fallback-only"] },
+        "uri": { "type": "string", "pattern": "^models/[a-z0-9_./-]+\\.glb$" },
+        "rootNodeName": { "type": "string", "pattern": "^[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)*$" },
+        "requiredNodes": { "type": "array", "items": { "type": "string" } },
+        "requiredMaterials": { "type": "array", "items": { "type": "string", "pattern": "^MAT_[A-Z0-9_]+$" } },
+        "fallback": { "$ref": "#/$defs/fallback" }
+      },
+      "allOf": [
+        { "if": { "properties": { "profile": { "const": "semantic-device" } } }, "then": { "required": ["uri", "rootNodeName"] } }
+      ]
+    },
+    "fallback": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "color"],
+      "properties": {
+        "kind": { "enum": ["box", "cylinder", "cone"] },
+        "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+      }
+    }
+  }
+}
+

@@ -1,0 +1,91 @@
+import type { AssetDefinition } from '../../kernel'
+
+const OPENTRONS_GLTF_TO_RENDER_MM = {
+  rotation: { x: 90, y: 0, z: 0, order: 'XYZ' as const },
+  scale: { x: 1000, y: 1000, z: 1000 },
+}
+
+export const FLEX_LABWARE_MODEL_LOAD_NAMES = [
+  'biorad_384_wellplate_50ul',
+  'biorad_96_wellplate_200ul_pcr',
+  'corning_12_wellplate_6.9ml_flat',
+  'corning_24_wellplate_3.4ml_flat',
+  'corning_384_wellplate_112ul_flat',
+  'corning_48_wellplate_1.6ml_flat',
+  'corning_6_wellplate_16.8ml_flat',
+  'corning_96_wellplate_360ul_flat',
+  'corning_falcon_384_wellplate_130ul_flat',
+  'eppendorf_96_tiprack_1000ul_eptips',
+  'eppendorf_96_tiprack_10ul_eptips',
+  'eppendorf_96_wellplate_1000ul',
+  'eppendorf_96_wellplate_150ul',
+  'eppendorf_96_wellplate_500ul',
+  'geb_96_tiprack_1000ul',
+  'geb_96_tiprack_10ul',
+  'greiner_96_wellplate_340ul_chimney',
+  'nest_1_reservoir_195ml',
+  'nest_1_reservoir_290ml',
+  'nest_12_reservoir_15ml',
+  'nest_12_reservoir_22ml',
+  'nest_24_wellplate_10.4ml',
+  'nest_8_reservoir_22ml',
+  'nest_96_wellplate_100ul_pcr_full_skirt',
+  'nest_96_wellplate_200ul_flat',
+  'nest_96_wellplate_2ml_deep',
+  'opentrons_10_tuberack_falcon_4x50ml_6x15ml_conical',
+  'opentrons_10_tuberack_nest_4x50ml_6x15ml_conical',
+  'opentrons_15_tuberack_falcon_15ml_conical',
+  'opentrons_15_tuberack_nest_15ml_conical',
+  'opentrons_24_tuberack_eppendorf_1.5ml_safelock_snapcap',
+  'opentrons_24_tuberack_eppendorf_2ml_safelock_snapcap',
+  'opentrons_24_tuberack_nest_0.5ml_screwcap',
+  'opentrons_24_tuberack_nest_1.5ml_snapcap',
+  'opentrons_24_tuberack_nest_2ml_snapcap',
+  'opentrons_6_tuberack_falcon_50ml_conical',
+  'opentrons_6_tuberack_nest_50ml_conical',
+  'opentrons_96_deep_well_adapter',
+  'opentrons_96_deep_well_adapter_nest_wellplate_2ml_deep',
+  'opentrons_96_filtertiprack_1000ul',
+  'opentrons_96_filtertiprack_10ul',
+  'opentrons_96_filtertiprack_200ul',
+  'opentrons_96_filtertiprack_20ul',
+  'opentrons_96_flat_bottom_adapter',
+  'opentrons_96_pcr_adapter',
+  'opentrons_96_tiprack_1000ul',
+  'opentrons_96_tiprack_10ul',
+  'opentrons_96_tiprack_20ul',
+  'opentrons_96_tiprack_300ul',
+  'opentrons_flex_96_filtertiprack_1000ul',
+  'opentrons_flex_96_filtertiprack_200ul',
+  'opentrons_flex_96_filtertiprack_20ul',
+  'opentrons_flex_96_filtertiprack_50ul',
+  'opentrons_flex_96_tiprack_1000ul',
+  'opentrons_flex_96_tiprack_200ul',
+  'opentrons_flex_96_tiprack_20ul',
+  'opentrons_flex_96_tiprack_50ul',
+  'opentrons_flex_96_tiprack_adapter',
+  'opentrons_tough_1_reservoir_300ml',
+  'opentrons_tough_12_reservoir_22ml',
+  'opentrons_tough_4_reservoir_72ml',
+  'tipone_96_tiprack_200ul',
+  'usascientific_12_reservoir_22ml',
+  'usascientific_96_wellplate_2.4ml_deep',
+] as const
+
+export function getFlexLabwareAssetKey(loadName: string): string | undefined {
+  return FLEX_LABWARE_MODEL_LOAD_NAMES.includes(loadName as typeof FLEX_LABWARE_MODEL_LOAD_NAMES[number])
+    ? `official.labware.model.${loadName}`
+    : undefined
+}
+
+export const FLEX_LABWARE_MODEL_ASSETS: readonly AssetDefinition[] = FLEX_LABWARE_MODEL_LOAD_NAMES.map(loadName => ({
+  key: `official.labware.model.${loadName}`,
+  label: `Labware model ${loadName}`,
+  uri: `models/labware/${loadName}.glb`,
+  transform: OPENTRONS_GLTF_TO_RENDER_MM,
+  fallback: {
+    kind: 'box',
+    size: { x: 127.76, y: 85.48, z: 24 },
+    color: '#14b8a6',
+  },
+}))

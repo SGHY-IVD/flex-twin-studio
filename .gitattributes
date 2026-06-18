@@ -1,0 +1,13 @@
+* text=auto eol=lf
+
+*.glb binary
+*.blend binary
+*.hdr binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.exe binary
+*.dll binary
+*.asar binary

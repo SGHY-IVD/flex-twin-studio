@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flex-twin-studio.local/schemas/action-sequence.schema.json",
+  "title": "FLEX Twin Studio Action Sequence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "label", "source", "actions"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string" },
+    "label": { "type": "string" },
+    "source": { "$ref": "#/$defs/source" },
+    "actions": { "type": "array", "items": { "$ref": "#/$defs/action" } },
+    "metadata": { "type": "object", "additionalProperties": true }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind"],
+      "properties": {
+        "kind": { "enum": ["manual", "demo", "official-protocol-analysis", "screen", "system"] },
+        "sourceId": { "type": "string" },
+        "adapterId": { "type": "string" },
+        "metadata": { "type": "object", "additionalProperties": true }
+      }
+    },
+    "action": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "payload"],
+      "properties": {
+        "id": { "type": "string" },
+        "kind": { "type": "string" },
+        "label": { "type": "string" },
+        "payload": { "type": "object", "additionalProperties": true },
+        "timing": { "$ref": "#/$defs/timing" },
+        "presentation": { "type": "object", "additionalProperties": true }
+      }
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "durationSeconds": { "type": "number", "minimum": 0 },
+        "easing": { "enum": ["linear", "ease-in", "ease-out", "ease-in-out"] },
+        "blocking": { "type": "boolean" }
+      }
+    }
+  }
+}
+

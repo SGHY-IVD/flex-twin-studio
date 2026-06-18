@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flex-twin-studio.local/schemas/interaction-surface.schema.json",
+  "title": "FLEX Twin Studio Interaction Surface Map",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "surfaces"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string" },
+    "surfaces": { "type": "array", "items": { "$ref": "#/$defs/surface" } }
+  },
+  "$defs": {
+    "surface": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "target", "role"],
+      "properties": {
+        "id": { "type": "string" },
+        "label": { "type": "string" },
+        "target": { "$ref": "#/$defs/target" },
+        "role": { "enum": ["screen", "button", "handle", "latch", "indicator", "grip-pad", "well", "placement-zone", "state-display", "visual", "unknown"] },
+        "interactionTargetKind": { "enum": ["entity", "anchor", "well", "screen-region", "command", "empty"] },
+        "defaultCommandId": { "type": "string" },
+        "hudTemplateId": { "type": "string" }
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "entityTypeId": { "type": "string" },
+        "assetKey": { "type": "string" },
+        "meshName": { "type": "string" },
+        "materialName": { "type": "string", "pattern": "^MAT_[A-Z0-9_]+$" },
+        "regionId": { "type": "string" }
+      }
+    }
+  }
+}
+

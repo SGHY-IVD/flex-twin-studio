@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "id": "flex.material-archetypes",
+  "label": "FLEX Material Archetypes",
+  "description": "Project-owned semantic material slots for FLEX Twin Studio asset templates. Official Opentrons data does not define materials; these slots define the visual and interaction projection layer.",
+  "archetypes": [
+    {
+      "id": "labware",
+      "label": "Generic labware",
+      "appliesTo": ["labware", "wellplate", "reservoir", "tuberack"],
+      "slots": [
+        "MAT_LABWARE_BODY",
+        "MAT_LABWARE_BODY_REFERENCE",
+        "MAT_LABWARE_ACCENT",
+        "MAT_LABWARE_SKIRT",
+        "MAT_LABWARE_RIM",
+        "MAT_LABWARE_FOOT",
+        "MAT_LABWARE_LABEL",
+        "MAT_LABWARE_WELL_SURFACE",
+        "MAT_LABWARE_SEAL",
+        "MAT_LABWARE_LIQUID_VISIBLE",
+        "MAT_INTERACTIVE_LABWARE_BODY",
+        "MAT_INTERACTIVE_WELL_SURFACE",
+        "MAT_DEBUG_WELL_ANCHOR",
+        "MAT_DEBUG_A1_MARKER"
+      ]
+    },
+    {
+      "id": "tiprack",
+      "label": "Tip rack and tips",
+      "appliesTo": ["tiprack"],
+      "slots": [
+        "MAT_TIPRACK_BODY",
+        "MAT_TIPRACK_TOP",
+        "MAT_TIPRACK_BASE_BLACK",
+        "MAT_TIPRACK_LABEL",
+        "MAT_TIPRACK_WELL_SURFACE",
+        "MAT_TIP_1000UL_BLUE",
+        "MAT_TIP_200UL_YELLOW",
+        "MAT_TIP_50UL_WHITE",
+        "MAT_TIP_20UL_GREEN",
+        "MAT_TIP_FILTER",
+        "MAT_INTERACTIVE_TIPRACK_BODY",
+        "MAT_INTERACTIVE_TIP_POSITION",
+        "MAT_DEBUG_WELL_ANCHOR",
+        "MAT_DEBUG_A1_MARKER"
+      ]
+    },
+    {
+      "id": "adapter",
+      "label": "Labware adapter",
+      "appliesTo": ["adapter"],
+      "slots": [
+        "MAT_ADAPTER_BODY",
+        "MAT_ADAPTER_ACCENT",
+        "MAT_ADAPTER_METAL_INSERT",
+        "MAT_ADAPTER_ALIGNMENT_MARK",
+        "MAT_ADAPTER_LABEL",
+        "MAT_INTERACTIVE_ADAPTER_BODY",
+        "MAT_INTERACTIVE_PLACEMENT_SURFACE",
+        "MAT_DEBUG_ANCHOR"
+      ]
+    },
+    {
+      "id": "lid",
+      "label": "Labware lid",
+      "appliesTo": ["lid"],
+      "slots": [
+        "MAT_LID_BODY",
+        "MAT_LID_CLEAR_PLASTIC",
+        "MAT_LID_FROSTED_PLASTIC",
+        "MAT_LID_LABEL",
+        "MAT_INTERACTIVE_LID_BODY",
+        "MAT_INTERACTIVE_LID_HANDLE"
+      ]
+    },
+    {
+      "id": "module",
+      "label": "Deck module",
+      "appliesTo": ["module", "heater-shaker", "temperature", "magnetic", "thermocycler", "absorbance-reader", "stacker", "vacuum"],
+      "slots": [
+        "MAT_MODULE_BODY",
+        "MAT_MODULE_ACCENT",
+        "MAT_MODULE_TOP_PLATE",
+        "MAT_MODULE_DECK_INTERFACE",
+        "MAT_MODULE_METAL_PLATE",
+        "MAT_MODULE_HEATED_SURFACE",
+        "MAT_MODULE_MAGNET_SURFACE",
+        "MAT_MODULE_SHAKER_PAD",
+        "MAT_MODULE_LID",
+        "MAT_MODULE_SCREEN",
+        "MAT_MODULE_LABEL",
+        "MAT_INTERACTIVE_MODULE_BODY",
+        "MAT_INTERACTIVE_MODULE_LID",
+        "MAT_INTERACTIVE_MODULE_HANDLE",
+        "MAT_INTERACTIVE_BUTTON_START",
+        "MAT_STATE_LED",
+        "MAT_STATE_SCREEN_CONTENT",
+        "MAT_DEBUG_MODULE_BOUNDS"
+      ]
+    },
+    {
+      "id": "deck-fixture",
+      "label": "Deck fixture and replacement tile",
+      "appliesTo": ["deck", "fixture", "cutout-fixture", "staging-area", "trash"],
+      "slots": [
+        "MAT_FIXTURE_BODY",
+        "MAT_FIXTURE_DECK_TILE",
+        "MAT_FIXTURE_RAIL",
+        "MAT_FIXTURE_TRASH",
+        "MAT_FIXTURE_STAGING_AREA",
+        "MAT_FIXTURE_LABEL",
+        "MAT_INTERACTIVE_PLACEMENT_ZONE",
+        "MAT_INTERACTIVE_FIXTURE_HANDLE",
+        "MAT_DEBUG_ANCHOR"
+      ]
+    },
+    {
+      "id": "robot",
+      "label": "Robot body and gantry",
+      "appliesTo": ["robot", "body", "gantry", "carriage"],
+      "slots": [
+        "MAT_BODY_WHITE",
+        "MAT_BODY_BLACK_PLASTIC",
+        "MAT_BODY_PAINTED_METAL",
+        "MAT_FRAME_DARK_METAL",
+        "MAT_RAIL_BRUSHED_METAL",
+        "MAT_RUBBER_FOOT",
+        "MAT_SCREEN_GLASS",
+        "MAT_LED_DIFFUSER",
+        "MAT_LABEL_INFO",
+        "MAT_INTERACTIVE_SCREEN",
+        "MAT_INTERACTIVE_BUTTON_POWER",
+        "MAT_INTERACTIVE_DOOR_HANDLE",
+        "MAT_STATE_LED",
+        "MAT_STATE_SCREEN_CONTENT"
+      ]
+    },
+    {
+      "id": "pipette",
+      "label": "Pipette tool",
+      "appliesTo": ["pipette", "single-channel", "eight-channel", "96-channel"],
+      "slots": [
+        "MAT_PIPETTE_BODY",
+        "MAT_PIPETTE_ACCENT",
+        "MAT_PIPETTE_LABEL",
+        "MAT_PIPETTE_NOZZLE",
+        "MAT_PIPETTE_METAL_SHAFT",
+        "MAT_PIPETTE_MOUNT_INTERFACE",
+        "MAT_INTERACTIVE_PIPETTE_BODY",
+        "MAT_INTERACTIVE_EJECTOR",
+        "MAT_STATE_LED",
+        "MAT_DEBUG_NOZZLE_A1"
+      ]
+    },
+    {
+      "id": "gripper",
+      "label": "Flex gripper tool",
+      "appliesTo": ["gripper"],
+      "slots": [
+        "MAT_GRIPPER_BODY",
+        "MAT_GRIPPER_JAW",
+        "MAT_GRIPPER_GRIP_PAD",
+        "MAT_GRIPPER_MOUNT_INTERFACE",
+        "MAT_GRIPPER_SENSOR",
+        "MAT_INTERACTIVE_GRIPPER_BODY",
+        "MAT_INTERACTIVE_GRIPPER_JAW_PAD",
+        "MAT_STATE_LED",
+        "MAT_DEBUG_GRIPPER_JAW_CENTER"
+      ]
+    }
+  ]
+}
+

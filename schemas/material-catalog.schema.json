@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flex-twin-studio.local/schemas/material-catalog.schema.json",
+  "title": "FLEX Twin Studio Material Catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "label", "tokens", "bindings"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string" },
+    "label": { "type": "string" },
+    "tokens": { "type": "array", "items": { "$ref": "#/$defs/token" } },
+    "bindings": { "type": "array", "items": { "$ref": "#/$defs/binding" } }
+  },
+  "$defs": {
+    "token": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "family", "semanticKind", "appearance"],
+      "properties": {
+        "id": { "type": "string" },
+        "label": { "type": "string" },
+        "family": { "enum": ["paint", "plastic", "rubber", "metal", "glass", "emissive", "liquid", "ceramic", "label", "interaction-overlay", "debug", "unknown"] },
+        "semanticKind": { "enum": ["visual", "interactive-surface", "state-surface", "render-only"] },
+        "surfaceRole": { "enum": ["screen", "button", "handle", "latch", "indicator", "grip-pad", "well", "placement-zone", "state-display", "visual", "unknown"] },
+        "regionId": { "type": "string" },
+        "appearance": { "$ref": "#/$defs/appearance" }
+      }
+    },
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["materialName", "tokenId", "source"],
+      "properties": {
+        "materialName": { "type": "string", "pattern": "^MAT_[A-Z0-9_]+$" },
+        "tokenId": { "type": "string" },
+        "source": { "enum": ["asset-material-name", "device-package", "renderer-default"] }
+      }
+    },
+    "appearance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "opacity": { "type": "number", "minimum": 0, "maximum": 1 },
+        "roughness": { "type": "number", "minimum": 0, "maximum": 1 },
+        "metalness": { "type": "number", "minimum": 0, "maximum": 1 },
+        "emissiveColor": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+      }
+    }
+  }
+}
+
