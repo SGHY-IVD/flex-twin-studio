@@ -33,24 +33,26 @@ PlayCanvas, Babylon, Unity WebGL, or a lightweight canvas renderer should be abl
 
 ## Asset Policy
 
-`assetKey` is a request. The renderer may:
+`assetKey` is a request. The projection layer resolves that request before a renderer sees it.
+
+Renderers may:
 
 - report capabilities through `RendererCapabilities`
-- load GLB
-- use primitive fallback
-- use low-poly LOD
-- skip optional assets
+- load GLB for `asset` renderables
+- render explicit primitive renderables such as interaction proxies
+- render `asset-error` renderables as obvious runtime errors
+- use low-poly LOD for registered assets
+- skip optional visual enhancements
 
-Missing assets must not crash the app.
+Missing assets must not crash the app, but they must not appear as normal geometry. Known missing artwork should be generated as placeholder GLB during the asset pipeline. Unexpected missing registrations, missing URIs, loader failures, or missing root nodes must surface as explicit asset-error state.
 
 Renderer adapters may convert official device millimeters into renderer coordinates. These projection offsets and axis conversions must stay inside renderer or asset adapter code; they must not be written back into `WorldState`.
-
 
 ## Materials And Style
 
 Renderers consume renderer-neutral material intent.
 
-- `RenderEntity.material` is a lightweight fallback for generated primitives and interaction proxies.
+- `RenderEntity.material` is a lightweight fallback for explicit primitives, interaction proxies, and asset-error markers.
 - GLB asset materials should preserve their original material names for picking and catalog resolution.
 - Device packages may bind asset material names to `MaterialToken` ids, but renderer packages convert `MaterialAppearance` into actual engine materials.
 - HDR, tone mapping, shadows, physical material choices, texture loading, and unsupported-field fallback are renderer implementation details.

@@ -127,14 +127,14 @@ The placeholder must still pass the same structural checks as any other register
 - expected root transform
 - generated catalog entry
 
-Runtime primitive fallback is reserved for unexpected failure cases:
+Runtime error markers are reserved for unexpected failure cases:
 
 - GLB file exists but cannot be parsed
 - renderer asset loader throws
 - GPU or browser capability prevents the asset from rendering
 - optional LOD or texture is unavailable
 
-This separation prevents the application from hiding asset-pipeline errors behind generic runtime cubes.
+This separation prevents the application from hiding asset-pipeline errors behind generic runtime cubes. Normal runtime geometry must come from registered assets or explicit primitives; missing artwork should surface as asset-error state.
 
 ## Blender Template Generator
 
@@ -247,7 +247,7 @@ Asset-pipeline work should be split by boundary:
 - asset-authoring agent: edits mesh, UVs, materials, and animation clips inside `.blend`
 - export agent: runs Blender CLI export and GLB inspection
 - validation agent: runs schema, asset, and integration audits
-- renderer agent: implements engine-specific loading, material resolution, and unexpected-failure fallback
+- renderer agent: implements engine-specific loading, material resolution, and unexpected-failure asset-error rendering
 
 Agents should not bypass another boundary by hand-writing generated output. If an output file is generated, update the generator or source data first.
 
@@ -255,7 +255,7 @@ Agents should not bypass another boundary by hand-writing generated output. If a
 
 - Do not treat GLB geometry as business source of truth.
 - Do not hand-write generated asset catalog data when it can be derived from official data and GLB inspection.
-- Do not rely on runtime primitive fallback for known missing official assets.
+- Do not rely on runtime primitive fallback for known missing official assets; generate placeholder GLB assets or surface explicit asset-error state.
 - Do not place official Opentrons data into project schemas.
 - Do not encode placement legality in mesh names or material names.
 - Do not fix coordinate bugs by moving mesh geometry away from its semantic root.

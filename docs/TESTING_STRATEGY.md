@@ -54,7 +54,7 @@ FLEX tests should cover:
 - module compatibility rules
 - 96-channel dual mount ownership
 - grouped fixtures such as thermocycler parts
-- fallback assets for missing GLB files
+- explicit asset-error renderables for missing GLB registrations, missing URIs, loader failures, and missing root nodes
 
 ## Action Source Adapter Tests
 
@@ -97,7 +97,7 @@ Examples:
 - every `RenderEntity.parentId` exists in the same snapshot
 - hidden parents hide descendants
 - policy filters interaction proxies without mutating world
-- asset fallbacks exist for missing resources
+- missing resources become asset-error state unless they are generated placeholder GLB assets
 - selectable targets are stable and renderer-independent
 
 ## Renderer Runtime Tests
@@ -108,7 +108,7 @@ For every backend, test:
 
 - `mount` creates a live runtime
 - `applySnapshot` can create, update, and remove entities
-- missing assets degrade to fallback primitives
+- missing assets do not degrade to normal primitives
 - `pick` returns inspectable metadata for selectable targets
 - `applyPresentation` handles supported steps and reports unsupported ones
 - `dispose` releases resources and is idempotent

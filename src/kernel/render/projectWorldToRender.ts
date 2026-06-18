@@ -1,5 +1,5 @@
 import type { Registry } from '../registry/Registry'
-import type { Material, PrimitiveRenderable, RenderEntity, RenderSnapshot, WorldState } from '../contracts'
+import type { AssetRenderErrorReason, Material, PrimitiveRenderable, RenderEntity, RenderSnapshot, WorldState } from '../contracts'
 import { addBoundsCenter } from '../geometry/transformMath'
 import { TransformResolver } from '../transform/TransformResolver'
 
@@ -25,7 +25,8 @@ export function projectWorldToRender(
     .filter(entity => visibleEntityIds.has(entity.id))
     .forEach(entity => {
       const definition = registry.getEntityType(entity.typeId)
-      const asset = registry.getAsset(entity.assetKey ?? definition?.assetKey)
+      const requestedAssetKey = entity.assetKey ?? definition?.assetKey
+      const asset = registry.getAsset(requestedAssetKey)
       const renderId = `render:${entity.id}`
       const parentId = getRenderParentId(world, entity.id, visibleEntityIds)
       const fallback = asset?.fallback ?? {
@@ -39,6 +40,7 @@ export function projectWorldToRender(
         roughness: entity.kind === 'device' || entity.kind === 'tool' ? 0.36 : 0.54,
         metalness: entity.kind === 'device' || entity.kind === 'tool' ? 0.2 : 0.04,
       }
+      const assetErrorReason = getAssetRenderErrorReason(requestedAssetKey, asset)
 
       entities[renderId] = {
         id: renderId,
@@ -51,13 +53,18 @@ export function projectWorldToRender(
             : transforms.resolveEntityLocalTransformFromParent(entity.id),
         visualOffset: entity.bounds?.center,
         renderable:
-          asset?.uri != null
+          assetErrorReason == null && asset != null
             ? {
                 kind: 'asset',
                 assetKey: asset.key,
                 fallback: fallbackPrimitive,
               }
-            : fallbackPrimitive,
+            : {
+                kind: 'asset-error',
+                assetKey: requestedAssetKey,
+                reason: assetErrorReason ?? 'asset-registration-missing',
+                fallback: fallbackPrimitive,
+              },
         material,
         selectable: {
           enabled: isEntitySelectable(entity.kind),
@@ -123,6 +130,15 @@ export function projectWorldToRender(
   }
 }
 
+function getAssetRenderErrorReason(
+  requestedAssetKey: string | undefined,
+  asset: { readonly uri?: string } | null
+): AssetRenderErrorReason | null {
+  if (requestedAssetKey == null) return 'asset-key-missing'
+  if (asset == null) return 'asset-registration-missing'
+  if (asset.uri == null) return 'asset-uri-missing'
+  return null
+}
 function isEntitySelectable(kind: WorldState['entities'][string]['kind']): boolean {
   return kind !== 'marker' && kind !== 'device'
 }

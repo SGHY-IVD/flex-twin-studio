@@ -28,7 +28,15 @@ export interface RenderEntity {
 
 export type Renderable =
   | { readonly kind: 'asset'; readonly assetKey: string; readonly fallback?: PrimitiveRenderable }
+  | { readonly kind: 'asset-error'; readonly assetKey?: string; readonly reason: AssetRenderErrorReason; readonly fallback: PrimitiveRenderable }
   | PrimitiveRenderable
+
+export type AssetRenderErrorReason =
+  | 'asset-key-missing'
+  | 'asset-registration-missing'
+  | 'asset-uri-missing'
+  | 'asset-load-failed'
+  | 'asset-root-node-missing'
 
 export type PrimitiveRenderable =
   | { readonly kind: 'box'; readonly size: Vector3 }

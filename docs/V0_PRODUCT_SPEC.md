@@ -37,7 +37,7 @@ The app opens directly into a full-screen 3D workbench:
 - basic configuration integrity issue count
 - parent/anchor/back-reference/stack-order validation
 - basic placement rules
-- primitive fallback for modules, labware, adapters, and tip racks
+- explicit asset-error markers for missing registered artwork; expected placeholders should come from generated GLB assets
 - GLB display for Flex body, pipettes, and gripper
 - Web build
 - Electron packaged directory build

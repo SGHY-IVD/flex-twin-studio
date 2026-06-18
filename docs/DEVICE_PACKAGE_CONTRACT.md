@@ -48,7 +48,7 @@ Device packages own device-specific material facts.
 
 A package may bind stable GLB material names such as `MAT_BODY_WHITE`, `MAT_SCREEN_GLASS`, or `MAT_INTERACTIVE_SCREEN` to renderer-neutral `MaterialToken` ids. This gives assets semantic surfaces without forcing a renderer-specific material implementation into the device package.
 
-Device packages may also provide default material tokens for generated placeholders and fallback primitives. Runtime legality, mode locks, and selection state must stay out of material names and should be expressed through rules, interaction policy, or material overrides.
+Device packages may also provide default material tokens for generated placeholder assets, explicit primitives, and asset-error markers. Runtime legality, mode locks, and selection state must stay out of material names and should be expressed through rules, interaction policy, or material overrides.
 
 Material rules are defined in `docs/MATERIAL_SYSTEM_CONTRACT.md`.
 Asset file naming, semantic roots, mesh naming, material naming, and GLB audit commands are defined in `docs/ASSET_AUTHORING_AND_VALIDATION.md`.
@@ -97,7 +97,7 @@ Cutout fixtures are installed as business entities:
 - official `fixtureGroup` entries, such as thermocycler rear/front, produce multiple part entities sharing one `fixtureInstanceId`
 - replacing or removing any part of a grouped fixture removes the full group
 
-Missing GLB assets are acceptable in the package contract. The registry must provide dimensions and fallback primitives so renderers can still show an equal-size placeholder.
+Missing GLB artwork is acceptable only as a pipeline state, not as normal runtime geometry. The registry should either point to a generated placeholder GLB or let projection emit an explicit asset-error renderable with enough bounds to make the problem visible.
 
 FLEX coordinates and asset authoring rules are defined in `docs/COORDINATE_AND_ASSET_CONVENTIONS.md`.
 

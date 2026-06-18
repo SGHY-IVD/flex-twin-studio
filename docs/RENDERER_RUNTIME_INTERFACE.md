@@ -104,7 +104,7 @@ It may:
 - apply materials
 - update engine parent-child links
 - create or remove interaction proxies
-- use primitive fallbacks
+- render explicit primitives and asset-error markers
 
 It must not:
 

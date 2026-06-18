@@ -89,6 +89,55 @@ test('fixture replacement leaves no stale render nodes', () => {
   assertRenderParentsExist(render)
 })
 
+
+test('ordinary entities without a loadable asset project as asset errors, not normal primitives', () => {
+  const world = createDefaultFlexWorld()
+  const render = projectWorldToRender(world, flexRegistry)
+  assert.equal(render.entities['render:pipette-left'].renderable?.kind, 'asset')
+
+  const p96World = replaceAnchorOccupant(world, 'mount:left', 'flex.pipette.96.p1000')
+  const p96Id = p96World.anchors['mount:left'].occupiedBy
+  assert.ok(p96Id)
+  const p96Render = projectWorldToRender(p96World, flexRegistry)
+  const p96Renderable = p96Render.entities[`render:${p96Id}`].renderable
+  assert.equal(p96Renderable?.kind, 'asset-error')
+  if (p96Renderable?.kind === 'asset-error') {
+    assert.equal(p96Renderable.assetKey, 'flex.tool.pipette.96')
+    assert.equal(p96Renderable.reason, 'asset-uri-missing')
+  }
+
+  const missingAssetWorld = {
+    ...world,
+    entities: {
+      ...world.entities,
+      'missing-asset-entity': {
+        id: 'missing-asset-entity',
+        kind: 'marker' as const,
+        typeId: 'unknown.type',
+        label: 'Missing asset entity',
+        enabled: true,
+        assetKey: 'missing.asset.key',
+        transform: { frame: 'device-mm' as const, position: { x: 0, y: 0, z: 0 } },
+        bounds: { center: { x: 0, y: 0, z: 0 }, size: { x: 10, y: 10, z: 10 } },
+        capabilities: [],
+      },
+    },
+  }
+  const missingRender = projectWorldToRender(missingAssetWorld, flexRegistry)
+  const missingRenderable = missingRender.entities['render:missing-asset-entity'].renderable
+  assert.equal(missingRenderable?.kind, 'asset-error')
+  if (missingRenderable?.kind === 'asset-error') {
+    assert.equal(missingRenderable.assetKey, 'missing.asset.key')
+    assert.equal(missingRenderable.reason, 'asset-registration-missing')
+  }
+})
+
+test('interaction proxies remain explicit primitives', () => {
+  const render = projectWorldToRender(createDefaultFlexWorld(), flexRegistry)
+  const proxy = render.entities['render:anchor:aa:A1']
+  assert.equal(proxy.kind, 'interaction-proxy')
+  assert.equal(proxy.renderable?.kind, 'box')
+})
 function assertRenderParentsExist(render: RenderSnapshot): void {
   Object.values(render.entities).forEach(entity => {
     if (entity.parentId == null) return

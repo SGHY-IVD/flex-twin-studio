@@ -38,7 +38,7 @@ A device package may provide:
 - a material catalog for the device family
 - bindings from GLB material names to material token ids
 - asset-specific surface roles when naming inference is not enough
-- default material tokens for generated placeholders and fallback primitives
+- default material tokens for generated placeholders, explicit primitives, and asset-error markers
 - device-specific texture keys that the renderer can load from package assets
 
 A device package must not provide Three.js material instances.

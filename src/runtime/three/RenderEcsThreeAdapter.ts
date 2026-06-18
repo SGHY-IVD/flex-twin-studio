@@ -51,7 +51,9 @@ export class RenderEcsThreeAdapter {
     object.add(visual)
     const assetKey = entity.renderable?.kind === 'asset' ? entity.renderable.assetKey : undefined
     const asset = this.registry.getAsset(assetKey)
-    if (entity.renderable?.kind !== 'asset') {
+    if (entity.renderable?.kind === 'asset-error') {
+      addRuntimeAssetErrorObject(visual, entity)
+    } else if (entity.renderable?.kind !== 'asset') {
       addPrimitiveObject(visual, entity)
     } else if (asset?.uri != null) {
       this.loader.load(
@@ -193,7 +195,7 @@ function applyAssetTransform(
 }
 
 function addPrimitiveObject(group: THREE.Group, entity: RenderEntity): void {
-  const renderable = entity.renderable?.kind === 'asset' ? entity.renderable.fallback : entity.renderable
+  const renderable = entity.renderable?.kind === 'asset' ? entity.renderable.fallback : entity.renderable?.kind === 'asset-error' ? entity.renderable.fallback : entity.renderable
   const material = makeFallbackMaterial(entity)
   let mesh: THREE.Mesh
   if (renderable?.kind === 'cylinder') {
@@ -230,7 +232,7 @@ function addPrimitiveObject(group: THREE.Group, entity: RenderEntity): void {
 }
 
 function addRuntimeAssetErrorObject(group: THREE.Group, entity: RenderEntity): void {
-  const renderable = entity.renderable?.kind === 'asset' ? entity.renderable.fallback : undefined
+  const renderable = entity.renderable?.kind === 'asset' ? entity.renderable.fallback : entity.renderable?.kind === 'asset-error' ? entity.renderable.fallback : undefined
   const material = new THREE.MeshBasicMaterial({
     color: new THREE.Color('#ff315a'),
     transparent: true,
