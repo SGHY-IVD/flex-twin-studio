@@ -2,6 +2,8 @@
 
 FLEX Twin Studio is a clean-room digital-twin framework and static configuration workbench for Opentrons FLEX.
 
+Web demo target: `https://sghy-ivd.github.io/flex-twin-studio/`
+
 The first release target is a static FLEX configuration simulator: users can inspect the device, configure deck hardware, place modules, adapters, labware, tip racks, pipettes, and gripper hardware, and validate the resulting device state against official Opentrons data where available.
 
 The project is intentionally architecture-first. Protocol analysis, motion playback, room scenes, and digital-human interaction are future action sources, not separate simulation systems.
@@ -54,8 +56,28 @@ Not included yet:
 pnpm install
 pnpm.CMD run test
 pnpm.CMD run build
+pnpm.CMD run preview:web
 pnpm.CMD run dev
 pnpm.CMD run pack
+```
+
+`preview:web` serves the production web build from `dist/renderer` without starting Electron.
+
+## GitHub Pages Demo
+
+This repo is web-first: the React/Vite/Three.js app builds to static files under `dist/renderer`, while Electron is only the desktop shell.
+
+The workflow in `.github/workflows/pages.yml` deploys the web demo on every push to `main`. To enable it after pushing:
+
+1. Open the GitHub repository settings.
+2. Go to `Pages`.
+3. Set `Source` to `GitHub Actions`.
+4. Re-run the `Deploy Web Demo` workflow if the first deployment has not started automatically.
+
+For a private repository, GitHub Pages availability depends on the GitHub plan. For a public repository, the demo URL should be:
+
+```text
+https://sghy-ivd.github.io/flex-twin-studio/
 ```
 
 Useful validation commands:
