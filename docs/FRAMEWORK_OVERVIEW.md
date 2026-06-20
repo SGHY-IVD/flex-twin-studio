@@ -6,7 +6,7 @@ It exists so a person or agent can enter the repository, understand the boundari
 
 ## One Sentence
 
-FLEX Twin Studio is an official-data-driven digital twin framework where Opentrons shared-data defines physical facts, the project kernel owns world state and actions, device packages adapt facts into business rules, and renderer adapters only display logical render snapshots.
+FLEX Twin Studio is an official-data-driven digital twin framework where Opentrons shared-data defines static physical facts, the official Opentrons analyzer defines dynamic protocol facts, the project kernel owns world state and semantic actions, and renderer adapters only display logical render snapshots.
 
 ## Current Product Shape
 
@@ -23,22 +23,49 @@ This is not a protocol player yet. Protocol analysis will later compile into the
 ## Core Mental Model
 
 ```text
-Official Opentrons shared-data
-  -> FLEX device package adapters
-  -> WorldState and RuleEngine
-  -> RenderSnapshot
+Official static facts: Opentrons shared-data
+Official dynamic facts: Opentrons protocol analyzer
+  -> FLEX adapters
+  -> WorldState + Semantic ActionSequence
+  -> AnchorResolver / RuleEngine
+  -> RenderSnapshot / PresentationPlan
   -> Renderer adapter, currently Three.js
 ```
 
 The short rule is:
 
 ```text
-Official data defines facts.
+shared-data defines static facts.
+official analyzer defines protocol facts.
 WorldState defines current device state.
+Actions define device intent.
+Anchors define semantic motion targets.
 .blend defines editable visuals.
 GLB is build output.
 Renderer displays snapshots.
 ```
+
+## Static And Dynamic Truth
+
+The project has two upstream truth sources:
+
+- Static truth comes from Opentrons shared-data: deck geometry, cutouts, addressable areas, labware dimensions, wells, tip lengths, stacking offsets, roles, quirks, and compatibility facts when encoded upstream.
+- Dynamic protocol truth comes from the official Opentrons analyzer: valid protocol structure, command order, setup resources, command params/results, analysis errors, runtime parameters, and protocol-generated resource IDs.
+
+FLEX Twin Studio owns the projection layer between these official facts and the 3D digital twin:
+
+```text
+shared-data -> entities, anchors, rules, asset templates
+official analysis -> semantic actions and timeline state
+semantic actions + anchors -> device-mm motion targets
+device-mm render snapshot -> renderer-specific transforms
+```
+
+Do not reimplement Opentrons protocol analysis. Python API behavior, protocol engine command expansion, validation, and official command ordering belong upstream.
+
+Do not treat official analysis coordinates as the normal animation source. Protocol commands should compile to semantic actions such as `pipette.aspirate`, `pipette.dispense`, `pipette.pickUpTip`, or `gripper.moveLabware` that target entity anchors and optional offsets. The project then resolves those anchors against the current `WorldState`.
+
+Official coordinates may still be used when the command itself is coordinate-based, such as `moveToCoordinates`; as validation data to compare against project-resolved coordinates; or as a fallback when a command lacks semantic location information.
 
 ## Layer Map
 
@@ -152,6 +179,8 @@ UI components should emit intents. They should not directly mutate the world.
 Renderer objects should emit hit information. They should not decide business meaning.
 
 Actions are the only planned mutation path. Protocol playback, demo commands, screen interactions, and future digital-human interactions should all enter through actions.
+
+Camera changes are presentation output, not world mutation. Interaction, UI, and action systems may emit camera intents, but `SemanticCameraDirector` resolves those into `device-mm` camera frames for renderer adapters.
 
 ## Business ECS
 

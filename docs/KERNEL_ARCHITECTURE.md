@@ -6,14 +6,14 @@ The project is a device digital-twin framework. FLEX is the first device package
 
 The framework extracts stable, predictable common behavior and leaves variable device facts in device packages.
 
-- `Kernel` contains stable physical-world abstractions: entities, anchors, attachments, transforms, action sequences, rules, validators, render projection, and presentation contracts.
+- `Kernel` contains stable physical-world abstractions: entities, anchors, attachments, transforms, action sequences, rules, validators, render projection, camera frames, and presentation contracts.
 - `Renderer packages` implement finite rendering backends: Three.js now, and possible PlayCanvas, Babylon, WebGPU, or future adapters later.
 - `Device packages` contain variable device facts: structure, appearance, assets, coordinates, stack rules, compatibility rules, action handlers, and external action-source compilers.
 
 Opentrons is a strong reference architecture for laboratory devices. Future device packages may deliberately adapt themselves toward Opentrons-style concepts such as deck state, addressable areas, labware stacks, wells, modules, and protocol commands when that helps. This is a device-package strategy, not a kernel dependency.
 
 ```text
-External protocol or device model -> Device adapter -> ActionSequence -> WorldState -> RenderSnapshot -> Renderer package
+External protocol or device model -> Device adapter -> Semantic ActionSequence -> WorldState -> RenderSnapshot -> Renderer package
 ```
 
 ## Layers
@@ -110,6 +110,14 @@ These checks intentionally live in the FLEX package, not in the kernel. The kern
 - materials
 - selectable targets
 
+`SemanticCameraDirector` owns engine-agnostic camera intent resolution:
+
+- virtual camera presets
+- target resolution from device references, selections, entity anchors, and action cues
+- priority and manual override policy
+- constrained `device-mm` camera frames for renderer adapters
+
+The camera director reads world-derived targets and action cues, but it never mutates `WorldState`.
 `InteractionSystem` owns input meaning:
 
 - inspectable renderer hits
@@ -187,6 +195,46 @@ entity.anchorId
 For primitive placeholders, `entity.bounds.center` is a visual offset, not a placement origin. GLB asset roots are placed at the resolved entity transform; mesh children inside the asset should already be offset under the semantic root empty.
 
 This model lets a moved parent carry its attached children without rewriting child coordinates. It is the same rule used for deck stacking, tool mounts, gripper-held objects, and future animated hardware parts.
+
+## Semantic Actions And Anchors
+
+Actions should describe device intent, not renderer operations.
+
+Good action targets are semantic:
+
+```text
+labware plate-1, well A1, bottom, offset z +1 mm
+tiprack tips-1, well H12, top
+labware plate-1, gripper grip-center
+deck slot B2, placement origin
+module thermocycler-1, lid hinge
+```
+
+Bad action targets bypass the architecture:
+
+```text
+set Three object position to x/y/z
+parent this mesh to that mesh
+animate to official analysis coordinate without resolving current WorldState
+```
+
+The action pipeline should be:
+
+```text
+semantic action
+  -> target entity + target anchor + optional offset
+  -> TransformResolver / future AnchorResolver
+  -> device-mm target transform
+  -> PresentationPlan / MotionPlan
+  -> RenderSnapshot
+  -> renderer adapter
+```
+
+Coordinates are still produced, but they are produced inside the business coordinate system after resolving current attachments, labware offsets, tool geometry, and official shared-data anchors. Renderer adapters then convert device-mm transforms into engine-specific transforms.
+
+This makes protocol-derived actions, project demo actions, screen actions, home/reset actions, and future avatar actions share the same target language. It also keeps the renderer replaceable.
+
+Official protocol analysis coordinates are not the normal kernel input. They may be used only when the command semantics are coordinate-based, when semantic location data is missing, or when validating that project-resolved coordinates remain close to upstream analysis output.
 
 ## Non-Negotiable Rules
 

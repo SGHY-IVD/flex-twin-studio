@@ -8,7 +8,7 @@ The end-to-end asset build boundary is defined in `docs/ASSET_PIPELINE_CONTRACT.
 
 Authors edit `.blend` source files. GLB files and generated catalog or manifest data are build outputs.
 
-Treat `.blend` files as source data, similar to database records. A generator may create a missing file, but existing `.blend` files should be migrated non-destructively, not regenerated over the top of authored mesh.
+Treat `.blend` files as source data, similar to database records. A generator may create a missing file, but existing `.blend` files should be migrated non-destructively, not regenerated over the top of authored mesh. In this model, `EXPORT` meshes and material assignments are protected authored data; generated `HELPERS` anchors are rebuildable semantic indexes.
 
 For generated official-data assets, the preferred workflow is:
 
@@ -45,7 +45,39 @@ Export a generated or hand-refined `.blend` source to GLB:
 pnpm.CMD run assets:export:glb -- --blend assets/source/blender/labware/opentrons_flex_96_tiprack_200ul.blend --out assets/models/labware/opentrons_flex_96_tiprack_200ul.glb
 ```
 
-The generator creates a semantic root empty, a dimension reference mesh, well anchor empties, an A1 visual marker, and archetype-defined `MAT_` material slots. Authors may replace the placeholder mesh with a refined model, but should preserve the root, anchor names, and material semantics unless matching manifests and tests are updated in the same change.
+Migrate generated anchor data in existing `.blend` sources without touching `EXPORT` meshes:
+
+```powershell
+pnpm.CMD run labware:anchors:migrate -- --only opentrons_flex_96_tiprack_200ul
+```
+
+Use migration when official data, anchor schema, or project semantic rules change after a `.blend` exists. The migration command rebuilds managed `HELPERS` groups and verifies `EXPORT` mesh fingerprints before saving. Re-generation with `--force` is only for disposable generated samples.
+
+The generator creates a semantic root empty, a dimension reference or draft mesh, official-data semantic anchor empties, optional well reference markers, and archetype-defined `MAT_` material slots. Authors may replace the placeholder mesh with a refined model, but should preserve the root, anchor names, and material semantics unless matching manifests and tests are updated in the same change.
+
+Generated labware anchor groups are not hand-authored visual geometry. They are a machine-readable projection of official Opentrons JSON fields:
+
+```text
+ROOT
+├── EXPORT
+│   └── *_BODY_MESH
+├── HELPERS
+│   ├── FRAME_ANCHORS
+│   ├── WELL_ANCHORS
+│   ├── STACK_ANCHORS
+│   └── GRIPPER_ANCHORS
+└── INTERACTION
+```
+
+`FRAME_ANCHORS` contains bounds and placement frame points derived from official dimensions and `cornerOffsetFromSlot`. `SLOT_ORIGIN_ANCHOR` is a derived helper at `-cornerOffsetFromSlot`, which lets tooling see where the parent slot origin lies relative to the labware origin.
+
+`WELL_ANCHORS` contains one bottom, center, and top anchor for each generated well. These are derived from official `wells[*].x/y/z/depth`. The bottom anchor keeps the historical `WELL_A1_ANCHOR` style name; the additional points use `WELL_A1_CENTER_ANCHOR` and `WELL_A1_TOP_ANCHOR`.
+
+`STACK_ANCHORS` contains top-origin/top-center helpers from official dimensions and transform-vector anchors for official `stackingOffsetWithLabware` and `stackingOffsetWithModule` entries. These are placement vectors for business logic, not extra physical mesh.
+
+`GRIPPER_ANCHORS` contains gripper compatibility metadata and, when the official definition provides `gripHeightFromLabwareBottom`, derived grip center and local Y-face anchors. Official `gripperOffsets` are exported either as full pickup/drop pose anchors when a grip height exists or as offset-vector anchors when the definition only provides offsets. Definitions with `parameters.quirks` containing `gripperIncompatible` are marked incompatible and do not receive grip pose anchors.
+
+Each generated anchor stores `fdt_position_mm` in official labware-local millimeters. The glTF node transform may be axis-converted by Blender export; consumers that need official coordinates should prefer the explicit `fdt_*` metadata over raw GLB translation values.
 
 Material slots come from `assets/material-archetypes/flex-material-archetypes.json`. You may leave slots unused. Do not add new Blender materials unless the slot is first added to the archetype catalog and tests.
 
@@ -220,6 +252,20 @@ Strict audit additionally rejects semantic asset hygiene problems:
 - unregistered GLB files under `assets/models`
 
 The audit script is `tools/audit-assets.mjs`.
+
+Generate the semantic anchor catalog for model assets:
+
+```powershell
+pnpm.CMD run assets:anchors:models
+```
+
+Validate anchor catalog semantics directly from GLB files:
+
+```powershell
+pnpm.CMD run assets:anchors:audit
+```
+
+The anchor audit checks generated official-data assets for required anchor groups, explicit `fdt_position_mm` coordinates, duplicate anchor IDs, and required frame/well anchors such as `SLOT_ORIGIN_ANCHOR` and `WELL_A1_ANCHOR`. During migration, legacy labware without semantic anchors is reported as a warning in default mode and as an error in strict mode.
 
 ## Current Migration Note
 

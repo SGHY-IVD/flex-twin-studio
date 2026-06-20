@@ -5,7 +5,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const defaultBlenderExe = 'D:\\寤烘ā杞欢\\blender\\blender.exe'
+const defaultBlenderExe = path.join('D:\\', '\u5efa\u6a21\u8f6f\u4ef6', 'blender', 'blender.exe')
 const args = parseArgs(process.argv.slice(2))
 
 if (args.help) {

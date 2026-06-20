@@ -5,7 +5,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const defaultBlenderExe = 'D:\\建模软件\\blender\\blender.exe'
+const defaultBlenderExe = path.join('D:\\', '\u5efa\u6a21\u8f6f\u4ef6', 'blender', 'blender.exe')
 const templateVersion = '1'
 const visualModelVersion = '1'
 const args = parseArgs(process.argv.slice(2))
@@ -36,6 +36,7 @@ const loadName = args.loadName ?? readLoadName(definition)
 const output = path.resolve(repoRoot, args.out ?? `assets/source/blender/labware/${loadName}.blend`)
 const script = path.join(repoRoot, 'tools', 'blender', 'generate-labware-template.py')
 const maxWellAnchors = args.maxWellAnchors ?? '384'
+const meshMode = args.meshMode ?? 'reference'
 
 if (fs.existsSync(output) && args.force !== true) {
   fail(`Refusing to overwrite existing Blender source asset: ${output}
@@ -54,6 +55,8 @@ const blenderArgs = [
   output,
   '--max-well-anchors',
   maxWellAnchors,
+  '--mesh-mode',
+  meshMode,
   '--material-archetypes',
   path.join(repoRoot, 'assets', 'material-archetypes', 'flex-material-archetypes.json'),
   '--template-version',
@@ -88,6 +91,7 @@ function parseArgs(argv) {
     else if (arg === '--out') parsed.out = readValue(argv, ++index, arg)
     else if (arg === '--version') parsed.version = readValue(argv, ++index, arg)
     else if (arg === '--max-well-anchors') parsed.maxWellAnchors = readValue(argv, ++index, arg)
+    else if (arg === '--mesh-mode') parsed.meshMode = readValue(argv, ++index, arg)
     else if (arg === '--force') parsed.force = true
     else fail(`Unknown argument: ${arg}`)
   }
@@ -155,7 +159,8 @@ Options:
   --definition <path>         Explicit official definition JSON path.
   --version <version>         Optional official definition version filter.
   --out <path>                Output .blend path. Defaults under assets/source/blender/labware.
-  --max-well-anchors <count>  Maximum well anchor empties to generate. Default: 384.
+  --max-well-anchors <count>  Maximum wells to create semantic anchors for. Each well gets bottom, center, and top anchors. Default: 384.
+  --mesh-mode <mode>          reference or draft. Draft creates a generated low-poly body with official well cutouts.
   --force                     Overwrite an existing .blend. Use only for disposable templates.
 
 Blender:

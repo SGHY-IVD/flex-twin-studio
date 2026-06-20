@@ -53,6 +53,7 @@ function runInspect(args: readonly string[]): { readonly status: number | null; 
   return spawnSync(process.execPath, [inspectScript, ...args], {
     cwd: repoRoot,
     encoding: 'utf8',
+    maxBuffer: 64 * 1024 * 1024,
   })
 }
 

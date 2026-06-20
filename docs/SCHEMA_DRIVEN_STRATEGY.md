@@ -49,6 +49,7 @@ Schemas live in `schemas/`.
 | `interaction-surface.schema.json` | Surface role mapping from mesh/material/region metadata into interaction concepts. |
 | `device-package.schema.json` | Device package manifest and links to package data manifests. |
 | `action-sequence.schema.json` | External or generated action sequence boundary before runtime execution. |
+| `asset-anchor-catalog.schema.json` | Generated GLB semantic anchor catalog, including asset metadata, anchor groups, anchor positions, and audit summaries. |
 
 These are v1 contracts. Breaking changes require a new `schemaVersion` and migration notes.
 

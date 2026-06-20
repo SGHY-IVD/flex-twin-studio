@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flex-twin-studio.local/schemas/asset-anchor-catalog.schema.json",
+  "title": "FLEX Twin Studio Asset Anchor Catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "generatedBy", "generatedAt", "sourceRoot", "assets"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "generatedBy": { "type": "string", "minLength": 1 },
+    "generatedAt": { "type": "string", "minLength": 1 },
+    "sourceRoot": { "type": "string", "minLength": 1 },
+    "assets": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/assetAnchors" }
+    },
+    "errors": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/catalogIssue" }
+    },
+    "warnings": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/catalogIssue" }
+    }
+  },
+  "$defs": {
+    "assetAnchors": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["uri", "profile", "rootNodeName", "source", "assetMetadata", "anchorGroups", "summary", "anchors"],
+      "properties": {
+        "uri": { "type": "string", "pattern": "^[a-z0-9_./-]+\\.glb$" },
+        "profile": { "enum": ["robot", "tool", "deck", "labware", "module", "generic-model"] },
+        "rootNodeName": { "type": ["string", "null"] },
+        "source": { "enum": ["glb-extras", "glb-node-transform", "mixed", "unavailable"] },
+        "assetMetadata": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/metadataValue" }
+        },
+        "anchorGroups": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/anchorGroup" }
+        },
+        "summary": { "$ref": "#/$defs/anchorSummary" },
+        "anchors": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/anchor" }
+        }
+      }
+    },
+    "anchorGroup": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "role", "source", "anchorCount", "extras"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "role": { "type": "string", "minLength": 1 },
+        "source": { "type": "string", "minLength": 1 },
+        "anchorCount": { "type": "integer", "minimum": 0 },
+        "extras": { "type": "object", "additionalProperties": true }
+      }
+    },
+    "anchorSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "anchorCount",
+        "anchorGroupCount",
+        "frameAnchorCount",
+        "wellAnchorCount",
+        "stackAnchorCount",
+        "gripperAnchorCount",
+        "explicitPositionCount",
+        "generatedFromOfficialData",
+        "missingRequiredGroups"
+      ],
+      "properties": {
+        "anchorCount": { "type": "integer", "minimum": 0 },
+        "anchorGroupCount": { "type": "integer", "minimum": 0 },
+        "frameAnchorCount": { "type": "integer", "minimum": 0 },
+        "wellAnchorCount": { "type": "integer", "minimum": 0 },
+        "stackAnchorCount": { "type": "integer", "minimum": 0 },
+        "gripperAnchorCount": { "type": "integer", "minimum": 0 },
+        "explicitPositionCount": { "type": "integer", "minimum": 0 },
+        "generatedFromOfficialData": { "type": "boolean" },
+        "missingRequiredGroups": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "anchor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "nodeName", "role", "group", "position", "source", "extras"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "nodeName": { "type": "string", "minLength": 1 },
+        "role": { "type": "string", "minLength": 1 },
+        "group": { "type": "string", "minLength": 1 },
+        "wellName": { "type": "string" },
+        "wellPoint": { "enum": ["bottom", "center", "top"] },
+        "targetKind": { "type": "string" },
+        "targetKey": { "type": "string" },
+        "gripperOffsetProfile": { "type": "string" },
+        "gripperOffsetAction": { "type": "string" },
+        "position": { "$ref": "#/$defs/position" },
+        "source": { "enum": ["fdt-position-mm", "gltf-translation"] },
+        "extras": { "type": "object", "additionalProperties": true }
+      }
+    },
+    "position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["frame", "x", "y", "z"],
+      "properties": {
+        "frame": { "enum": ["asset-local-mm", "gltf-meter"] },
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "z": { "type": "number" }
+      }
+    },
+    "catalogIssue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["uri", "message"],
+      "properties": {
+        "uri": { "type": "string" },
+        "message": { "type": "string" }
+      }
+    },
+    "metadataValue": {
+      "anyOf": [
+        { "type": "string" },
+        { "type": "number" },
+        { "type": "integer" },
+        { "type": "boolean" },
+        { "type": "null" }
+      ]
+    }
+  }
+}

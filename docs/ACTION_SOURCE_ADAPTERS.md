@@ -34,6 +34,7 @@ An action source adapter should:
 - attach `source.kind` and `source.externalId`
 - produce deterministic action order
 - optionally attach presentation hints or labels
+- express movement targets as entity anchors plus optional offsets whenever the source contains semantic location data
 
 An adapter should not:
 
@@ -42,6 +43,7 @@ An adapter should not:
 - mutate anchors or entities directly
 - silently skip unsupported source commands
 - bake temporary visual offsets into physical facts
+- forward raw coordinates directly to renderer transforms when a semantic target can be resolved through the business world
 
 ## Official Protocol Analysis Adapter
 
@@ -56,6 +58,18 @@ CompletedProtocolAnalysis / ProtocolAnalysisOutput
 ```
 
 Official commands are semantic commands, not motor trajectories. They should be compiled into project actions that mutate the same `WorldState` used by static setup.
+
+The protocol adapter should use official analysis as the dynamic source of truth, not as a renderer-control feed. For well, labware, module, slot, addressable-area, and location-sequence commands, prefer semantic targets:
+
+```text
+pipette -> labware plate-1 -> well A1 -> bottom -> offset z +1 mm
+gripper -> labware plate-1 -> grip center
+labware plate-1 -> deck slot B2 -> placement origin
+```
+
+The project then resolves those targets through `WorldState`, generated anchors, official shared-data, and device geometry.
+
+Official coordinates are allowed when the command itself is coordinate-based, when semantic target data is absent, or when validating/debugging project-resolved coordinates. They are not the default motion source.
 
 Required preserved data:
 
@@ -81,6 +95,14 @@ Good demo source:
 move tool to A1
 pick up labware with gripper
 open module lid
+```
+
+Better demo source shape:
+
+```text
+move pipette:left to labware:plate-1 well:A1 bottom offset z:1
+attach tip from tiprack:tips-1 well:H12 to pipette:left nozzle:A1
+move gripper:flex to labware:plate-1 grip:center
 ```
 
 Bad demo source:

@@ -41,9 +41,11 @@ Read the contract that matches your layer before editing:
 - `docs/DEVICE_PACKAGE_CONTRACT.md` for device packages
 - `docs/RENDERER_CONTRACT.md` and `docs/RENDERER_RUNTIME_INTERFACE.md` for renderer backends
 - `docs/INTERACTION_SYSTEM_CONTRACT.md` for picking, targets, intents, and policy
+- `docs/CAMERA_SYSTEM_CONTRACT.md` for guided camera presets, priorities, constraints, and renderer adapters
 - `docs/MATERIAL_SYSTEM_CONTRACT.md` for material slots, material tokens, renderer style, and surface semantics
 - `docs/RULE_ENGINE_CONTRACT.md` for legality boundaries
 - `docs/ASSET_AUTHORING_AND_VALIDATION.md` for GLB naming, semantic roots, mesh/material rules, and asset audit commands
+- `docs/ASSET_ANCHOR_CONTRACT.md` for semantic anchors, generated anchor groups, anchor catalogs, and motion target rules
 - `docs/ASSET_PIPELINE_CONTRACT.md` for `.blend` source ownership, GLB export, generated placeholders, catalog generation, and CI gates
 - `docs/PRESENTATION_PLAN_CONTRACT.md` for animation and visual performance boundaries
 - `docs/TESTING_STRATEGY.md` for validation expectations
@@ -63,6 +65,7 @@ Read the contract that matches your layer before editing:
 | Kernel contracts | `src/kernel/contracts/` |
 | Actions | `src/kernel/actions/`, device package action modules |
 | Rules | `src/kernel/rules/`, device package rule modules |
+| Camera | `src/kernel/camera/`, renderer camera adapters |
 | Device package | `src/devices/*/` |
 | Renderer backend | `src/runtime/three/` |
 | App UI | `src/app/` |

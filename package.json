@@ -14,6 +14,7 @@
     "test": "node tools/run-tests.mjs",
     "assets:inspect": "node tools/inspect-assets.mjs",
     "assets:inspect:write": "node tools/inspect-assets.mjs --write",
+    "assets:anchors": "node tools/generate-anchor-catalog.mjs",
     "labware:template": "node tools/generate-labware-template.mjs",
     "assets:export:glb": "node tools/export-glb.mjs",
     "assets:audit": "node tools/audit-assets.mjs",
@@ -22,7 +23,11 @@
     "smoke:web": "electron.CMD tools/electron-smoke.cjs",
     "start": "electron .",
     "pack": "pnpm.CMD run build && electron-builder.CMD --dir",
-    "dist": "pnpm.CMD run build && electron-builder.CMD --win --x64"
+    "dist": "pnpm.CMD run build && electron-builder.CMD --win --x64",
+    "assets:anchors:models": "node tools/generate-anchor-catalog.mjs --source-root assets/models --out assets/generated/asset-anchor-catalog.generated.json",
+    "assets:anchors:audit": "node tools/validate-anchor-catalog.mjs",
+    "labware:assets": "node tools/generate-labware-assets.mjs",
+    "labware:anchors:migrate": "node tools/migrate-labware-anchors.mjs"
   },
   "dependencies": {
     "react": "18.2.0",

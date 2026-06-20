@@ -7,7 +7,7 @@ Local Opentrons source inspected:
 - `C:\Users\wc38h\Documents\New project\opentrons-source`
 - local HEAD at time of review: `9acd3f5`
 
-The goal is not to reimplement Opentrons protocol analysis. The goal is to treat official analysis and shared-data as the source of truth, then adapt that output into this project's device-world action model.
+The goal is not to reimplement Opentrons protocol analysis. Static physical truth comes from Opentrons shared-data. Dynamic protocol truth comes from the official Opentrons analyzer. FLEX Twin Studio adapts those official facts into this project's device-world state, semantic action model, and presentation layer.
 
 Official Opentrons payloads keep official schemas. Project schemas may define adapter outputs or project-owned boundaries, but they must not duplicate official source data schemas.
 
@@ -37,6 +37,16 @@ Protocol analysis and app consumption come from:
 - `shared-data/command/types/setup.ts`
 - `shared-data/command/types/gantry.ts`
 - `shared-data/command/types/pipetting.ts`
+
+The project boundary is:
+
+```text
+shared-data -> static entities, anchors, asset templates, compatibility rules
+official analyzer -> structured command sequence, setup resources, analysis errors
+FDT adapters -> semantic actions, world state, motion targets, presentation
+```
+
+Do not build a local Python protocol parser. Do not infer official API behavior by reading scripts directly. Protocol scripts must go through official analysis first.
 
 Official 2D visualization and timeline state reduction come from:
 
@@ -94,6 +104,18 @@ Official command families include:
 Each command has identity/status metadata plus typed `params` and optional `result`.
 
 Important rule: command `result` values often carry IDs, definitions, offsets, location sequences, measured positions, or state needed to build the visual world. Our adapter must preserve these external IDs.
+
+Important motion rule: the project should prefer command semantics over raw coordinates.
+
+For commands that name a pipette, labware, well, module, slot, addressable area, or location sequence, compile those semantic references into project actions that target anchors. Resolve coordinates locally from the current `WorldState`, official shared-data, generated anchor catalogs, labware offsets, tool geometry, and optional command offsets.
+
+Official command coordinates are retained for three cases:
+
+- the command itself is coordinate-based, such as `moveToCoordinates` or `moveRelative`
+- semantic location data is unavailable and coordinates are the only usable fallback
+- validation/debugging compares official output against project-resolved device-mm targets
+
+Do not wire official analysis coordinates directly to renderer object transforms. That bypasses the business world, breaks renderer replaceability, and makes mesh/asset changes affect protocol behavior.
 
 ## Official 2D Visualization Semantics
 
@@ -269,6 +291,8 @@ Examples:
 - `dropTip` -> detach tip representation and update disposal state
 - `aspirate` / `dispense` -> update pipette liquid state and well liquid state
 - `moveToWell` / `moveToCoordinates` -> update active tool target transform, with optional motion presentation
+- `moveToWell` / `aspirate` / `dispense` -> target labware/well anchors plus official well-location offsets; coordinates are resolved by the project
+- `moveToCoordinates` -> target explicit official coordinates because the command semantics are coordinates
 - module commands -> update module state and optional module-local animation
 - `home` / `retractAxis` -> update mechanism position state
 
@@ -295,9 +319,11 @@ Required semantics:
 Responsibilities:
 
 - convert semantic movement actions into animation plans
-- use official positions, labware wells, pipette nozzle geometry, mount offsets, and shared-data dimensions
+- use current world attachments, generated anchors, official labware wells, pipette nozzle geometry, mount offsets, labware offsets, and shared-data dimensions
 - output presentation plans, not persistent truth
 - support ease-in/ease-out and staged movement such as safe-Z, XY travel, Z approach
+
+The motion planner should consume semantic targets such as `entityId + anchorId + offset`, not renderer objects. It may produce device-mm waypoints after anchor resolution. Renderer-specific transforms are produced later by renderer adapters.
 
 The motion planner is downstream of world/action semantics. The same action should still be valid if rendered with no animation.
 
@@ -435,6 +461,8 @@ Stage 6: module and gripper behaviors
 Use official Opentrons analysis as the protocol source of truth.
 
 Use local shared-data snapshots for deterministic offline static facts.
+
+Use FDT anchors and `WorldState` as the motion source of truth. Official analysis coordinates are validation/fallback data except for commands whose official semantics are coordinates.
 
 Do not let protocol visualization bypass the business world. Official commands must be adapted into project actions, actions must mutate `WorldState`, and renderers must consume the resulting render snapshot.
 

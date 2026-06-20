@@ -8,16 +8,19 @@ const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'
 
 const templateWrapper = path.join(repoRoot, 'tools', 'generate-labware-template.mjs')
 const exportWrapper = path.join(repoRoot, 'tools', 'export-glb.mjs')
+const migrationWrapper = path.join(repoRoot, 'tools', 'migrate-labware-anchors.mjs')
 const templateScript = path.join(repoRoot, 'tools', 'blender', 'generate-labware-template.py')
 const exportScript = path.join(repoRoot, 'tools', 'blender', 'export-glb.py')
+const migrationScript = path.join(repoRoot, 'tools', 'blender', 'migrate-labware-anchors.py')
 
-for (const file of [templateWrapper, exportWrapper, templateScript, exportScript]) {
+for (const file of [templateWrapper, exportWrapper, migrationWrapper, templateScript, exportScript, migrationScript]) {
   assert.equal(fs.existsSync(file), true, `Expected asset pipeline file to exist: ${file}`)
 }
 
 const packageJson = JSON.parse(fs.readFileSync(path.join(repoRoot, 'package.json'), 'utf8'))
 assert.equal(packageJson.scripts['labware:template'], 'node tools/generate-labware-template.mjs')
 assert.equal(packageJson.scripts['assets:export:glb'], 'node tools/export-glb.mjs')
+assert.equal(packageJson.scripts['labware:anchors:migrate'], 'node tools/migrate-labware-anchors.mjs')
 
 const templateHelp = spawnSync(process.execPath, [templateWrapper, '--help'], {
   cwd: repoRoot,
@@ -51,11 +54,17 @@ assert.match(templateSource, /--material-archetypes/)
 assert.match(templateSource, /MAT_LABWARE_BODY_REFERENCE/)
 assert.match(templateSource, /fdt_material_archetype/)
 assert.match(templateSource, /fdt_template_version/)
+assert.match(templateSource, /fdt_anchor_schema_version/)
+assert.match(templateSource, /GRIP_NEG_Y_FACE_ANCHOR/)
 assert.match(templateSource, /fdt_authoring_status/)
 assert.match(templateSource, /fdt_visual_model_key/)
 assert.match(templateSource, /fdt_official_definition_key/)
 assert.match(templateSource, /WELL_ANCHORS/)
 assert.match(templateSource, /fdt_load_name/)
+
+const migrationSource = fs.readFileSync(migrationScript, 'utf8')
+assert.match(migrationSource, /EXPORT mesh fingerprints changed/)
+assert.match(migrationSource, /MANAGED_HELPER_GROUPS/)
 
 const exportSource = fs.readFileSync(exportScript, 'utf8')
 assert.match(exportSource, /export_extras/)

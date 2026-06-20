@@ -44,7 +44,9 @@ Renderer runtimes consume:
 
 - `RenderSnapshot`
 - `PresentationPlan`
+- engine-agnostic camera frames from `SemanticCameraDirector`
 - optional view state
+- optional manual camera override state
 - pointer/pick coordinates
 
 Renderer runtimes emit:
@@ -52,6 +54,7 @@ Renderer runtimes emit:
 - inspectable hover/select targets
 - recoverable or fatal runtime errors
 - optional view state
+- optional manual camera override state
 
 Renderer runtimes do not consume:
 
@@ -114,3 +117,20 @@ It must not:
 - keep stale children when a parent disappears from the snapshot
 
 ## Presentation Playback
+
+## Camera Application
+
+Renderer camera code is an adapter for kernel camera frames.
+
+It may:
+
+- convert `device-mm` camera frames into engine coordinates
+- apply position, target, FOV, near, and far values
+- map camera constraints to renderer controls
+- report user orbit, pan, zoom, or debug-free state as manual override state
+
+It must not:
+
+- choose business targets by reading Opentrons or FLEX data directly
+- let `OrbitControls` or another engine control become the source of camera truth
+- leak `PerspectiveCamera`, `THREE.Vector3`, DOM, or canvas types into `src/kernel/camera`
