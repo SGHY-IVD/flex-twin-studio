@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "sharedDataCommit": "cb3227a0901b52ef7c737ffb530ec492110332c5",
+  "instruments": {
+    "robot/flex_pipette_single": {
+      "id": "flex_pipette_single",
+      "channels": 1,
+      "volumeUl": 1000,
+      "nozzleMap": "SingleA1",
+      "definition": "single_channel/p1000/3_7",
+      "overlapVersion": "v0",
+      "overlapMm": 9.65,
+      "pickup": "pressFit",
+      "pickupCommandDistanceMm": 13,
+      "drop": "plungerEject",
+      "visibleEjectorPreviewMm": 3,
+      "labelVariant": "representative 1000 µL SKU",
+      "kind": "pipette",
+      "definitionUrl": "https://github.com/Opentrons/opentrons/blob/cb3227a0901b52ef7c737ffb530ec492110332c5/shared-data/pipette/definitions/2/general/single_channel/p1000/3_7.json",
+      "actions": [
+        {
+          "id": "pick_up_tips",
+          "clip": "flex_pipette_single.pick_up_tips",
+          "start": {
+            "tips": "absent"
+          },
+          "end": {
+            "tips": "attached"
+          }
+        },
+        {
+          "id": "drop_tips",
+          "clip": "flex_pipette_single.drop_tips",
+          "start": {
+            "tips": "attached"
+          },
+          "end": {
+            "tips": "absent"
+          }
+        }
+      ]
+    },
+    "robot/flex_pipette_8ch": {
+      "id": "flex_pipette_8ch",
+      "channels": 8,
+      "volumeUl": 1000,
+      "nozzleMap": "Full",
+      "definition": "eight_channel/p1000/3_6",
+      "overlapVersion": "v3",
+      "overlapMm": 9.67,
+      "pickup": "pressFit",
+      "pickupCommandDistanceMm": 13,
+      "drop": "plungerEject",
+      "visibleEjectorPreviewMm": 3,
+      "labelVariant": "representative 1000 µL SKU",
+      "kind": "pipette",
+      "definitionUrl": "https://github.com/Opentrons/opentrons/blob/cb3227a0901b52ef7c737ffb530ec492110332c5/shared-data/pipette/definitions/2/general/eight_channel/p1000/3_6.json",
+      "actions": [
+        {
+          "id": "pick_up_tips",
+          "clip": "flex_pipette_8ch.pick_up_tips",
+          "start": {
+            "tips": "absent"
+          },
+          "end": {
+            "tips": "attached"
+          }
+        },
+        {
+          "id": "drop_tips",
+          "clip": "flex_pipette_8ch.drop_tips",
+          "start": {
+            "tips": "attached"
+          },
+          "end": {
+            "tips": "absent"
+          }
+        }
+      ]
+    },
+    "flex_96channel_200": {
+      "id": "flex_96channel_200",
+      "channels": 96,
+      "volumeUl": 200,
+      "nozzleMap": "Full",
+      "definition": "ninety_six_channel/p200/3_2",
+      "overlapVersion": "v1",
+      "overlapMm": 9.58,
+      "pickup": "camAction",
+      "pickupCommandDistanceMm": 10,
+      "drop": "camAction",
+      "dropCommandDistanceMm": 10.8,
+      "visibleEjectorPreviewMm": 3,
+      "kind": "pipette",
+      "definitionUrl": "https://github.com/Opentrons/opentrons/blob/cb3227a0901b52ef7c737ffb530ec492110332c5/shared-data/pipette/definitions/2/general/ninety_six_channel/p200/3_2.json",
+      "actions": [
+        {
+          "id": "pick_up_tips",
+          "clip": "flex_96channel_200.pick_up_tips",
+          "start": {
+            "tips": "absent"
+          },
+          "end": {
+            "tips": "attached"
+          }
+        },
+        {
+          "id": "drop_tips",
+          "clip": "flex_96channel_200.drop_tips",
+          "start": {
+            "tips": "attached"
+          },
+          "end": {
+            "tips": "absent"
+          }
+        }
+      ]
+    },
+    "flex_96channel_1000": {
+      "id": "flex_96channel_1000",
+      "channels": 96,
+      "volumeUl": 1000,
+      "nozzleMap": "Full",
+      "definition": "ninety_six_channel/p1000/3_7",
+      "overlapVersion": "v1",
+      "overlapMm": 10.21,
+      "pickup": "camAction",
+      "pickupCommandDistanceMm": 10,
+      "drop": "camAction",
+      "dropCommandDistanceMm": 10.8,
+      "visibleEjectorPreviewMm": 3,
+      "kind": "pipette",
+      "definitionUrl": "https://github.com/Opentrons/opentrons/blob/cb3227a0901b52ef7c737ffb530ec492110332c5/shared-data/pipette/definitions/2/general/ninety_six_channel/p1000/3_7.json",
+      "actions": [
+        {
+          "id": "pick_up_tips",
+          "clip": "flex_96channel_1000.pick_up_tips",
+          "start": {
+            "tips": "absent"
+          },
+          "end": {
+            "tips": "attached"
+          }
+        },
+        {
+          "id": "drop_tips",
+          "clip": "flex_96channel_1000.drop_tips",
+          "start": {
+            "tips": "attached"
+          },
+          "end": {
+            "tips": "absent"
+          }
+        }
+      ]
+    },
+    "robot/flex_gripper": {
+      "id": "flex_gripper",
+      "kind": "gripper",
+      "definition": "gripper/definitions/1/gripperV1.json",
+      "configuredJawGapMm": [
+        58,
+        90
+      ],
+      "authoredRestGapMm": 59,
+      "openGapMm": 90,
+      "definitionUrl": "https://github.com/Opentrons/opentrons/blob/cb3227a0901b52ef7c737ffb530ec492110332c5/shared-data/gripper/definitions/1/gripperV1.json",
+      "actions": [
+        {
+          "id": "open_jaws",
+          "clip": "flex_gripper.open_jaws",
+          "start": {
+            "jaws": "closed"
+          },
+          "end": {
+            "jaws": "open"
+          }
+        },
+        {
+          "id": "close_jaws",
+          "clip": "flex_gripper.close_jaws",
+          "start": {
+            "jaws": "open"
+          },
+          "end": {
+            "jaws": "closed"
+          }
+        }
+      ]
+    }
+  },
+  "sources": {
+    "pipetteMechanism": "https://docs.opentrons.com/flex/system-description/pipettes/#pipette-tip-rack-adapter",
+    "gripperMechanism": "https://docs.opentrons.com/flex/system-description/gripper/#gripper-specifications",
+    "tipAPI": "https://docs.opentrons.com/python-api/building-block-commands/pipette-tips/",
+    "frontMarkingsP2": "https://insights.opentrons.com/hubfs/Products/Flex/Opentrons%20Flex%201%268-Channel%20Pipette_One%20Sheeter.pdf#page=2",
+    "eightQuickstart": "https://insights.opentrons.com/hubfs/Products/Flex/Flex%208-Channel%20Pipette%20Quickstart%20Guide.pdf"
+  },
+  "embeddedOwners": {
+    "room": [
+      "GRIPPER_FLEX",
+      "FLEX_96CHANNEL_1000_ROOT"
+    ],
+    "R05/device/flex": [
+      "GRIPPER_FLEX",
+      "FLEX_96CHANNEL_1000_ROOT"
+    ]
+  }
+}

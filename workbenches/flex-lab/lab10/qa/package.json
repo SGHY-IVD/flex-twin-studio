@@ -1,0 +1,9 @@
+{
+  "name": "flex-lab-motion-qa",
+  "private": true,
+  "description": "Standalone glTF 2.0 validation and motion acceptance",
+  "dependencies": {
+    "gltf-validator": "2.0.0-dev.3.10",
+    "three": "0.187.0"
+  }
+}

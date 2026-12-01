@@ -1,0 +1,22 @@
+{
+  "mountedCandidate": {
+    "page": "Flex_Lab_R10.html",
+    "sha256": "a3f3fe0f0e2225a11d55f0dc338d901972e15812d11a00d3a5801a597f20efd4",
+    "browser": "Chromium 158, SwiftShader",
+    "checks": [
+      "normal mount on TOP, front-panel fan and UV commands independently on",
+      "mechanism power-off removes UV and fan emission",
+      "native first-person front-door operation trips UV only",
+      "removal discards the circuit state"
+    ],
+    "note": "Four mounted-path checks passed in the initial session. Its later action-selector wait on the loose model timed out."
+  },
+  "freshReleaseSession": {
+    "page": "Flex_Lab_R10.html",
+    "sha256": "d89bee5377f43a81f2a04a894c97c5217c79bd63832ab67a09adfec7d7514072",
+    "browser": "158.0.8127.0",
+    "checks": [
+      "loose HEPA preview denies activation via normal action selector"
+    ]
+  }
+}

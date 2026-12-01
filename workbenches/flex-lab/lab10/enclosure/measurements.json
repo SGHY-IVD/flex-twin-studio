@@ -1,0 +1,74 @@
+[
+  {
+    "asset": "R03/robot/flex_robot_base_deck_rim_r02",
+    "portCount": 15,
+    "baysDepthMM": {
+      "data": 15.0,
+      "power": 15.0
+    },
+    "atlasSHA256": "99b7f74369f486b41aaf5b3e3fc69986df611ac6abede36e724c931df89117f5",
+    "hardware": {
+      "MAT_FLEX_ENCLOSURE_POLYMER_R10": {
+        "triangles": 1566,
+        "positionSHA256": "6303a1c97ba4c59695436f31090a32993b56e492610faeba400b6f3d7fe2e361"
+      },
+      "MAT_FLEX_ENCLOSURE_METAL_R10": {
+        "triangles": 654,
+        "positionSHA256": "42e3f2be50501c0914778784c5eddbfbf46b66295891c757e02e3a4f8b744dcc"
+      },
+      "MAT_FLEX_ENCLOSURE_INK_R10": {
+        "triangles": 18,
+        "positionSHA256": "d4d20840e9db54c955966f6389266e7defbaf4a446a46f552b96760f3f656157"
+      }
+    },
+    "netBodyTriangles": 2290
+  },
+  {
+    "asset": "R05/device/flex",
+    "portCount": 15,
+    "baysDepthMM": {
+      "data": 15.0,
+      "power": 15.0
+    },
+    "atlasSHA256": "99b7f74369f486b41aaf5b3e3fc69986df611ac6abede36e724c931df89117f5",
+    "hardware": {
+      "MAT_FLEX_ENCLOSURE_POLYMER_R10": {
+        "triangles": 1566,
+        "positionSHA256": "6303a1c97ba4c59695436f31090a32993b56e492610faeba400b6f3d7fe2e361"
+      },
+      "MAT_FLEX_ENCLOSURE_METAL_R10": {
+        "triangles": 654,
+        "positionSHA256": "42e3f2be50501c0914778784c5eddbfbf46b66295891c757e02e3a4f8b744dcc"
+      },
+      "MAT_FLEX_ENCLOSURE_INK_R10": {
+        "triangles": 18,
+        "positionSHA256": "d4d20840e9db54c955966f6389266e7defbaf4a446a46f552b96760f3f656157"
+      }
+    },
+    "netBodyTriangles": 2290
+  },
+  {
+    "asset": "room",
+    "portCount": 15,
+    "baysDepthMM": {
+      "data": 15.0,
+      "power": 15.0
+    },
+    "atlasSHA256": "99b7f74369f486b41aaf5b3e3fc69986df611ac6abede36e724c931df89117f5",
+    "hardware": {
+      "MAT_FLEX_ENCLOSURE_POLYMER_R10": {
+        "triangles": 1566,
+        "positionSHA256": "6303a1c97ba4c59695436f31090a32993b56e492610faeba400b6f3d7fe2e361"
+      },
+      "MAT_FLEX_ENCLOSURE_METAL_R10": {
+        "triangles": 654,
+        "positionSHA256": "42e3f2be50501c0914778784c5eddbfbf46b66295891c757e02e3a4f8b744dcc"
+      },
+      "MAT_FLEX_ENCLOSURE_INK_R10": {
+        "triangles": 18,
+        "positionSHA256": "d4d20840e9db54c955966f6389266e7defbaf4a446a46f552b96760f3f656157"
+      }
+    },
+    "netBodyTriangles": 2290
+  }
+]

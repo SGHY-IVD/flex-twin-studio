@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><style>*{margin:0}html,body,canvas{width:100%;height:100%;display:block}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script></head><body>
+<script type="module">
+import * as T from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+r.setSize(innerWidth,innerHeight);
+r.toneMapping=T.ACESFilmicToneMapping;
+r.toneMappingExposure=1.08;
+document.body.append(r.domElement);
+const scene=new T.Scene();
+scene.background=new T.Color(0xd8dadd);
+const room=new RoomEnvironment();
+const pmrem=new T.PMREMGenerator(r);
+const env=pmrem.fromScene(room,0.035);
+scene.environment=env.texture;
+scene.environmentIntensity=0.90;
+room.dispose();pmrem.dispose();
+const cam=new T.PerspectiveCamera(36,innerWidth/innerHeight,0.001,8);
+const model=await new GLTFLoader().loadAsync('/model.glb');
+scene.add(model.scene);scene.updateMatrixWorld(true);
+const body=model.scene.getObjectByName('FLEX_BODY_MESH');
+if(!body)throw Error('FLEX_BODY_MESH missing');
+function wp(a){return body.localToWorld(new T.Vector3(...a));}
+for(const [loc,strength] of [[[.35,1.24,.75],2.0],[[-.75,.94,-1.10],1.75]]){
+ const light=new T.DirectionalLight(0xfffaf4,strength);
+ light.position.copy(wp(loc));light.target.position.copy(wp([.23,.24,-.26]));
+ scene.add(light,light.target);
+}
+window.captureHardware=({eye,look,fov})=>{
+ cam.position.copy(wp(eye));cam.up.set(0,1,0);
+ cam.lookAt(wp(look));cam.fov=fov;cam.updateProjectionMatrix();
+ r.render(scene,cam);
+};
+</script></body></html>

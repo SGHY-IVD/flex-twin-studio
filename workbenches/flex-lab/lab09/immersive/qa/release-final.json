@@ -1,0 +1,21 @@
+{
+  "file": "Flex_Lab_R09.html",
+  "sha256": "57010d9131d9710f879741394b739ddaea426f3de9d4243da8cab5f345299360",
+  "browser": "158.0.8127.0",
+  "deviceScaleFactor": 0.21,
+  "checks": [
+    "re-enter and browser-driven release",
+    "simulated permission denial and successful native retry"
+  ],
+  "network": [],
+  "errors": [],
+  "fullSceneChecksBeforeRendererExit": [
+    "pointer capture and full-width scene",
+    "center-ray selection with visible corner frame",
+    "front door opened in the scene",
+    "mouse look with no button held",
+    "walking with capture",
+    "Escape releases capture and restores catalogue"
+  ],
+  "note": "Six full-scene checks plus a fresh low-DPR native capture session for re-entry and denial/retry."
+}

@@ -1,0 +1,153 @@
+{
+  "entry": "Flex_Lab_R10_Stream.html",
+  "htmlSha256": "68b93c6b349e473dc37d612f371167c27998070e00e844b8afcc649ab640c529",
+  "manifestSha256": "184fc271a76f5e426c98eb29b0318f3acc3ba3bef00c8d6f920103b034f8ee45",
+  "manifestRevision": "R10",
+  "verifiedIndependentGLBs": 129,
+  "verifiedStudioHDR": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+  "externalRequests": [],
+  "pageErrors": [],
+  "httpErrors": [],
+  "consoleErrors": [],
+  "browser": "158.0.8127.0",
+  "embeddedRegistryEntries": 129,
+  "initial": {
+    "ready": true,
+    "revision": "187",
+    "catalog": 128,
+    "placed": [
+      {
+        "id": "existing-tip_holder",
+        "assetId": "R04/tips/opentrons_flex_96_tiprack_adapter",
+        "slot": "D1",
+        "parentId": null
+      },
+      {
+        "id": "existing-tips",
+        "assetId": "R04/tips/opentrons_flex_96_tiprack_1000ul",
+        "slot": "D1",
+        "parentId": "existing-tip_holder"
+      },
+      {
+        "id": "existing-deep96",
+        "assetId": "R04/core/nest_96_wellplate_2ml_deep",
+        "slot": "D2",
+        "parentId": null
+      },
+      {
+        "id": "existing-flat96",
+        "assetId": "R04/core/nest_96_wellplate_200ul_flat",
+        "slot": "C2",
+        "parentId": null
+      },
+      {
+        "id": "existing-head",
+        "assetId": "R04/pipette/flex_96channel_1000",
+        "slot": "HEAD",
+        "parentId": null
+      },
+      {
+        "id": "placed-1",
+        "assetId": "R03/modules/flex_heater_shaker_module_v1_left",
+        "slot": "B1",
+        "parentId": null
+      },
+      {
+        "id": "placed-2",
+        "assetId": "R04/shaker/opentrons_96_deep_well_adapter",
+        "slot": "B1",
+        "parentId": "placed-1"
+      },
+      {
+        "id": "placed-3",
+        "assetId": "R03/stacker/flex_stacker_gen1",
+        "slot": "B3",
+        "parentId": null
+      }
+    ],
+    "atlas": {
+      "count": 98,
+      "expected": 98,
+      "missing": [],
+      "channel": 2,
+      "scale": 2.375
+    },
+    "hasCryptoSubtle": true,
+    "stackerAssemblyHelpers": [
+      "R03/plates/flex_stacker_deck_plate",
+      "R03/windows/flex_stacker_right_lower_window",
+      "R03/windows/flex_stacker_window_access_cover"
+    ],
+    "glbGETs": {
+      "room": 1,
+      "R03/modules/flex_heater_shaker_module_v1_left": 1,
+      "R04/shaker/opentrons_96_deep_well_adapter": 1,
+      "R03/stacker/flex_stacker_gen1": 1,
+      "R03/plates/flex_stacker_deck_plate": 1,
+      "R03/windows/flex_stacker_window_access_cover": 1,
+      "R03/windows/flex_stacker_right_lower_window": 1
+    },
+    "initialRequestedModelCount": 7
+  },
+  "selection": {
+    "assetId": "R03/robot/flex_pipette_8ch",
+    "catalogSelectionGLBRequests": 0,
+    "previewGLBGETs": [
+      "R03/robot/flex_pipette_8ch"
+    ],
+    "sha256": "295f0e85e5ccab19e04bd915acbdeb5cd402f48b0147b627c8833d00143381fd",
+    "previewReady": true
+  },
+  "sameOriginResponses": [
+    {
+      "phase": "initial",
+      "path": "/Flex_Lab_R10_Stream.html",
+      "status": 200
+    },
+    {
+      "phase": "initial",
+      "path": "/models/room.glb",
+      "status": 200
+    },
+    {
+      "phase": "initial",
+      "path": "/models/R03/modules/flex_heater_shaker_module_v1_left.glb",
+      "status": 200
+    },
+    {
+      "phase": "initial",
+      "path": "/models/R04/shaker/opentrons_96_deep_well_adapter.glb",
+      "status": 200
+    },
+    {
+      "phase": "initial",
+      "path": "/models/R03/stacker/flex_stacker_gen1.glb",
+      "status": 200
+    },
+    {
+      "phase": "initial",
+      "path": "/models/R03/plates/flex_stacker_deck_plate.glb",
+      "status": 200
+    },
+    {
+      "phase": "initial",
+      "path": "/models/R03/windows/flex_stacker_window_access_cover.glb",
+      "status": 200
+    },
+    {
+      "phase": "initial",
+      "path": "/models/R03/windows/flex_stacker_right_lower_window.glb",
+      "status": 200
+    },
+    {
+      "phase": "inspected",
+      "path": "/studio.hdr",
+      "status": 200
+    },
+    {
+      "phase": "inspected",
+      "path": "/models/R03/robot/flex_pipette_8ch.glb",
+      "status": 200
+    }
+  ]
+}
