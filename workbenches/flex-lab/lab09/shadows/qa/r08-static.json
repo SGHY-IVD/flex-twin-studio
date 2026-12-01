@@ -1,0 +1,85 @@
+{
+  "assetSummary": {
+    "models": 129,
+    "withBaseColorTextures": 128,
+    "withOcclusionTexture": 23,
+    "withVertexColors": 0,
+    "vertexColorPrimitives": 0,
+    "withVariableVertexColorBounds": 0
+  },
+  "modelsByOcclusionImageName": {
+    "R07_AO_floor": 1,
+    "R07_AO_instrument_worktop": 1,
+    "R07_AO_wash_worktop": 1,
+    "R08_Cavity_AO_linear": 23
+  },
+  "roomGlb": {
+    "vertexColorPrimitives": 0,
+    "baseColorTextureNames": [
+      "0769535a-e3b5-4dbe-9b3b-83609379272e",
+      "R07_PP_axial_basecolor",
+      "adhesive_label_base",
+      "clip_blue_base",
+      "flex_aluminum_base",
+      "flex_anodized_base",
+      "flex_black_coat_base",
+      "flex_black_polymer_base",
+      "flex_deck_base",
+      "flex_light_coat_base",
+      "flex_rubber_base",
+      "flex_steel_base",
+      "lab_cabinet_base",
+      "lab_ceiling_base",
+      "lab_ceramic_base",
+      "lab_floor_base",
+      "lab_hardware_base",
+      "lab_sage_base",
+      "lab_stainless_base",
+      "lab_wall_base",
+      "lab_worktop_base",
+      "labware_pp_base",
+      "mark_engrave_base",
+      "mark_ink_base",
+      "mark_plate_base",
+      "room_blue_base",
+      "room_bottle_blue_base",
+      "room_bottle_white_base",
+      "room_red_base",
+      "room_window_frost_base",
+      "room_yellow_base",
+      "tip_anticase_base",
+      "well_pp_base"
+    ],
+    "occlusionTextureNames": [
+      "R07_AO_floor",
+      "R07_AO_instrument_worktop",
+      "R07_AO_wash_worktop",
+      "R08_Cavity_AO_linear"
+    ]
+  },
+  "fixedAtlasInstances": {
+    "ceiling": 48,
+    "floor": 1,
+    "instrument_drawers": 9,
+    "instrument_worktop": 1,
+    "room_back": 1,
+    "room_front": 1,
+    "room_left": 4,
+    "room_right": 3,
+    "shelf": 2,
+    "sink_cabinet": 7,
+    "tall_cabinet": 8,
+    "upper_cabinet": 3,
+    "wash_drawers": 9,
+    "wash_worktop": 1
+  },
+  "benchContact": {
+    "root": "FLEX_LAB_DEVICE",
+    "occluder": "FLEX_BODY_MESH",
+    "receiver": "RESIN_SLAB",
+    "triangles": 5006,
+    "radius": 0.16,
+    "samplesPerTexel": 96
+  },
+  "note": "Counts inspect GLB channels and image identities. Pixel content of arbitrary photographic decals cannot be classified from these fields alone."
+}

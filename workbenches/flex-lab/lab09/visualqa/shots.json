@@ -1,0 +1,47 @@
+{
+  "chamber": {
+    "title": "机内后壁",
+    "eye": [0.509, 1.36, -0.955], "target": [0.48, 1.19, -1.30], "fov": 60
+  },
+  "rails": {
+    "title": "机舱顶侧工作灯",
+    "eye": [0.535, 1.23, -0.965], "target": [0.535, 1.665, -1.33], "fov": 65
+  },
+  "rack": {
+    "title": "1000 µL 枪头盒",
+    "asset": "R04/tips/opentrons_flex_96_tiprack_1000ul",
+    "offset": [0.48, 0.29, 1], "fill": 0.79
+  },
+  "rack-seam": {
+    "title": "枪头盒上下件接合部",
+    "asset": "R04/tips/opentrons_flex_96_tiprack_1000ul",
+    "eye": [0.094, 0.0585, 0.080], "target": [0.063875, 0.0522, -0.00045], "fov": 28
+  },
+  "rack-mounted": {
+    "title": "D1 枪头盒侧缝",
+    "eye": [0.525, 1.144, -0.876], "target": [0.372, 1.099, -1.073], "fov": 33
+  },
+  "heater": {
+    "title": "B1 热振模块与深孔板适配器",
+    "eye": [0.555, 1.16, -1.15], "target": [0.37, 1.062, -1.286], "fov": 34
+  },
+  "heater-body": {
+    "title": "热振模块外壳与平台",
+    "asset": "R03/modules/flex_heater_shaker_module_v1_left",
+    "offset": [0.6, 0.54, 1], "fill": 0.8
+  },
+  "plate": {
+    "title": "NEST 200 µL 平底微孔板",
+    "asset": "R04/core/nest_96_wellplate_200ul_flat",
+    "offset": [0.46, 0.82, 1], "fill": 0.84
+  },
+  "carboy": {
+    "title": "负压模块废液瓶",
+    "asset": "R03/vacuum/common/vacuum_waste_carboy",
+    "offset": [0.55, 0.28, 1], "fill": 0.85
+  },
+  "cover": {
+    "title": "整机与默认装配",
+    "eye": [1.63, 1.68, 0.54], "target": [0.60, 1.375, -1.34], "fov": 36
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "asset": "opentrons_flex_96_tiprack_1000ul",
+  "sourceFile": "assets/labware-images/opentrons_flex_96_tiprack_1000ul.jpg",
+  "sourceImagePixels": [
+    1024,
+    868
+  ],
+  "sourceSHA256": "9b3d416504aab362056c00fb51c7495ba6e8debbe856b4bb563e808776af4d2a",
+  "renderSourceGLBSHA256": "07345ba6d810f010c371ee3c3b7cef17f614c95ffdf36cfe885eaa1235e6391a",
+  "renderImagePixels": [
+    700,
+    594
+  ],
+  "camera": {
+    "projection": "orthographic",
+    "eyeOffsetDirectionYawDegrees": 29,
+    "elevationDegrees": 25.5,
+    "target": "visible model bounds center",
+    "distanceMetres": 0.48,
+    "halfWidthMetres": 0.095,
+    "halfHeightMetres": 0.08061
+  },
+  "render": {
+    "toneMapping": "AgX",
+    "exposure": 0.89,
+    "studioEnvironment": "lab08/pack/studio.hdr",
+    "environmentIntensity": 0.83,
+    "environmentRotationY": 1.12,
+    "directLightPosition": [
+      -2,
+      3,
+      3
+    ],
+    "directColor": "fff8e9",
+    "directIntensity": 1.12
+  },
+  "method": "Source-encoded sRGB channels. On the original pixel grids choose flat face interiors. Exclude the label, corners and joint by location. Keep luminance percentiles 10–90, then report per-channel medians. Origin top-left. No image color grading.",
+  "samples": {
+    "frontMid": {
+      "reference": {
+        "centerPx": [
+          160,
+          328
+        ],
+        "rectInclusive": [
+          148,
+          316,
+          172,
+          340
+        ],
+        "retainedPixels": 552,
+        "medianRGB": [
+          47,
+          178,
+          221
+        ]
+      },
+      "r09": {
+        "centerPx": [
+          117,
+          253
+        ],
+        "rectInclusive": [
+          109,
+          245,
+          125,
+          261
+        ],
+        "retainedPixels": 278,
+        "medianRGB": [
+          88,
+          159,
+          180
+        ]
+      },
+      "referenceLighting": {
+        "centerPx": [
+          117,
+          253
+        ],
+        "rectInclusive": [
+          109,
+          245,
+          125,
+          261
+        ],
+        "retainedPixels": 264,
+        "medianRGB": [
+          35,
+          170,
+          214
+        ]
+      }
+    },
+    "sideMid": {
+      "reference": {
+        "centerPx": [
+          856,
+          363
+        ],
+        "rectInclusive": [
+          844,
+          351,
+          868,
+          375
+        ],
+        "retainedPixels": 561,
+        "medianRGB": [
+          58,
+          203,
+          250
+        ]
+      },
+      "r09": {
+        "centerPx": [
+          551,
+          280
+        ],
+        "rectInclusive": [
+          543,
+          272,
+          559,
+          288
+        ],
+        "retainedPixels": 278,
+        "medianRGB": [
+          100,
+          165,
+          189
+        ]
+      },
+      "referenceLighting": {
+        "centerPx": [
+          551,
+          280
+        ],
+        "rectInclusive": [
+          543,
+          272,
+          559,
+          288
+        ],
+        "retainedPixels": 259,
+        "medianRGB": [
+          53,
+          196,
+          252
+        ]
+      }
+    },
+    "frontBase": {
+      "reference": {
+        "centerPx": [
+          360,
+          612
+        ],
+        "rectInclusive": [
+          348,
+          600,
+          372,
+          624
+        ],
+        "retainedPixels": 576,
+        "medianRGB": [
+          50,
+          50,
+          50
+        ]
+      },
+      "r09": {
+        "centerPx": [
+          217,
+          410
+        ],
+        "rectInclusive": [
+          209,
+          402,
+          225,
+          418
+        ],
+        "retainedPixels": 240,
+        "medianRGB": [
+          53,
+          50,
+          49
+        ]
+      },
+      "referenceLighting": {
+        "centerPx": [
+          217,
+          410
+        ],
+        "rectInclusive": [
+          209,
+          402,
+          225,
+          418
+        ],
+        "retainedPixels": 288,
+        "medianRGB": [
+          54,
+          53,
+          52
+        ]
+      }
+    },
+    "sideBase": {
+      "reference": {
+        "centerPx": [
+          854,
+          558
+        ],
+        "rectInclusive": [
+          842,
+          546,
+          866,
+          570
+        ],
+        "retainedPixels": 578,
+        "medianRGB": [
+          60,
+          60,
+          60
+        ]
+      },
+      "r09": {
+        "centerPx": [
+          551,
+          413
+        ],
+        "rectInclusive": [
+          543,
+          405,
+          559,
+          421
+        ],
+        "retainedPixels": 261,
+        "medianRGB": [
+          67,
+          67,
+          68
+        ]
+      },
+      "referenceLighting": {
+        "centerPx": [
+          551,
+          413
+        ],
+        "rectInclusive": [
+          543,
+          405,
+          559,
+          421
+        ],
+        "retainedPixels": 284,
+        "medianRGB": [
+          70,
+          69,
+          71
+        ]
+      }
+    }
+  },
+  "referenceLighting": {
+    "toneMapping": "THREE.LinearToneMapping",
+    "exposure": 1.03,
+    "directLightPosition": [
+      2.1,
+      2.9,
+      2.2
+    ],
+    "directColor": "ffffff",
+    "directIntensity": 1.55,
+    "environment": "same R08 studio.hdr and rotation",
+    "background": "ffffff",
+    "selection": "Studio lighting trial only; same GLB albedo and camera."
+  },
+  "trialCriterion": "Mean absolute sRGB channel difference across four flat face patches. A descriptive image comparison under the documented light; not spectrophotometric Delta E.",
+  "trials": [
+    {
+      "mode": "agx",
+      "profile": "workbench",
+      "exp": 0.89,
+      "intensity": 1.12,
+      "mean": 22.166666666666668,
+      "samples": [
+        [
+          88,
+          159,
+          180
+        ],
+        [
+          100,
+          165,
+          189
+        ],
+        [
+          52,
+          50,
+          49
+        ],
+        [
+          67,
+          67,
+          68
+        ]
+      ]
+    },
+    {
+      "mode": "agx",
+      "profile": "bright",
+      "exp": 1.1,
+      "intensity": 1.35,
+      "mean": 25.416666666666668,
+      "samples": [
+        [
+          103,
+          171,
+          191
+        ],
+        [
+          112,
+          174,
+          198
+        ],
+        [
+          62,
+          59,
+          58
+        ],
+        [
+          76,
+          76,
+          77
+        ]
+      ]
+    },
+    {
+      "mode": "agx",
+      "profile": "key-right",
+      "exp": 1.03,
+      "intensity": 1.55,
+      "mean": 24.416666666666668,
+      "samples": [
+        [
+          99,
+          168,
+          191
+        ],
+        [
+          120,
+          183,
+          205
+        ],
+        [
+          58,
+          56,
+          56
+        ],
+        [
+          78,
+          78,
+          79
+        ]
+      ]
+    },
+    {
+      "mode": "neutral",
+      "profile": "workbench",
+      "exp": 0.89,
+      "intensity": 1.12,
+      "mean": 33.583333333333336,
+      "samples": [
+        [
+          5,
+          152,
+          190
+        ],
+        [
+          17,
+          159,
+          207
+        ],
+        [
+          23,
+          18,
+          16
+        ],
+        [
+          31,
+          30,
+          33
+        ]
+      ]
+    },
+    {
+      "mode": "neutral",
+      "profile": "bright",
+      "exp": 1.1,
+      "intensity": 1.35,
+      "mean": 22.416666666666668,
+      "samples": [
+        [
+          7,
+          172,
+          214
+        ],
+        [
+          23,
+          175,
+          228
+        ],
+        [
+          29,
+          25,
+          23
+        ],
+        [
+          39,
+          39,
+          41
+        ]
+      ]
+    },
+    {
+      "mode": "neutral",
+      "profile": "key-right",
+      "exp": 1.03,
+      "intensity": 1.55,
+      "mean": 20.583333333333332,
+      "samples": [
+        [
+          6,
+          167,
+          212
+        ],
+        [
+          35,
+          185,
+          239
+        ],
+        [
+          25,
+          21,
+          21
+        ],
+        [
+          42,
+          41,
+          43
+        ]
+      ]
+    },
+    {
+      "mode": "linear",
+      "profile": "workbench",
+      "exp": 0.89,
+      "intensity": 1.12,
+      "mean": 13.5,
+      "samples": [
+        [
+          32,
+          155,
+          192
+        ],
+        [
+          48,
+          163,
+          211
+        ],
+        [
+          50,
+          48,
+          47
+        ],
+        [
+          61,
+          61,
+          62
+        ]
+      ]
+    },
+    {
+      "mode": "linear",
+      "profile": "bright",
+      "exp": 1.1,
+      "intensity": 1.35,
+      "mean": 8.5,
+      "samples": [
+        [
+          37,
+          175,
+          216
+        ],
+        [
+          54,
+          180,
+          231
+        ],
+        [
+          57,
+          55,
+          54
+        ],
+        [
+          68,
+          68,
+          69
+        ]
+      ]
+    },
+    {
+      "mode": "linear",
+      "profile": "key-right",
+      "exp": 1.03,
+      "intensity": 1.55,
+      "mean": 6.5,
+      "samples": [
+        [
+          35,
+          170,
+          214
+        ],
+        [
+          53,
+          196,
+          252
+        ],
+        [
+          54,
+          52,
+          52
+        ],
+        [
+          70,
+          69,
+          71
+        ]
+      ]
+    }
+  ],
+  "fourViews": {
+    "catalog": {
+      "eye": [
+        0.27391437109246397,
+        0.2561453261997607,
+        0.3360460616475247
+      ],
+      "at": [
+        0.0638749971985817,
+        0.0494999997317791,
+        -0.04287499934434891
+      ],
+      "yaw": 29,
+      "elevation": 25.5
+    },
+    "front": {
+      "eye": [
+        0.0638749971985817,
+        0.08298310712895923,
+        0.4359557447803667
+      ],
+      "at": [
+        0.0638749971985817,
+        0.0494999997317791,
+        -0.04287499934434891
+      ],
+      "yaw": 0,
+      "elevation": 4
+    },
+    "right": {
+      "eye": [
+        0.5427057413232973,
+        0.08298310712895923,
+        -0.04287499934434888
+      ],
+      "at": [
+        0.0638749971985817,
+        0.0494999997317791,
+        -0.04287499934434891
+      ],
+      "yaw": 90,
+      "elevation": 4
+    },
+    "backTop": {
+      "eye": [
+        -0.06625401040594603,
+        0.44743803455819914,
+        -0.2776339434089951
+      ],
+      "at": [
+        0.0638749971985817,
+        0.0494999997317791,
+        -0.04287499934434891
+      ],
+      "yaw": -151,
+      "elevation": 56,
+      "orthographicZoom": 0.9
+    }
+  },
+  "finalTrimmedMeanAbsoluteErrorRGB": {
+    "r09": 22.333333333333332,
+    "referenceLighting": 6.666666666666667
+  },
+  "trialSampling": "The nine early lighting comparisons used an untrimmed 11 × 11 render patch and an untrimmed catalog estimate. The displayed comparison uses the stored 17 × 17 and 25 × 25 percentile-trimmed patches."
+}

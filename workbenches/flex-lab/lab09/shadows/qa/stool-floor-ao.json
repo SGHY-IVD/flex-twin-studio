@@ -1,0 +1,33 @@
+{
+  "size": [
+    896,
+    696
+  ],
+  "stoolWorldXZmetres": [
+    -1.410235,
+    -0.542592
+  ],
+  "floorUV1": [
+    0.257692,
+    0.379958
+  ],
+  "stoolWorldFootBoundsXZmetres": [
+    [
+      -1.650236,
+      -0.786627
+    ],
+    [
+      -1.170233,
+      -0.298557
+    ]
+  ],
+  "changedTexels": 10672,
+  "changedBoundsXY": [
+    165,
+    199,
+    297,
+    331
+  ],
+  "largestCorrection8bit": 219,
+  "darkenedPixels": 0
+}

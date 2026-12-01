@@ -1,0 +1,155 @@
+{
+  "scope": "Isolated R09 chamber layer over the R08 model library and renderer. Screenshots do not include the other concurrent R09 improvements.",
+  "frame": [
+    680,
+    420
+  ],
+  "exposure": 0.89,
+  "camera": {
+    "rear": {
+      "eye": [
+        0.509,
+        1.36,
+        -0.955
+      ],
+      "target": [
+        0.48,
+        1.19,
+        -1.3
+      ],
+      "fov": 60
+    },
+    "rails": {
+      "eye": [
+        0.535,
+        1.23,
+        -0.965
+      ],
+      "target": [
+        0.535,
+        1.665,
+        -1.33
+      ],
+      "fov": 65
+    }
+  },
+  "sampling": "sRGB pixel values weighted 0.2126, 0.7152, 0.0722; ranges are Python half-open. No exposure or pixel adjustments between conditions.",
+  "rear_stripe_rectangles": "x=238:490; median of 3-pixel rows centered at y=155,170,190",
+  "rear_stripe": {
+    "R08": {
+      "flanks_and_center_srgb_luma": [
+        39.8,
+        60.01,
+        32.08
+      ],
+      "center_above_mean_flanks": 24.07
+    },
+    "R08_all_direct_off": {
+      "flanks_and_center_srgb_luma": [
+        36.94,
+        58.05,
+        29.87
+      ],
+      "center_above_mean_flanks": 24.64
+    },
+    "R08_rear_probe_off": {
+      "flanks_and_center_srgb_luma": [
+        1.0,
+        1.0,
+        0.79
+      ],
+      "center_above_mean_flanks": 0.11
+    },
+    "R09": {
+      "flanks_and_center_srgb_luma": [
+        39.01,
+        41.8,
+        34.08
+      ],
+      "center_above_mean_flanks": 5.25
+    }
+  },
+  "rail_toggle": {
+    "left diffuser": {
+      "pose": "rails",
+      "rectangle": [
+        13,
+        32,
+        19,
+        42
+      ],
+      "on": 229.86,
+      "off": 155.66,
+      "median_per_pixel_difference": 74.2
+    },
+    "right diffuser": {
+      "pose": "rails",
+      "rectangle": [
+        664,
+        31,
+        670,
+        40
+      ],
+      "on": 231.86,
+      "off": 177.87,
+      "median_per_pixel_difference": 53.99
+    },
+    "room ceiling": {
+      "pose": "rails",
+      "rectangle": [
+        250,
+        10,
+        465,
+        170
+      ],
+      "on": 181.65,
+      "off": 181.65,
+      "median_per_pixel_difference": 0.0
+    },
+    "foreground tips": {
+      "pose": "inside",
+      "rectangle": [
+        135,
+        325,
+        214,
+        411
+      ],
+      "on": 97.73,
+      "off": 75.66,
+      "median_per_pixel_difference": 14.0
+    },
+    "mixed deck": {
+      "pose": "inside",
+      "rectangle": [
+        155,
+        230,
+        555,
+        405
+      ],
+      "on": 69.94,
+      "off": 61.58,
+      "median_per_pixel_difference": 4.0
+    },
+    "rear wall": {
+      "pose": "inside",
+      "rectangle": [
+        220,
+        142,
+        500,
+        210
+      ],
+      "on": 36.01,
+      "off": 33.94,
+      "median_per_pixel_difference": 2.0
+    }
+  },
+  "png_sha256": {
+    "inside-base.png": "b23486eeef8f8ad5a12c3d6ff220807450918cd57bb4c3e53ca646e2ee0d7a32",
+    "inside-r09-on.png": "0b24d7e72b2cde47b808d67f663c1dc25afb9daf3d61a22f155397332a1ece6f",
+    "rails-r09-on.png": "cdb3a8ab526c5001f94d21845e8a6c4bb1f40922a84cc335bdcbc1ac48e7d369",
+    "rails-r09-off.png": "a689c20c2253a8dc6c33a04ada1566c9dc73c2f3ee49ee1a63cd1f9e8c5c4369",
+    "inside-r09-off.png": "73680e99e560e4545ce3df5cf0a7e597ebbcdc84340a0c090fdf192d2bed1fec",
+    "inside-noenv.png": "50fa0f79809e7da29b404a7a50a42b89c3687f15dc539ef36ca3fc144e351fa1",
+    "inside-nodirect.png": "47d07fde5d6230567e6d2a3e7b5675ae54c4493e161b4c222660a425371f67b3"
+  }
+}

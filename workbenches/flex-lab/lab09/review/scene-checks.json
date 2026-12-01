@@ -1,0 +1,29 @@
+{
+  "baseline": "867b1251c983359e6bc591a3ca63b4c2695ba4cc661096700c2f39c57ae8a5f5",
+  "release": "e7181ea91ec13c3b59c8b252257847e310a7baa9ac3a1758ac6ae26f3c73b26f",
+  "mean_absolute_rgb_difference": {
+    "rack-mounted": [
+      5.780879915409236,
+      6.17182641746685,
+      6.734627914951989
+    ],
+    "heater": [
+      15.008680555555555,
+      14.730089734796525,
+      14.930196902149063
+    ],
+    "cover": [
+      1.900238340192044,
+      1.732011316872428,
+      1.7051697530864198
+    ]
+  },
+  "camera_and_exposure_match": true,
+  "in_scene_selection": {
+    "input": "locked",
+    "target": "R05/device/flex",
+    "targetTitle": "Flex \u524d\u95e8",
+    "selected": "R05/device/flex",
+    "frame": true
+  }
+}

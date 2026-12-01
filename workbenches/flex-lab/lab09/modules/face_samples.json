@@ -1,0 +1,838 @@
+{
+  "method": "Median 9 x 9 RGB values in the original 8-bit source, upper-left origin. Uncalibrated product imagery. The PBR estimates preserve material response under scene lighting; pixel values include lighting, metallic reflections, exposure, and compressed or composited imaging. Stacker window is seen loaded; the window patch is not a measurement of transmission.",
+  "views": [
+    {
+      "id": "real_heater",
+      "source": "https://insights.opentrons.com/lp/webinar-09-20-22-heater-shaker-intro",
+      "image": "https://insights.opentrons.com/hubfs/HeaterShaker-6-22--03.jpg",
+      "view": "Installed Heater-Shaker in a photographed laboratory",
+      "medium": "laboratory photograph",
+      "pixelDimensions": [
+        5433,
+        3622
+      ],
+      "sha256": "3b1e3f9534b4b3d7783f25912fd19dbbc96f0abb1506a622f6dce6cbbdfffbed",
+      "samples": [
+        {
+          "face": "silver enclosure",
+          "centerPx": [
+            3400,
+            2223
+          ],
+          "sampleSRGB": [
+            107,
+            101,
+            95
+          ],
+          "finish": "pale_metal_case",
+          "estimatedAlbedoSRGB": "C7C9C8",
+          "glTFLinear": [
+            0.571125,
+            0.584078,
+            0.57758
+          ],
+          "metallic": 0.57,
+          "roughness": 0.47
+        },
+        {
+          "face": "dark short end panel",
+          "centerPx": [
+            2390,
+            2556
+          ],
+          "sampleSRGB": [
+            23,
+            21,
+            22
+          ],
+          "finish": "neutral_charcoal",
+          "estimatedAlbedoSRGB": "373838",
+          "glTFLinear": [
+            0.038204,
+            0.039546,
+            0.039546
+          ],
+          "metallic": 0.08,
+          "roughness": 0.45
+        },
+        {
+          "face": "upper plate retaining rail",
+          "centerPx": [
+            3618,
+            1778
+          ],
+          "sampleSRGB": [
+            49,
+            39,
+            31
+          ],
+          "finish": "black_rail",
+          "estimatedAlbedoSRGB": "292929",
+          "glTFLinear": [
+            0.022174,
+            0.022174,
+            0.022174
+          ],
+          "metallic": 0.18,
+          "roughness": 0.42
+        }
+      ]
+    },
+    {
+      "id": "heater_rear",
+      "source": "https://opentrons.com/products/heater-shaker-module",
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/225/images/853/HeaterSHaker__08324.1729268547.1280.1280.png?c=1",
+      "view": "Rear ports and long right side, elevated three-quarter view",
+      "medium": "official product gallery visualization",
+      "pixelDimensions": [
+        1280,
+        1280
+      ],
+      "sha256": "6b1481288d213c96a485a8784f6e37eddeb2120e2da6ed46474135541390f5f0",
+      "samples": [
+        {
+          "face": "silver enclosure",
+          "centerPx": [
+            949,
+            738
+          ],
+          "sampleSRGB": [
+            194,
+            194,
+            194
+          ],
+          "finish": "pale_metal_case",
+          "estimatedAlbedoSRGB": "C7C9C8",
+          "glTFLinear": [
+            0.571125,
+            0.584078,
+            0.57758
+          ],
+          "metallic": 0.57,
+          "roughness": 0.47
+        },
+        {
+          "face": "rear port fascia",
+          "centerPx": [
+            306,
+            779
+          ],
+          "sampleSRGB": [
+            70,
+            70,
+            70
+          ],
+          "finish": "neutral_charcoal",
+          "estimatedAlbedoSRGB": "373838",
+          "glTFLinear": [
+            0.038204,
+            0.039546,
+            0.039546
+          ],
+          "metallic": 0.08,
+          "roughness": 0.45
+        },
+        {
+          "face": "top contact platform",
+          "centerPx": [
+            663,
+            495
+          ],
+          "sampleSRGB": [
+            89,
+            89,
+            89
+          ],
+          "finish": "warm_contact_surface",
+          "estimatedAlbedoSRGB": "585856",
+          "glTFLinear": [
+            0.097587,
+            0.097587,
+            0.093059
+          ],
+          "metallic": 0.16,
+          "roughness": 0.51
+        },
+        {
+          "face": "raised rail",
+          "centerPx": [
+            985,
+            340
+          ],
+          "sampleSRGB": [
+            41,
+            41,
+            41
+          ],
+          "finish": "black_rail",
+          "estimatedAlbedoSRGB": "292929",
+          "glTFLinear": [
+            0.022174,
+            0.022174,
+            0.022174
+          ],
+          "metallic": 0.18,
+          "roughness": 0.42
+        }
+      ]
+    },
+    {
+      "id": "deep",
+      "source": "https://opentrons.com/products/deep-well-adapter",
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/237/images/594/DEEPWELL_ADAPTOR__36977.1729268545.1280.1280.png?c=1",
+      "view": "Bare deep-well adapter, elevated three-quarter view",
+      "medium": "official product gallery visualization",
+      "pixelDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "2548330dc86e3fce6980ef938395b893f60dbbb11de2e29140f913198bff15df",
+      "samples": [
+        {
+          "face": "96-seat machined land",
+          "centerPx": [
+            683,
+            413
+          ],
+          "sampleSRGB": [
+            202,
+            201,
+            200
+          ],
+          "finish": "satin_thermal_aluminum",
+          "estimatedAlbedoSRGB": "D5D5D2",
+          "glTFLinear": [
+            0.665387,
+            0.665387,
+            0.64448
+          ],
+          "metallic": 0.84,
+          "roughness": 0.55
+        },
+        {
+          "face": "long edge face",
+          "centerPx": [
+            787,
+            444
+          ],
+          "sampleSRGB": [
+            157,
+            156,
+            156
+          ],
+          "finish": "satin_thermal_aluminum",
+          "estimatedAlbedoSRGB": "D5D5D2",
+          "glTFLinear": [
+            0.665387,
+            0.665387,
+            0.64448
+          ],
+          "metallic": 0.84,
+          "roughness": 0.55
+        }
+      ]
+    },
+    {
+      "id": "hepa_top",
+      "source": "https://opentrons.com/products/opentrons-flex-hepa-uv-module",
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/368/images/838/HEPAUV__99528.1729268552.1280.1280.png?c=1",
+      "view": "Standalone top three-quarter view",
+      "medium": "official product gallery visualization",
+      "pixelDimensions": [
+        1280,
+        1280
+      ],
+      "sha256": "681529501f3914b442bed5f5d48df3072b40cb29fe591e6e189feb114bc81ac0",
+      "samples": [
+        {
+          "face": "service lid",
+          "centerPx": [
+            670,
+            558
+          ],
+          "sampleSRGB": [
+            96,
+            96,
+            96
+          ],
+          "finish": "graphite_lid",
+          "estimatedAlbedoSRGB": "414445",
+          "glTFLinear": [
+            0.052861,
+            0.057805,
+            0.059511
+          ],
+          "metallic": 0.04,
+          "roughness": 0.45
+        },
+        {
+          "face": "stationary top surround",
+          "centerPx": [
+            642,
+            444
+          ],
+          "sampleSRGB": [
+            101,
+            101,
+            101
+          ],
+          "finish": "graphite_lid",
+          "estimatedAlbedoSRGB": "414445",
+          "glTFLinear": [
+            0.052861,
+            0.057805,
+            0.059511
+          ],
+          "metallic": 0.04,
+          "roughness": 0.45
+        },
+        {
+          "face": "side enclosure",
+          "centerPx": [
+            803,
+            747
+          ],
+          "sampleSRGB": [
+            168,
+            168,
+            168
+          ],
+          "finish": "soft_white_coat",
+          "estimatedAlbedoSRGB": "D8D9D5",
+          "glTFLinear": [
+            0.686685,
+            0.693872,
+            0.665387
+          ],
+          "metallic": 0.0,
+          "roughness": 0.48
+        }
+      ]
+    },
+    {
+      "id": "reader",
+      "source": "https://opentrons.com/products/opentrons-flex-absorbance-plate-reader-module-gen1",
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/383/images/898/PLATEREADER-1__76525.1730225067.1280.1280.png?c=1",
+      "view": "Elevated side view, cover visible at right",
+      "medium": "official product gallery visualization",
+      "pixelDimensions": [
+        1280,
+        1280
+      ],
+      "sha256": "91c9c8fe28e24bafda27b868eb338df2d61ee70c542823e28541be2df520892c",
+      "samples": [
+        {
+          "face": "illumination cover top",
+          "centerPx": [
+            900,
+            350
+          ],
+          "sampleSRGB": [
+            123,
+            124,
+            124
+          ],
+          "finish": "graphite_lid",
+          "estimatedAlbedoSRGB": "414445",
+          "glTFLinear": [
+            0.052861,
+            0.057805,
+            0.059511
+          ],
+          "metallic": 0.04,
+          "roughness": 0.45
+        },
+        {
+          "face": "detection body",
+          "centerPx": [
+            844,
+            513
+          ],
+          "sampleSRGB": [
+            202,
+            203,
+            203
+          ],
+          "finish": "soft_white_coat",
+          "estimatedAlbedoSRGB": "D8D9D5",
+          "glTFLinear": [
+            0.686685,
+            0.693872,
+            0.665387
+          ],
+          "metallic": 0.0,
+          "roughness": 0.48
+        }
+      ]
+    },
+    {
+      "id": "reader_rot",
+      "source": "https://opentrons.com/products/opentrons-flex-absorbance-plate-reader-module-gen1",
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/383/images/901/PLATEREADER-3__37273.1730225067.1280.1280.png?c=1",
+      "view": "Overhead view, cover visible at right",
+      "medium": "official product gallery visualization",
+      "pixelDimensions": [
+        1280,
+        1280
+      ],
+      "sha256": "89317ba4d38aaad351cc618bb98d81020802242eb22575b847ab36d8af6ed339",
+      "samples": [
+        {
+          "face": "illumination cover top",
+          "centerPx": [
+            881,
+            600
+          ],
+          "sampleSRGB": [
+            45,
+            46,
+            46
+          ],
+          "finish": "graphite_lid",
+          "estimatedAlbedoSRGB": "414445",
+          "glTFLinear": [
+            0.052861,
+            0.057805,
+            0.059511
+          ],
+          "metallic": 0.04,
+          "roughness": 0.45
+        }
+      ]
+    },
+    {
+      "id": "stacker",
+      "source": "https://opentrons.com/products/opentrons-flex-stacker-1",
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/402/images/921/DVT_Plate_Stacker_Module__98089.1737653068.1280.1280__34937.1738872851.1280.1280.png?c=1",
+      "view": "Elevated side view, loaded hopper and extended pallet",
+      "medium": "official product gallery visualization",
+      "pixelDimensions": [
+        1280,
+        960
+      ],
+      "sha256": "4c32ba0a93d09c2e5f8c660baff811acf1dc43461590e53360ae2092b1613443",
+      "samples": [
+        {
+          "face": "tower large side",
+          "centerPx": [
+            669,
+            327
+          ],
+          "sampleSRGB": [
+            207,
+            207,
+            207
+          ],
+          "finish": "silver_white_coat",
+          "estimatedAlbedoSRGB": "CFD0CF",
+          "glTFLinear": [
+            0.62396,
+            0.630757,
+            0.62396
+          ],
+          "metallic": 0.1,
+          "roughness": 0.46
+        },
+        {
+          "face": "narrow dark door/loaded window region",
+          "centerPx": [
+            735,
+            393
+          ],
+          "sampleSRGB": [
+            54,
+            54,
+            54
+          ],
+          "finish": "neutral_smoke_window",
+          "estimatedAlbedoSRGB": "D8DBDB",
+          "glTFLinear": [
+            0.686685,
+            0.708376,
+            0.708376
+          ],
+          "metallic": 0.0,
+          "roughness": 0.18
+        }
+      ]
+    },
+    {
+      "id": "vac_exploded",
+      "source": "https://opentrons.com/products/opentrons-flex-vacuum-module-gen1",
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/447/images/995/Pump_For_Web.1151__90648.1786546468.1280.1280.png?c=1",
+      "view": "Standalone vacuum pump, coupler visible",
+      "medium": "official product gallery visualization",
+      "pixelDimensions": [
+        1280,
+        1280
+      ],
+      "sha256": "f6b41cace2f205c1a4f0bfe34e135a45af9d12025af13a85329147c0aa9a5dbb",
+      "samples": [
+        {
+          "face": "pump silver face",
+          "centerPx": [
+            831,
+            660
+          ],
+          "sampleSRGB": [
+            195,
+            196,
+            196
+          ],
+          "finish": "pale_metal_case",
+          "estimatedAlbedoSRGB": "C7C9C8",
+          "glTFLinear": [
+            0.571125,
+            0.584078,
+            0.57758
+          ],
+          "metallic": 0.57,
+          "roughness": 0.47
+        },
+        {
+          "face": "pump lid",
+          "centerPx": [
+            684,
+            349
+          ],
+          "sampleSRGB": [
+            60,
+            60,
+            60
+          ],
+          "finish": "graphite_lid",
+          "estimatedAlbedoSRGB": "414445",
+          "glTFLinear": [
+            0.052861,
+            0.057805,
+            0.059511
+          ],
+          "metallic": 0.04,
+          "roughness": 0.45
+        },
+        {
+          "face": "coupler recess",
+          "centerPx": [
+            844,
+            817
+          ],
+          "sampleSRGB": [
+            18,
+            17,
+            16
+          ],
+          "finish": "dark_control",
+          "estimatedAlbedoSRGB": "2B2C2D",
+          "glTFLinear": [
+            0.024158,
+            0.025187,
+            0.026241
+          ],
+          "metallic": 0.0,
+          "roughness": 0.35
+        },
+        {
+          "face": "coupler ring",
+          "centerPx": [
+            793,
+            879
+          ],
+          "sampleSRGB": [
+            110,
+            94,
+            54
+          ],
+          "finish": "brass_fitting",
+          "estimatedAlbedoSRGB": "BD9E61",
+          "glTFLinear": [
+            0.508881,
+            0.341914,
+            0.119538
+          ],
+          "metallic": 0.83,
+          "roughness": 0.39
+        }
+      ]
+    },
+    {
+      "id": "vac_set",
+      "source": "https://opentrons.com/products/opentrons-flex-vacuum-module-gen1",
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/447/images/994/Pump_For_Web.1153__69223.1786546468.1280.1280.png?c=1",
+      "view": "Installed manifold cover, upper left foreground",
+      "medium": "official product gallery visualization",
+      "pixelDimensions": [
+        1280,
+        1280
+      ],
+      "sha256": "976d56910ad921bf6d70f8977314ed2c367f310a18a6e10080c519830cb840e5",
+      "samples": [
+        {
+          "face": "collar face",
+          "centerPx": [
+            518,
+            744
+          ],
+          "sampleSRGB": [
+            193,
+            193,
+            190
+          ],
+          "finish": "soft_white_coat",
+          "estimatedAlbedoSRGB": "D8D9D5",
+          "glTFLinear": [
+            0.686685,
+            0.693872,
+            0.665387
+          ],
+          "metallic": 0.0,
+          "roughness": 0.48
+        }
+      ]
+    },
+    {
+      "id": "vac_kit",
+      "source": "https://opentrons.com/products/opentrons-flex-vacuum-module-gen1",
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/447/images/997/Pump_For_Web.1152__54857.1786546468.1280.1280.png?c=1",
+      "view": "Bottle holder structure, raised retainer and lower seat",
+      "medium": "official product gallery visualization",
+      "pixelDimensions": [
+        1280,
+        1280
+      ],
+      "sha256": "668c642a033c65d4e0aa8516e8ff619c231a4b05757210833b879f44dbec2cb7",
+      "samples": [
+        {
+          "face": "retaining shelf",
+          "centerPx": [
+            916,
+            766
+          ],
+          "sampleSRGB": [
+            102,
+            102,
+            102
+          ],
+          "finish": "neutral_charcoal",
+          "estimatedAlbedoSRGB": "373838",
+          "glTFLinear": [
+            0.038204,
+            0.039546,
+            0.039546
+          ],
+          "metallic": 0.08,
+          "roughness": 0.45
+        },
+        {
+          "face": "lower frame skirt",
+          "centerPx": [
+            615,
+            1141
+          ],
+          "sampleSRGB": [
+            159,
+            160,
+            161
+          ],
+          "finish": "pale_metal_case",
+          "estimatedAlbedoSRGB": "C7C9C8",
+          "glTFLinear": [
+            0.571125,
+            0.584078,
+            0.57758
+          ],
+          "metallic": 0.57,
+          "roughness": 0.47
+        }
+      ]
+    },
+    {
+      "id": "mag_iso",
+      "source": "https://opentrons.com/products/opentrons-flex-magnetic-block-gen1",
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/260/images/843/MAGBLOCK__84586.1729268558.1280.1280.png?c=1",
+      "view": "Magnetic block, elevated three-quarter view",
+      "medium": "official product gallery visualization",
+      "pixelDimensions": [
+        1280,
+        1280
+      ],
+      "sha256": "9f21ca2099fcb663878704c89b6c77ccd00c4dc0791149ff6c717970f4ac8631",
+      "samples": [
+        {
+          "face": "lower housing",
+          "centerPx": [
+            765,
+            844
+          ],
+          "sampleSRGB": [
+            191,
+            191,
+            192
+          ],
+          "finish": "pale_metal_case",
+          "estimatedAlbedoSRGB": "C7C9C8",
+          "glTFLinear": [
+            0.571125,
+            0.584078,
+            0.57758
+          ],
+          "metallic": 0.57,
+          "roughness": 0.47
+        },
+        {
+          "face": "magnet bed",
+          "centerPx": [
+            698,
+            779
+          ],
+          "sampleSRGB": [
+            63,
+            63,
+            63
+          ],
+          "finish": "magnet_bed",
+          "estimatedAlbedoSRGB": "393B3A",
+          "glTFLinear": [
+            0.040915,
+            0.043735,
+            0.042311
+          ],
+          "metallic": 0.1,
+          "roughness": 0.47
+        }
+      ]
+    },
+    {
+      "id": "cycler",
+      "source": "https://opentrons.com/products/thermocycler-module-1",
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/241/images/849/Thermocycler-1__21867.1729268547.1280.1280.png?c=1",
+      "view": "Open lid, front and right side",
+      "medium": "official product gallery visualization",
+      "pixelDimensions": [
+        1280,
+        1280
+      ],
+      "sha256": "230b19bf48fbdfc2afe95f488028fb84d5d238dc47d1436e629067bf8538d864",
+      "samples": [
+        {
+          "face": "lid heated contact face",
+          "centerPx": [
+            780,
+            393
+          ],
+          "sampleSRGB": [
+            147,
+            76,
+            79
+          ],
+          "finish": "heated_lid_insert",
+          "estimatedAlbedoSRGB": "984E4F",
+          "glTFLinear": [
+            0.313989,
+            0.076185,
+            0.078187
+          ],
+          "metallic": 0.02,
+          "roughness": 0.6
+        },
+        {
+          "face": "front fascia",
+          "centerPx": [
+            457,
+            903
+          ],
+          "sampleSRGB": [
+            69,
+            69,
+            70
+          ],
+          "finish": "neutral_charcoal",
+          "estimatedAlbedoSRGB": "373838",
+          "glTFLinear": [
+            0.038204,
+            0.039546,
+            0.039546
+          ],
+          "metallic": 0.08,
+          "roughness": 0.45
+        },
+        {
+          "face": "side panel",
+          "centerPx": [
+            810,
+            856
+          ],
+          "sampleSRGB": [
+            193,
+            193,
+            193
+          ],
+          "finish": "silver_white_coat",
+          "estimatedAlbedoSRGB": "CFD0CF",
+          "glTFLinear": [
+            0.62396,
+            0.630757,
+            0.62396
+          ],
+          "metallic": 0.1,
+          "roughness": 0.46
+        }
+      ]
+    },
+    {
+      "id": "temp",
+      "source": "https://opentrons.com/products/temperature-module-gen2",
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/140/images/859/Temperature-3__43288.1729268554.1280.1280.png?c=1",
+      "view": "Temperature module, vent end and long side",
+      "medium": "official product gallery visualization",
+      "pixelDimensions": [
+        1280,
+        1280
+      ],
+      "sha256": "e4eece52702232f26fbdfe57a9268421408084689cb86681aecc669daa3345c6",
+      "samples": [
+        {
+          "face": "enclosure side",
+          "centerPx": [
+            949,
+            730
+          ],
+          "sampleSRGB": [
+            197,
+            197,
+            197
+          ],
+          "finish": "pale_metal_case",
+          "estimatedAlbedoSRGB": "C7C9C8",
+          "glTFLinear": [
+            0.571125,
+            0.584078,
+            0.57758
+          ],
+          "metallic": 0.57,
+          "roughness": 0.47
+        },
+        {
+          "face": "upper deck",
+          "centerPx": [
+            519,
+            715
+          ],
+          "sampleSRGB": [
+            50,
+            50,
+            50
+          ],
+          "finish": "graphite_lid",
+          "estimatedAlbedoSRGB": "414445",
+          "glTFLinear": [
+            0.052861,
+            0.057805,
+            0.059511
+          ],
+          "metallic": 0.04,
+          "roughness": 0.45
+        }
+      ]
+    }
+  ]
+}

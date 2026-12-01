@@ -1,0 +1,24 @@
+{
+  "release": "R09",
+  "pageSHA256": "57010d9131d9710f879741394b739ddaea426f3de9d4243da8cab5f345299360",
+  "sourceForCapture": "e7181ea91ec13c3b59c8b252257847e310a7baa9ac3a1758ac6ae26f3c73b26f",
+  "coverOnlyReplacement": true,
+  "files": {
+    "Flex_Lab_R09_Offline.zip": {
+      "size": 38470447,
+      "sha256": "cf091765c9715538151b4fa35930781574bc1364ee1c156b0fcf572550abf62a"
+    },
+    "Flex_Lab_R09_Visual_Review.pdf": {
+      "size": 5917763,
+      "sha256": "1bb7b94bed030380edc408cb56b023c3d5b5702384188ca917d43287fa8d527d"
+    },
+    "Flex_Lab_R09_Visual_Atlas.html": {
+      "size": 8135267,
+      "sha256": "c590426f5141ea0e84f83b5686883245b484ebaf4cdfc1f81e4ee84e72614491"
+    },
+    "Flex_Lab_R09_Assets.zip": {
+      "size": 214654674,
+      "sha256": "24076aeca3931a50d14f7a20ad3ca86cfd64eb75cf4a2b78f2a54ad6e96a7a03"
+    }
+  }
+}

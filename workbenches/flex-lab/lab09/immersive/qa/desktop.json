@@ -1,0 +1,16 @@
+{
+  "browser": "158.0.8127.0",
+  "renderer": "SwiftShader",
+  "checks": [
+    "pointer capture and full-width scene",
+    "center-ray selection with visible corner frame",
+    "front door opened in the scene",
+    "mouse look with no button held",
+    "walking with capture",
+    "Escape releases capture and restores catalogue",
+    "re-enter and browser-driven release",
+    "simulated permission denial and successful native retry"
+  ],
+  "network": [],
+  "errors": []
+}

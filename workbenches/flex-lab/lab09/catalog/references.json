@@ -1,0 +1,936 @@
+{
+ "v0": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/flex-physical-components.png",
+  "view": "The frame, front door, and side windows enclose Flex. The deck is the inside bottom surface of the robot. The gantry runs across the working space of the robot. The status light is on the front top, and the touchscreen is on the front right. The internal camera is located in the top right corner. Handle caps are on the side of the robot on each outside bottom corner.",
+  "page": "https://docs.opentrons.com/flex/system-description/robot/",
+  "visibleFace": "前斜视，前框、侧窗和外罩"
+ },
+ "v1": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/flex/images/deck-diagram.png",
+  "view": "Areas of the deck within Flex.",
+  "page": "https://docs.opentrons.com/flex/system-description/robot/"
+ },
+ "v2": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/flex/images/deck-staging-area.png",
+  "view": "Staging area slots in column 4.",
+  "page": "https://docs.opentrons.com/flex/system-description/robot/"
+ },
+ "v3": {
+  "publisher": "Opentrons",
+  "medium": "annotated-product-view",
+  "url": "https://docs.opentrons.com/flex/images/camera-location.png",
+  "view": "Image showing robot front and interior camera",
+  "page": "https://docs.opentrons.com/flex/system-description/robot/",
+  "visibleFace": "前方位置标注以及相机近景"
+ },
+ "v4": {
+  "publisher": "Opentrons",
+  "medium": "camera-photograph",
+  "url": "https://docs.opentrons.com/flex/images/camera-default.png",
+  "view": "Default camera view",
+  "page": "https://docs.opentrons.com/flex/system-description/robot/",
+  "visibleFace": "内置相机实拍，从舱顶斜看甲板和浅色侧壁"
+ },
+ "v5": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/waste-chute-elements.png",
+  "view": "The waste chute, deck plate adapter, and deck plate adapter with staging area.",
+  "page": "https://docs.opentrons.com/flex/system-description/robot/",
+  "visibleFace": "拆分斜视，废物滑槽与托板"
+ },
+ "v6": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/staging-slot.png",
+  "view": "Flex staging area slot.",
+  "page": "https://docs.opentrons.com/flex/system-description/robot/",
+  "visibleFace": "顶侧斜视，扩展槽及夹片"
+ },
+ "v9": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/labware-1-well-reservoir.png",
+  "view": "Single-well reservoir labware.",
+  "page": "https://docs.opentrons.com/flex/labware/types/",
+  "visibleFace": "斜上方单槽储液槽总形"
+ },
+ "v13": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/flex-tipracks-hero.png",
+  "view": "Flex 20 µL, 50 µL, 200 µL, and 1000 µL tip racks",
+  "page": "https://docs.opentrons.com/flex/labware/types/",
+  "visibleFace": "斜前上方，不同容量的标签侧与顶部"
+ },
+ "v14": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/96-channel-tip-rack-adapter.png",
+  "view": "The 96-channel tip rack adapter.",
+  "page": "https://docs.opentrons.com/flex/labware/types/",
+  "visibleFace": "产品斜视，底面和两侧立板"
+ },
+ "v19": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/stacker/images/stacker-hero.png",
+  "view": "Stacker hero image",
+  "page": "https://docs.opentrons.com/stacker/",
+  "visibleFace": "堆栈直立前侧斜视及伸出托盘"
+ },
+ "v20": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-render",
+  "url": "https://staging.docs.opentrons.com/vacuum/images/vacuum-module-cover.png",
+  "view": "Vacuum module, waste carboy, and deck manifold render",
+  "page": "https://staging.docs.opentrons.com/vacuum/",
+  "visibleFace": "真空整套产品渲染，废液瓶及控制盒斜视"
+ },
+ "v21": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/07/8d/cc/e5df3a91733ead40685a75a33b.png@4e_500w_500h.src",
+  "view": "96-Well 0.1ml Full skirt PCR Plates",
+  "page": "https://www.nest-biotech.com/pcr-plates/58773587.html",
+  "visibleFace": "黑底孔口斜上近景"
+ },
+ "v22": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/c6/b0/7e/1a53a7f072901bdc2981509f6f.png@4e_500w_500h.src",
+  "view": "96-Well 0.1ml Full skirt PCR Plates",
+  "page": "https://www.nest-biotech.com/pcr-plates/58773587.html",
+  "visibleFace": "PCR 板角部上斜，裙边和孔缘"
+ },
+ "v23": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/38/2e/e5/a8c798da9858c61fcd52d1a673.png@4e_500w_500h.src",
+  "view": "96-Well 0.1ml Full skirt PCR Plates",
+  "page": "https://www.nest-biotech.com/pcr-plates/58773587.html",
+  "visibleFace": "多板正面斜视，有裙边"
+ },
+ "v24": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/67/5c/4d/217a623fdb7333f02a90223052.png@4e_500w_500h.src",
+  "view": "96-Well 0.1ml Full skirt PCR Plates",
+  "page": "https://www.nest-biotech.com/pcr-plates/58773587.html",
+  "visibleFace": "黑背景整板斜上，整体外廓"
+ },
+ "v25": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/13/7e/69/9b7fa7a3d87153f8b3ae14666d.png@4e_500w_500h.src",
+  "view": "2.0ml 96 Well Deep Well Plates Square Well",
+  "page": "https://www.nest-biotech.com/deep-well-plates/59253726.html",
+  "visibleFace": "黑底全板斜视，侧壁"
+ },
+ "v26": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/c7/f8/b7/1e94f9f1713e3e8f1c450c62dd.png@4e_500w_500h.src",
+  "view": "2.0ml 96 Well Deep Well Plates Square Well",
+  "page": "https://www.nest-biotech.com/deep-well-plates/59253726.html",
+  "visibleFace": "局部近拍，长侧面的加强线"
+ },
+ "v27": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/07/43/10/ac19cf541e57292bc435a2b310.png@4e_500w_500h.src",
+  "view": "2.0ml 96 Well Deep Well Plates Square Well",
+  "page": "https://www.nest-biotech.com/deep-well-plates/59253726.html",
+  "visibleFace": "角部近拍，侧壁和顶孔"
+ },
+ "v28": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/72/0b/44/02de68590ebf1d9a6414ab664e.png@4e_500w_500h.src",
+  "view": "2.0ml 96 Well Deep Well Plates Square Well",
+  "page": "https://www.nest-biotech.com/deep-well-plates/59253726.html",
+  "visibleFace": "不同器件组合示意，视角与研发版次未标定"
+ },
+ "v29": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/9a/cc/8f/4d29b53e0fec9c1b7b6bed8330.png@4e_500w_500h.src",
+  "view": "Non-treated 96 well Flat bottom Cell Culture Plates",
+  "page": "https://www.nest-biotech.com/cell-culture-plates/59415537.html",
+  "visibleFace": "黑底，盖与孔板分离"
+ },
+ "v30": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/ac/80/b3/bbf99eb14e28e8b60785b9b50c.png@4e_500w_500h.src",
+  "view": "Non-treated 96 well Flat bottom Cell Culture Plates",
+  "page": "https://www.nest-biotech.com/cell-culture-plates/59415537.html",
+  "visibleFace": "黑底斜上，清透的整板"
+ },
+ "v31": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/8b/04/19/d286171f85c7814426bfabfb0c.png@4e_500w_500h.src",
+  "view": "Non-treated 96 well Flat bottom Cell Culture Plates",
+  "page": "https://www.nest-biotech.com/cell-culture-plates/59415537.html",
+  "visibleFace": "微孔板角部斜上，裙边及孔壁"
+ },
+ "v32": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/be/7c/b4/3d3f01dc41301470aa865d4b4b.png@4e_500w_500h.src",
+  "view": "Non-treated 96 well Flat bottom Cell Culture Plates",
+  "page": "https://www.nest-biotech.com/cell-culture-plates/59415537.html",
+  "visibleFace": "接近顶视的孔壁/孔底微距"
+ },
+ "v33": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/57/a9/9a/8568e743803ebf80211eb83a5d.png@4e_500w_500h.src",
+  "view": "96 channel reagent reservoir",
+  "page": "https://www.nest-biotech.com/reagent-reserviors/59178416.html",
+  "visibleFace": "储液槽斜上，槽底格状轮廓"
+ },
+ "v34": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/c9/35/d2/e7adc88b2c7bb53d83217d3b8d.png@4e_500w_500h.src",
+  "view": "96 channel reagent reservoir",
+  "page": "https://www.nest-biotech.com/reagent-reserviors/59178416.html",
+  "visibleFace": "角部近景，外壁与内侧边缘"
+ },
+ "v35": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/5e/5a/53/5be93a6c5e3d1c69e01722a337.png@4e_500w_500h.src",
+  "view": "96 channel reagent reservoir",
+  "page": "https://www.nest-biotech.com/reagent-reserviors/59178416.html",
+  "visibleFace": "储液槽局部斜上，槽底和外壁"
+ },
+ "v36": {
+  "publisher": "NEST",
+  "medium": "manufacturer-product-photograph",
+  "url": "https://bsg-i.nbxc.com/product/de/02/34/3ce6bf0e1680a7bbe4c5c9a29d.png@4e_500w_500h.src",
+  "view": "96 channel reagent reservoir",
+  "page": "https://www.nest-biotech.com/reagent-reserviors/59178416.html",
+  "visibleFace": "整件斜视，可与 360103 产品页参数交叉核对"
+ },
+ "v37": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/plate-reader-hero-lid-off.png",
+  "view": "plate reader hero",
+  "page": "https://docs.opentrons.com/flex/modules/absorbance-plate-reader/",
+  "visibleFace": "读板器正侧斜上，盖移开，盖顶与腔内可见"
+ },
+ "v38": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/caddy-heater-shaker.png",
+  "view": "Caddy for the Heater-Shaker Module.",
+  "page": "https://docs.opentrons.com/flex/modules/caddy/",
+  "visibleFace": "热振 caddy 的侧壁、支架与手柄"
+ },
+ "v39": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/caddy-temperature-module.png",
+  "view": "Caddy for the Temperature Module.",
+  "page": "https://docs.opentrons.com/flex/modules/caddy/",
+  "visibleFace": "温控 caddy 的侧壁和电源侧"
+ },
+ "v40": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/caddy-thermocycler.png",
+  "view": "Caddy for the Thermocycler Module.",
+  "page": "https://docs.opentrons.com/flex/modules/caddy/",
+  "visibleFace": "热循环 caddy 与支架斜视"
+ },
+ "v42": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/flex/images/calibration-adapter-heater-shaker.png",
+  "view": "Calibration adapter for the Heater-Shaker Module.",
+  "page": "https://docs.opentrons.com/flex/modules/calibration/"
+ },
+ "v43": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/flex/images/calibration-adapter-temperature-module.png",
+  "view": "Calibration adapter for the Temperature Module.",
+  "page": "https://docs.opentrons.com/flex/modules/calibration/"
+ },
+ "v44": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/flex/images/calibration-adapter-thermocycler.png",
+  "view": "Calibration adapter for the Thermocycler Module.",
+  "page": "https://docs.opentrons.com/flex/modules/calibration/"
+ },
+ "v45": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/heater-shaker-module.png",
+  "view": "The Heater-Shaker module as seen from the front left. The top of the module has the heating and shaking platform and labware latch. The left side of the module has the power button, USB port, and power port.",
+  "page": "https://docs.opentrons.com/flex/modules/heater-shaker/",
+  "visibleFace": "热振模块斜上，黑色平台/卡锁与浅色侧身"
+ },
+ "v46": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/heater-shaker-adapter-universal.png",
+  "view": "Adapter with flat plate and prongs on one side to press against the labware latch.",
+  "page": "https://docs.opentrons.com/flex/modules/heater-shaker/",
+  "visibleFace": "平板斜上"
+ },
+ "v47": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/heater-shaker-adapter-pcr.png",
+  "view": "Adapter with indentations to hold 96-well PCR plates.",
+  "page": "https://docs.opentrons.com/flex/modules/heater-shaker/",
+  "visibleFace": "孔柱和螺孔斜上"
+ },
+ "v48": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/heater-shaker-adapter-deep-well.png",
+  "view": "Adapter with raised sides for deep well plates.",
+  "page": "https://docs.opentrons.com/flex/modules/heater-shaker/",
+  "visibleFace": "深孔适配器斜上，齿根和围边"
+ },
+ "v49": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/heater-shaker-adapter-flat-bottom.png",
+  "view": "Adapter with flat bottom and sides to fit 96-well plates with circular wells.",
+  "page": "https://docs.opentrons.com/flex/modules/heater-shaker/",
+  "visibleFace": "平底适配器斜上"
+ },
+ "v50": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/hepa-uv-hero.png",
+  "view": "hepa-uv hero",
+  "page": "https://docs.opentrons.com/flex/modules/hepa-uv/",
+  "visibleFace": "HEPA 斜前上方，深色服务盖、边框和按钮"
+ },
+ "v51": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/magnetic-block.png",
+  "view": "The Magnetic Block has an array of 96 high-strength magnets.",
+  "page": "https://docs.opentrons.com/flex/modules/magnetic-block/",
+  "visibleFace": "磁力架斜上，磁面与四角柱"
+ },
+ "v52": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/stacker-module.png",
+  "view": "Stacker module image",
+  "page": "https://docs.opentrons.com/flex/modules/stacker/",
+  "visibleFace": "堆栈前侧偏斜，整机高窄比例"
+ },
+ "v53": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/temperature-module.png",
+  "view": "The Temperature Module as seen from the top left. The top of the module has the heating and cooling surface and temperature display. The side has the power button, USB port, and power port.",
+  "page": "https://docs.opentrons.com/flex/modules/temperature/",
+  "visibleFace": "前侧斜上，温控体黑色工作面与浅侧身"
+ },
+ "v54": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/temperature-module-block-24-well.png",
+  "view": "24-well aluminum thermal block for Temperature Module",
+  "page": "https://docs.opentrons.com/flex/modules/temperature/",
+  "visibleFace": "24 孔顶部及深侧壁的斜上视图"
+ },
+ "v55": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/temperature-module-block-96-well.png",
+  "view": "96-well aluminum thermal block for Temperature Module",
+  "page": "https://docs.opentrons.com/flex/modules/temperature/",
+  "visibleFace": "96 孔顶部及深侧壁的斜上视图"
+ },
+ "v56": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/temperature-module-block-deep-well.png",
+  "view": "Deep well aluminum thermal block for Temperature Module",
+  "page": "https://docs.opentrons.com/flex/modules/temperature/",
+  "visibleFace": "温控深孔适配器齿柱斜上"
+ },
+ "v57": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/temperature-module-block-flat.png",
+  "view": "Flat bottom aluminum thermal block for Temperature Module",
+  "page": "https://docs.opentrons.com/flex/modules/temperature/",
+  "visibleFace": "温控平板斜上"
+ },
+ "v58": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/thermocycler.png",
+  "view": "The Thermocycler as seen from the top right. The lid is open to show the thermal block inside.",
+  "page": "https://docs.opentrons.com/flex/modules/thermocycler/",
+  "visibleFace": "热循环仪完全开盖，前侧斜视"
+ },
+ "v59": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/autoseal-lids.png",
+  "view": "Tough PCR lid image",
+  "page": "https://docs.opentrons.com/flex/modules/thermocycler/",
+  "visibleFace": "盖顶和内衬两侧"
+ },
+ "v62": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/pipette-components.png",
+  "view": "Each capacity of pipette has captive attachment screws on its front. Pipette ejectors are at the bottom of each pipette, above the nozzles. The 1- and 8-channel pipettes have replaceable O-rings, and the 96-channel pipette has fixed O-rings.",
+  "page": "https://docs.opentrons.com/flex/system-description/pipettes/",
+  "visibleFace": "工具正侧分件对照，可核对安装端但未给各型号底照"
+ },
+ "v63": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/flex/images/gripper-components.png",
+  "view": "The gripper has attachment screws on its right side. Also on the right side is the storage area for the calibration pin. At the bottom of the gripper are its jaws, each of which has a paddle at its end.",
+  "page": "https://docs.opentrons.com/flex/system-description/gripper/",
+  "visibleFace": "抓手端面与夹爪、定位销"
+ },
+ "v64": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/stacker/images/window-attach-detail.png",
+  "view": "Attaching a replacement window panel",
+  "page": "https://docs.opentrons.com/stacker/installation/",
+  "visibleFace": "侧板在主机上的局部连接图"
+ },
+ "v65": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/stacker/images/access-panel.png",
+  "view": "Removing the small access panel",
+  "page": "https://docs.opentrons.com/stacker/installation/",
+  "visibleFace": "侧开孔拆盖示意"
+ },
+ "v66": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/stacker/images/deck-plate-attaching.png",
+  "view": "Stacker deck plate image",
+  "page": "https://docs.opentrons.com/stacker/installation/",
+  "visibleFace": "堆栈板与安装销的爆炸斜视"
+ },
+ "v67": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/stacker/images/stacker-attach-detail.png",
+  "view": "Aligning Stacker to deck plate pins",
+  "page": "https://docs.opentrons.com/stacker/installation/"
+ },
+ "v69": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/stacker/images/parts-map4.png",
+  "view": "Stacker with labels identifying main features",
+  "page": "https://docs.opentrons.com/stacker/product-specs/",
+  "visibleFace": "堆栈及 hub 的安装方向示意"
+ },
+ "v72": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-product-view",
+  "url": "https://docs.opentrons.com/heater-shaker/images/thermal-adapters.png",
+  "view": "Universal adapter, PCR adapter, flat bottom adapater, deep well adapter images",
+  "page": "https://docs.opentrons.com/heater-shaker/adapters/",
+  "visibleFace": "四款热振适配器的斜上视图及工作面"
+ },
+ "v73": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/heater-shaker/images/adapter-attachment.png",
+  "view": "Attaching an adapter to the module",
+  "page": "https://docs.opentrons.com/heater-shaker/adapters/"
+ },
+ "v75": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://staging.docs.opentrons.com/vacuum/images/carboy-labeled.png",
+  "view": "Carboy and cap with labeled features",
+  "page": "https://staging.docs.opentrons.com/vacuum/specifications/carboy/",
+  "visibleFace": "瓶体及盖组件侧面技术图"
+ },
+ "v78": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://staging.docs.opentrons.com/vacuum/images/vacuum-module-base.svg",
+  "view": "Vacuum base",
+  "page": "https://staging.docs.opentrons.com/vacuum/specifications/deck-components/"
+ },
+ "v79": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://staging.docs.opentrons.com/vacuum/images/collar-short.svg",
+  "view": "Illustration of short collar, 42 mm",
+  "page": "https://staging.docs.opentrons.com/vacuum/specifications/deck-components/"
+ },
+ "v80": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://staging.docs.opentrons.com/vacuum/images/collar-tall.svg",
+  "view": "Illustration of tall collar, 72 mm",
+  "page": "https://staging.docs.opentrons.com/vacuum/specifications/deck-components/"
+ },
+ "v81": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://staging.docs.opentrons.com/vacuum/images/support-grid-96-wells.svg",
+  "view": "Wide support grid",
+  "page": "https://staging.docs.opentrons.com/vacuum/specifications/deck-components/"
+ },
+ "v82": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://staging.docs.opentrons.com/vacuum/images/support-grid-384-wells.svg",
+  "view": "Narrow support grid",
+  "page": "https://staging.docs.opentrons.com/vacuum/specifications/deck-components/"
+ },
+ "v83": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://staging.docs.opentrons.com/vacuum/images/spacer-3mm.svg",
+  "view": "3.2 mm spacer",
+  "page": "https://staging.docs.opentrons.com/vacuum/specifications/deck-components/"
+ },
+ "v84": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://staging.docs.opentrons.com/vacuum/images/spacer-5mm.svg",
+  "view": "5.2 mm spacer",
+  "page": "https://staging.docs.opentrons.com/vacuum/specifications/deck-components/"
+ },
+ "v85": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://staging.docs.opentrons.com/vacuum/images/spacer-7mm.svg",
+  "view": "7.25 mm spacer",
+  "page": "https://staging.docs.opentrons.com/vacuum/specifications/deck-components/"
+ },
+ "v86": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://staging.docs.opentrons.com/vacuum/images/spacer-12mm.svg",
+  "view": "12.8 mm spacer",
+  "page": "https://staging.docs.opentrons.com/vacuum/specifications/deck-components/"
+ },
+ "corning": {
+  "publisher": "Corning",
+  "medium": "manufacturer-specification",
+  "url": "https://ecatalog.corning.com/life-sciences/b2c/US/en/Microplates/Assay-Microplates/384-Well-Microplates/Corning%C2%AE-384-well-Clear-Polystyrene-Microplates/p/3640",
+  "view": "3640, 112 µL clear polystyrene, flat bottom. One of the listed brand IDs."
+ },
+ "tips": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-specification",
+  "url": "https://docs.opentrons.com/flex/labware/types/#tip-racks",
+  "view": "PP tips and lids, PC-ABS mid-plate and base plate, four volume colors."
+ },
+ "estop": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-specification",
+  "url": "https://docs.opentrons.com/flex/system-description/e-stop/",
+  "view": "Separate emergency stop pendant. The particular plug revision and finish are unverified."
+ },
+ "flex": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-specification",
+  "url": "https://docs.opentrons.com/flex/system-description/robot/#frame-and-enclosure",
+  "view": "Enclosure, polycarbonate side windows and front door, steel frame and aluminium extrusions, internal LED strips."
+ },
+ "resin": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-specification",
+  "url": "https://opentrons.com/products/opentrons-flex-resin-tip-adapter",
+  "view": "Four-piece aluminium adapter set 999-00254, for third-party Evotips."
+ },
+ "vac": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-specification",
+  "url": "https://opentrons.com/products/opentrons-flex-vacuum-module-gen1",
+  "view": "GEN1 system. Manufacturing revisions of the QC and v10.1.0 project source variants are unverified."
+ },
+ "pip": {
+  "publisher": "Opentrons",
+  "medium": "manufacturer-specification",
+  "url": "https://docs.opentrons.com/flex/system-description/pipettes/",
+  "view": "Mounts, shafts and pipette capacities."
+ },
+ "lib-corning_384_wellplate_112ul_flat": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/corning_384_wellplate_112ul_flat.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/corning_384_wellplate_112ul_flat.jpg",
+  "gitBlob": "00de5390bf62540be9014f4bb2d42fd6ffd39c1e",
+  "visibleFace": "近顶斜视，密集孔阵、长边透明裙和角部"
+ },
+ "lib-nest_96_wellplate_100ul": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/nest_96_wellplate_100ul.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/nest_96_wellplate_100ul.jpg",
+  "gitBlob": "9c8557ffb1946ad7503b1373626a2f7c40b7bc56",
+  "visibleFace": "斜上方，远侧孔唇、透明薄裙和角部"
+ },
+ "lib-nest_96_wellplate_200ul_flat": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/nest_96_wellplate_200ul_flat.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/nest_96_wellplate_200ul_flat.jpg",
+  "gitBlob": "103ded4a4eb3ecbc3e6f5aa5b901d8084e7abc54",
+  "visibleFace": "近顶斜视，圆孔内壁、长侧壁透射和前缘"
+ },
+ "lib-nest_96_wellplate_2ml_deep": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/nest_96_wellplate_2ml_deep.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/nest_96_wellplate_2ml_deep.jpg",
+  "gitBlob": "a9509cdae4ad31f7461b285efec0dc37b94a2d2f",
+  "visibleFace": "长侧斜上，多排方孔及乳色侧壁内的竖腔壁"
+ },
+ "lib-opentrons_96_wellplate_200ul_pcr_full_skirt": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_96_wellplate_200ul_pcr_full_skirt.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_96_wellplate_200ul_pcr_full_skirt.jpg",
+  "gitBlob": "353b0ac6a884d13b3b5d4c34597020a6bbb29542",
+  "visibleFace": "前侧斜上，透明全裙、孔阵和边框"
+ },
+ "lib-ev_resin_tips_flex_96_labware": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/ev_resin_tips_flex_96_labware.png",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/ev_resin_tips_flex_96_labware.png",
+  "gitBlob": "b0ad142eebbdd515cd3b40d4635b66dcb7233ebd",
+  "visibleFace": "标签侧斜上，黄色承载板、下方枪尖和银色托架"
+ },
+ "lib-ev_resin_tips_flex_short_adapter": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/ev_resin_tips_flex_short_adapter.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/ev_resin_tips_flex_short_adapter.jpg",
+  "gitBlob": "b3018fcc8ec8147a2f5d0e73d210f17223d5545d",
+  "visibleFace": "较低斜视，银侧围、立柱与底面外缘"
+ },
+ "lib-ev_resin_tips_flex_tall_adapter": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/ev_resin_tips_flex_tall_adapter.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/ev_resin_tips_flex_tall_adapter.jpg",
+  "gitBlob": "bc576080969bfdda2828e5766909e60375714b52",
+  "visibleFace": "较低斜视，高立柱、银侧围及底面外缘"
+ },
+ "lib-nest_1_reservoir_195ml_three_quarters": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/nest_1_reservoir_195ml_three_quarters.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/nest_1_reservoir_195ml_three_quarters.jpg",
+  "gitBlob": "2d94b7d49ce0740db08544d11a9683d051e2a267",
+  "visibleFace": "斜上，透明槽壁及底部网格"
+ },
+ "lib-opentrons_calibration_adapter_heatershaker_module": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_calibration_adapter_heatershaker_module.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_calibration_adapter_heatershaker_module.jpg",
+  "gitBlob": "ef2c64bead9d5ee7c10b5f3540c557f4259f704c",
+  "visibleFace": "低斜视，顶面中心校准口、前角和侧壁"
+ },
+ "lib-opentrons_calibration_adapter_temperature_module": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_calibration_adapter_temperature_module.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_calibration_adapter_temperature_module.jpg",
+  "gitBlob": "9d7e836c0a5d00191881670ced7a13130f857643",
+  "visibleFace": "低斜视，中心校准口、刻字和侧面长接缝"
+ },
+ "lib-opentrons_calibration_adapter_thermocycler_module": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_calibration_adapter_thermocycler_module.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_calibration_adapter_thermocycler_module.jpg",
+  "gitBlob": "bd5760c713d0a11bb5569e109bcaea296a11d72f",
+  "visibleFace": "低斜视，偏置的方口和较高的金属侧壁"
+ },
+ "lib-opentrons_flex_deck_riser": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_flex_deck_riser.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_flex_deck_riser.jpg",
+  "gitBlob": "f0873d2394978e49335f7c464f8d97696992ae87",
+  "visibleFace": "前侧斜上，四只立柱与底面银色侧围"
+ },
+ "lib-opentrons_tough_pcr_auto_sealing_lid": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_tough_pcr_auto_sealing_lid.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_tough_pcr_auto_sealing_lid.jpg",
+  "gitBlob": "6d409d148a4c601766afd31aa024e847cfcb328f",
+  "visibleFace": "上方斜视，橙色顶面和近侧外扣；不显示盖底"
+ },
+ "lib-opentrons_96_deep_well_adapter": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_96_deep_well_adapter.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_96_deep_well_adapter.jpg",
+  "gitBlob": "8318af3cbce8839964d684a9ed6acaa6a9e3834e",
+  "visibleFace": "上方斜视，银色围齿、底面格纹和中间螺孔"
+ },
+ "lib-opentrons_96_flat_bottom_adapter": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_96_flat_bottom_adapter.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_96_flat_bottom_adapter.jpg",
+  "gitBlob": "f29559f5639d9d657bd2c3828f2979c227da66c9",
+  "visibleFace": "上方斜视，内侧竖齿、平坦底面和短边"
+ },
+ "lib-opentrons_96_pcr_adapter": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_96_pcr_adapter.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_96_pcr_adapter.jpg",
+  "gitBlob": "0d3b6cf679484a53523108773b2f31fff099b29c",
+  "visibleFace": "上方斜视，圆孔与银色孔柱、外侧壁"
+ },
+ "lib-opentrons_universal_flat_adapter": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_universal_flat_adapter.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_universal_flat_adapter.jpg",
+  "gitBlob": "1ff87c741290bc988082a98b0ddca76244e95595",
+  "visibleFace": "上方斜视，中心孔、两只远侧支耳与近侧板缘"
+ },
+ "lib-opentrons_universal_flat_adapter_type_b": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_universal_flat_adapter_type_b.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_universal_flat_adapter_type_b.jpg",
+  "gitBlob": "7b76c7d3bc4fae31e789bf9361a188da86cf9004",
+  "visibleFace": "侧上方，可见中心孔、前缘和短支耳"
+ },
+ "lib-nest_1.5ml_snapcap": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/nest_1.5ml_snapcap.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/nest_1.5ml_snapcap.jpg",
+  "gitBlob": "9f99b0c0802d7ad244dfac5ce100751f56b6baea",
+  "visibleFace": "前侧微俯视，翻开的盖、管口、细长锥底"
+ },
+ "lib-opentrons_96_deep_well_temp_mod_adapter": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_96_deep_well_temp_mod_adapter.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_96_deep_well_temp_mod_adapter.jpg",
+  "gitBlob": "03f1c4468801079e5dd2ae1dbc160f96abe0c525",
+  "visibleFace": "斜上方，围齿、底面周边凸缘和密集孔底"
+ },
+ "lib-opentrons_96_well_aluminum_block": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_96_well_aluminum_block.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_96_well_aluminum_block.jpg",
+  "gitBlob": "369c5412798b5404782b82ffc3b2232e37634538",
+  "visibleFace": "斜上方，深色孔内、亮银色顶面和侧壁"
+ },
+ "lib-opentrons_aluminum_flat_bottom_plate": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_aluminum_flat_bottom_plate.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_aluminum_flat_bottom_plate.jpg",
+  "gitBlob": "3581b1d754bd12d7b207f4e3cda4a24bb19ecb6f",
+  "visibleFace": "长侧斜上，银色工作面、短定位角与前缘"
+ },
+ "lib-opentrons_24_aluminumblock": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_24_aluminumblock.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_24_aluminumblock.jpg",
+  "gitBlob": "a6a1af84bd2caf746644a181d0ffd0b76b85cbd8",
+  "visibleFace": "斜上方，24 个深孔、亮银侧壁和底部凸缘"
+ },
+ "lib-opentrons_flex_96_filtertiprack_1000ul_1": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_flex_96_filtertiprack_1000ul_1.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_flex_96_filtertiprack_1000ul_1.jpg",
+  "gitBlob": "4da09a5e2b7c954ab3df1b41b659c6828abb41a5",
+  "visibleFace": "标签侧斜前上方，可见中板、黑色底座、侧面和顶排枪头"
+ },
+ "lib-opentrons_flex_96_filtertiprack_200ul": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_flex_96_filtertiprack_200ul.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_flex_96_filtertiprack_200ul.jpg",
+  "gitBlob": "32b89494a35b6b9a267857e973be20c96f34a98f",
+  "visibleFace": "标签侧斜前上方，可见中板、黑色底座、侧面和顶排枪头"
+ },
+ "lib-opentrons_flex_96_filtertiprack_20ul": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_flex_96_filtertiprack_20ul.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_flex_96_filtertiprack_20ul.jpg",
+  "gitBlob": "e76ee2eaeedf4d3a54e5e4a1cd731086b32e60e0",
+  "visibleFace": "标签侧斜前上方，可见中板、黑色底座、侧面和顶排枪头"
+ },
+ "lib-opentrons_flex_96_filtertiprack_50ul": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_flex_96_filtertiprack_50ul.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_flex_96_filtertiprack_50ul.jpg",
+  "gitBlob": "a69822d23334480bc91b151e18da6dcef123fb86",
+  "visibleFace": "标签侧斜前上方，可见中板、黑色底座、侧面和顶排枪头"
+ },
+ "lib-opentrons_flex_96_tiprack_1000ul": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_flex_96_tiprack_1000ul.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_flex_96_tiprack_1000ul.jpg",
+  "gitBlob": "e5737214ffa1220bbd89aad8ccddff3ec38ca75c",
+  "visibleFace": "标签侧斜前上方，可见中板、黑色底座、侧面和顶排枪头"
+ },
+ "lib-opentrons_flex_96_tiprack_200ul": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_flex_96_tiprack_200ul.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_flex_96_tiprack_200ul.jpg",
+  "gitBlob": "a1f20fc53bd97632fe540805e9dc96b56a5d81cb",
+  "visibleFace": "标签侧斜前上方，可见中板、黑色底座、侧面和顶排枪头"
+ },
+ "lib-opentrons_flex_96_tiprack_20ul": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_flex_96_tiprack_20ul.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_flex_96_tiprack_20ul.jpg",
+  "gitBlob": "bdf6856ee603c7249af0ea0061d04ff7d8a0d110",
+  "visibleFace": "标签侧斜前上方，可见中板、黑色底座、侧面和顶排枪头"
+ },
+ "lib-opentrons_flex_96_tiprack_50ul": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_flex_96_tiprack_50ul.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_flex_96_tiprack_50ul.jpg",
+  "gitBlob": "78cc78bc49ee6d28a7a29f0d68d0890c321a74c2",
+  "visibleFace": "标签侧斜前上方，可见中板、黑色底座、侧面和顶排枪头"
+ },
+ "lib-opentrons_flex_96_tiprack_adapter": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_flex_96_tiprack_adapter.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_flex_96_tiprack_adapter.jpg",
+  "gitBlob": "d199b7ca199ac2d75eb93aa899a679358f587381",
+  "visibleFace": "较低斜视，银色双立壁、四根尖销与承载面"
+ },
+ "lib-opentrons_flex_tiprack_lid": {
+  "publisher": "Opentrons",
+  "medium": "official-library-product-view",
+  "url": "https://github.com/Opentrons/opentrons/blob/c88bdbc483320989df7416ad430713a7cabfa7bc/shared-data/labware/images/opentrons_flex_tiprack_lid.jpg",
+  "view": "产品斜视；官方同步的图像未标注拍摄或渲染方式。",
+  "page": "https://labware.opentrons.com/",
+  "repositoryFile": "assets/labware-images/opentrons_flex_tiprack_lid.jpg",
+  "gitBlob": "ad8ca4f828259eae4bf048fed6a7187253e0d1b1",
+  "visibleFace": "侧上方，透明顶面、长侧边、侧壁及胶囊形标记"
+ },
+ "v70": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/stacker/images/stacker-box3.svg",
+  "page": "https://docs.opentrons.com/stacker/product-specs/",
+  "view": "Stacker box contents",
+  "visibleFace": "堆栈、托盘和专用板件的分件图"
+ },
+ "v71": {
+  "publisher": "Opentrons",
+  "medium": "technical-illustration",
+  "url": "https://docs.opentrons.com/stacker/images/user-kit5.svg",
+  "page": "https://docs.opentrons.com/stacker/product-specs/",
+  "view": "Stacker user kit contents",
+  "visibleFace": "右下侧板、集线器和接线的分件图"
+ }
+}
