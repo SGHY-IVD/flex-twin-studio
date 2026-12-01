@@ -1,0 +1,1988 @@
+[
+ {
+  "id": "R03/chute/flex_waste_chute",
+  "family": "chute",
+  "familyTitle": "废弃物通道",
+  "revision": "R03",
+  "clips": [],
+  "role": "fixture",
+  "title": "外置废弃物滑槽",
+  "dimensionsMm": [
+   162.4,
+   331.0,
+   398.5
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/chute/flex_waste_chute_cover",
+  "family": "chute",
+  "familyTitle": "废弃物通道",
+  "revision": "R03",
+  "clips": [],
+  "role": "fixture",
+  "title": "废弃物滑槽盖",
+  "dimensionsMm": [
+   159.6,
+   156.8,
+   27.1
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/chute/flex_waste_chute_front_half_panel",
+  "family": "chute",
+  "familyTitle": "废弃物通道",
+  "revision": "R03",
+  "clips": [],
+  "role": "body-accessory",
+  "title": "滑槽前部半高面板",
+  "dimensionsMm": [
+   801.0,
+   6.75,
+   435.8
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/hepa/flex_hepa_uv_module",
+  "family": "hepa",
+  "familyTitle": "空气过滤",
+  "revision": "R03",
+  "clips": [
+   "HEPA_cover_service",
+   "H14_filter_service",
+   "Prefilter_service"
+  ],
+  "role": "module",
+  "title": "HEPA / UV 过滤模块",
+  "dimensionsMm": [
+   870.0,
+   640.0,
+   140.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/modules/absorbance_reader_v1",
+  "family": "modules",
+  "familyTitle": "甲板模块",
+  "revision": "R03",
+  "clips": [],
+  "role": "module",
+  "title": "板式吸光读数器",
+  "dimensionsMm": [
+   334.5,
+   106.0,
+   45.05
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/modules/flex_heater_shaker_module_v1_left",
+  "family": "modules",
+  "familyTitle": "甲板模块",
+  "revision": "R03",
+  "clips": [],
+  "role": "module",
+  "title": "热振荡模块 · 左侧安装",
+  "dimensionsMm": [
+   257.8,
+   106.0,
+   85.8
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/modules/flex_heater_shaker_module_v1_right",
+  "family": "modules",
+  "familyTitle": "甲板模块",
+  "revision": "R03",
+  "clips": [],
+  "role": "module",
+  "title": "热振荡模块 · 右侧安装",
+  "dimensionsMm": [
+   257.8,
+   106.0,
+   85.8
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/modules/flex_magnetic_block_v1",
+  "family": "modules",
+  "familyTitle": "甲板模块",
+  "revision": "R03",
+  "clips": [
+   "Spring_bed_passive_load"
+  ],
+  "role": "module",
+  "title": "Flex 磁力架",
+  "dimensionsMm": [
+   136.0,
+   94.0,
+   45.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/modules/flex_thermocycler_module_v2",
+  "family": "modules",
+  "familyTitle": "甲板模块",
+  "revision": "R03",
+  "clips": [],
+  "role": "module",
+  "title": "热循环模块 GEN2",
+  "dimensionsMm": [
+   254.25,
+   337.55,
+   183.35
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/modules/opentrons_flex_lid_absorbance_plate_reader_module",
+  "family": "modules",
+  "familyTitle": "甲板模块",
+  "revision": "R03",
+  "clips": [],
+  "role": "lid",
+  "title": "板式吸光读数器盖",
+  "dimensionsMm": [
+   155.0,
+   95.5,
+   57.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/modules/temperature_module_v2_left",
+  "family": "modules",
+  "familyTitle": "甲板模块",
+  "revision": "R03",
+  "clips": [],
+  "role": "module",
+  "title": "温控模块 GEN2 · 左侧安装",
+  "dimensionsMm": [
+   342.0,
+   106.0,
+   111.42
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/modules/temperature_module_v2_right",
+  "family": "modules",
+  "familyTitle": "甲板模块",
+  "revision": "R03",
+  "clips": [],
+  "role": "module",
+  "title": "温控模块 GEN2 · 右侧安装",
+  "dimensionsMm": [
+   342.0,
+   106.0,
+   111.42
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/plates/flex_deck_tile_col_1",
+  "family": "plates",
+  "familyTitle": "甲板与扩展板",
+  "revision": "R03",
+  "clips": [],
+  "role": "fixture",
+  "title": "标准甲板托板 · 第 1 列",
+  "dimensionsMm": [
+   257.0,
+   106.0,
+   22.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/plates/flex_deck_tile_col_2",
+  "family": "plates",
+  "familyTitle": "甲板与扩展板",
+  "revision": "R03",
+  "clips": [],
+  "role": "fixture",
+  "title": "标准甲板托板 · 第 2 列",
+  "dimensionsMm": [
+   162.0,
+   106.0,
+   22.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/plates/flex_deck_tile_col_3",
+  "family": "plates",
+  "familyTitle": "甲板与扩展板",
+  "revision": "R03",
+  "clips": [],
+  "role": "fixture",
+  "title": "标准甲板托板 · 第 3 列",
+  "dimensionsMm": [
+   257.0,
+   106.0,
+   22.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/plates/flex_stacker_deck_plate",
+  "family": "plates",
+  "familyTitle": "甲板与扩展板",
+  "revision": "R03",
+  "clips": [],
+  "role": "fixture",
+  "title": "堆栈专用甲板",
+  "dimensionsMm": [
+   257.0,
+   106.0,
+   22.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/plates/flex_stacker_waste_chute_deck_plate",
+  "family": "plates",
+  "familyTitle": "甲板与扩展板",
+  "revision": "R03",
+  "clips": [],
+  "role": "fixture",
+  "title": "堆栈与滑槽组合甲板",
+  "dimensionsMm": [
+   257.0,
+   106.0,
+   55.2
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/plates/flex_staging_area_right_slot",
+  "family": "plates",
+  "familyTitle": "甲板与扩展板",
+  "revision": "R03",
+  "clips": [],
+  "role": "fixture",
+  "title": "右侧扩展位甲板",
+  "dimensionsMm": [
+   327.0,
+   106.0,
+   36.5
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/plates/flex_waste_chute_deck_plate",
+  "family": "plates",
+  "familyTitle": "甲板与扩展板",
+  "revision": "R03",
+  "clips": [],
+  "role": "fixture",
+  "title": "滑槽专用甲板",
+  "dimensionsMm": [
+   257.0,
+   106.0,
+   55.2
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/plates/flex_waste_chute_staging_deck_plate",
+  "family": "plates",
+  "familyTitle": "甲板与扩展板",
+  "revision": "R03",
+  "clips": [],
+  "role": "fixture",
+  "title": "滑槽与扩展位组合甲板",
+  "dimensionsMm": [
+   327.0,
+   106.0,
+   55.2
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/robot/flex_gripper",
+  "family": "robot",
+  "familyTitle": "主机与工具",
+  "revision": "R03",
+  "clips": [],
+  "role": "tool",
+  "title": "Flex 抓手",
+  "dimensionsMm": [
+   35.0,
+   200.0,
+   484.89
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/robot/flex_pipette_8ch",
+  "family": "robot",
+  "familyTitle": "主机与工具",
+  "revision": "R03",
+  "clips": [],
+  "role": "tool",
+  "title": "Flex 八通道移液器",
+  "dimensionsMm": [
+   48.0,
+   94.0,
+   380.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/robot/flex_pipette_single",
+  "family": "robot",
+  "familyTitle": "主机与工具",
+  "revision": "R03",
+  "clips": [],
+  "role": "tool",
+  "title": "Flex 单通道移液器",
+  "dimensionsMm": [
+   50.0,
+   62.0,
+   380.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/robot/flex_robot_base_deck_rim_r02",
+  "family": "robot",
+  "familyTitle": "主机与工具",
+  "revision": "R03",
+  "clips": [],
+  "role": "robot",
+  "title": "Flex 主机与甲板基体",
+  "dimensionsMm": [
+   871.6,
+   701.05,
+   840.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/stacker/flex_stacker_gen1",
+  "family": "stacker",
+  "familyTitle": "堆栈系统",
+  "revision": "R03",
+  "clips": [
+   "Shuttle_transfer",
+   "Hopper_door"
+  ],
+  "role": "module",
+  "title": "Flex 堆栈模块",
+  "dimensionsMm": [
+   385.5,
+   106.0,
+   955.5
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/stacker/flex_stacker_labware_shuttle",
+  "family": "stacker",
+  "familyTitle": "堆栈系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "accessory",
+  "title": "堆栈搬运托盘",
+  "dimensionsMm": [
+   132.4,
+   90.4,
+   9.5
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/stacker/flex_stacker_power_data_hub",
+  "family": "stacker",
+  "familyTitle": "堆栈系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "accessory",
+  "title": "堆栈电源数据集线器",
+  "dimensionsMm": [
+   150.0,
+   104.83,
+   99.2
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/QC/vacuum_collar_short",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "labware",
+  "title": "负压模块矮围框 · QC",
+  "dimensionsMm": [
+   150.5,
+   108.6,
+   44.48
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/QC/vacuum_collar_tall",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "labware",
+  "title": "负压模块高围框 · QC",
+  "dimensionsMm": [
+   150.5,
+   108.6,
+   73.68
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/QC/vacuum_hose_routing_example",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "scene-accessory",
+  "title": "负压管路走向示例 · QC",
+  "dimensionsMm": [
+   340.81,
+   339.9,
+   355.66
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/QC/vacuum_module_v1",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "module",
+  "title": "负压模块 · QC",
+  "dimensionsMm": [
+   315.0,
+   106.0,
+   42.5
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/QC/vacuum_spacer_12_8mm",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "labware",
+  "title": "负压垫片 12.8 mm · QC",
+  "dimensionsMm": [
+   128.0,
+   86.0,
+   18.3
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/QC/vacuum_spacer_3_2mm",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "labware",
+  "title": "负压垫片 3.2 mm · QC",
+  "dimensionsMm": [
+   128.0,
+   86.0,
+   3.2
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/QC/vacuum_spacer_5_2mm",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "labware",
+  "title": "负压垫片 5.2 mm · QC",
+  "dimensionsMm": [
+   128.0,
+   86.0,
+   5.2
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/QC/vacuum_spacer_7_25mm",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "labware",
+  "title": "负压垫片 7.25 mm · QC",
+  "dimensionsMm": [
+   128.0,
+   86.0,
+   7.25
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/common/vacuum_carboy_holder",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "accessory",
+  "title": "废液桶支架",
+  "dimensionsMm": [
+   164.0,
+   160.0,
+   125.6
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/common/vacuum_control_box",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "accessory",
+  "title": "负压控制盒",
+  "dimensionsMm": [
+   200.0,
+   227.0,
+   278.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/common/vacuum_support_grid_384",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "labware",
+  "title": "负压支撑格栅 · 384 孔",
+  "dimensionsMm": [
+   121.2,
+   79.8,
+   1.65
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/common/vacuum_support_grid_96",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "labware",
+  "title": "负压支撑格栅 · 96 孔",
+  "dimensionsMm": [
+   121.2,
+   79.8,
+   1.65
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/common/vacuum_waste_carboy",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "accessory",
+  "title": "负压废液桶",
+  "dimensionsMm": [
+   126.7,
+   126.7,
+   254.03
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/v10.1.0/vacuum_collar_short",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "labware",
+  "title": "负压模块矮围框 · v10.1.0",
+  "dimensionsMm": [
+   150.5,
+   108.6,
+   42.48
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/v10.1.0/vacuum_collar_tall",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "labware",
+  "title": "负压模块高围框 · v10.1.0",
+  "dimensionsMm": [
+   150.5,
+   108.6,
+   71.68
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/v10.1.0/vacuum_legacy_spacer_short",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "labware",
+  "title": "负压旧版矮垫片 · v10.1.0",
+  "dimensionsMm": [
+   128.0,
+   86.0,
+   32.5
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/v10.1.0/vacuum_legacy_spacer_tall",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "labware",
+  "title": "负压旧版高垫片 · v10.1.0",
+  "dimensionsMm": [
+   128.0,
+   86.0,
+   39.5
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/vacuum/v10.1.0/vacuum_module_v1",
+  "family": "vacuum",
+  "familyTitle": "负压系统",
+  "revision": "R03",
+  "clips": [],
+  "role": "module",
+  "title": "负压模块 · v10.1.0",
+  "dimensionsMm": [
+   315.0,
+   106.0,
+   43.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/windows/flex_stacker_right_lower_window",
+  "family": "windows",
+  "familyTitle": "侧窗与盖板",
+  "revision": "R03",
+  "clips": [],
+  "role": "robot-accessory",
+  "title": "堆栈右侧下窗板",
+  "dimensionsMm": [
+   8.16,
+   551.44,
+   298.72
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R03/windows/flex_stacker_window_access_cover",
+  "family": "windows",
+  "familyTitle": "侧窗与盖板",
+  "revision": "R03",
+  "clips": [],
+  "role": "robot-accessory",
+  "title": "堆栈侧窗检修盖",
+  "dimensionsMm": [
+   6.5,
+   102.2,
+   184.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R04/core/corning_384_wellplate_112ul_flat",
+  "family": "core",
+  "familyTitle": "孔板",
+  "revision": "R04",
+  "clips": [],
+  "title": "Corning 384 孔平底板 · 112 µL",
+  "role": "payload",
+  "dimensionsMm": [
+   127.76,
+   85.47,
+   14.22
+  ],
+  "dimensionSource": "外尺寸、孔中心、深度和各段内腔来自官方耗材定义。",
+  "description": "裙边厚度、外壁和材质按展示复原；真实中空孔阵列可从底部查看。"
+ },
+ {
+  "id": "R04/core/nest_96_wellplate_100ul_pcr_full_skirt",
+  "family": "core",
+  "familyTitle": "孔板",
+  "revision": "R04",
+  "clips": [],
+  "title": "NEST 全裙边 PCR 板 · 100 µL",
+  "role": "payload",
+  "dimensionsMm": [
+   127.76,
+   85.48,
+   15.6
+  ],
+  "dimensionSource": "外尺寸、孔中心、深度和各段内腔来自官方耗材定义。",
+  "description": "裙边厚度、外壁和材质按展示复原；真实中空孔阵列可从底部查看。"
+ },
+ {
+  "id": "R04/core/nest_96_wellplate_200ul_flat",
+  "family": "core",
+  "familyTitle": "孔板",
+  "revision": "R04",
+  "clips": [],
+  "title": "NEST 96 孔平底板 · 200 µL",
+  "role": "payload",
+  "dimensionsMm": [
+   127.6,
+   85.4,
+   14.3
+  ],
+  "dimensionSource": "外尺寸、孔中心、深度和各段内腔来自官方耗材定义。",
+  "description": "裙边厚度、外壁和材质按展示复原；真实中空孔阵列可从底部查看。"
+ },
+ {
+  "id": "R04/core/nest_96_wellplate_2ml_deep",
+  "family": "core",
+  "familyTitle": "孔板",
+  "revision": "R04",
+  "clips": [],
+  "title": "NEST 96 孔深孔板 · 2 mL",
+  "role": "payload",
+  "dimensionsMm": [
+   127.6,
+   85.3,
+   41
+  ],
+  "dimensionSource": "外尺寸、孔中心、深度和各段内腔来自官方耗材定义。",
+  "description": "裙边厚度、外壁和材质按展示复原；真实中空孔阵列可从底部查看。"
+ },
+ {
+  "id": "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt",
+  "family": "core",
+  "familyTitle": "孔板",
+  "revision": "R04",
+  "clips": [],
+  "title": "Opentrons Tough 全裙边 PCR 板 · 200 µL",
+  "role": "payload",
+  "dimensionsMm": [
+   127.76,
+   85.48,
+   16.0
+  ],
+  "dimensionSource": "外尺寸、孔中心、深度和各段内腔来自官方耗材定义。",
+  "description": "裙边厚度、外壁和材质按展示复原；真实中空孔阵列可从底部查看。"
+ },
+ {
+  "id": "R04/other/ev_resin_tips_flex_96_labware",
+  "family": "other",
+  "familyTitle": "其他适配器与耗材",
+  "revision": "R04",
+  "clips": [],
+  "title": "EV 上适配器与 96 支 Evotip",
+  "role": "payload",
+  "dimensionsMm": [
+   127.76,
+   85.48,
+   55
+  ],
+  "dimensionSource": "组合包络和96处孔位、内口径、轴线及深度取自 JSON；裸管外壁、树脂塞、金属框按图估形。",
+  "description": "银色可搬运上架、黄色耗材架和 96 支树脂枪头分别建组。"
+ },
+ {
+  "id": "R04/other/ev_resin_tips_flex_short_adapter",
+  "family": "other",
+  "familyTitle": "其他适配器与耗材",
+  "revision": "R04",
+  "clips": [],
+  "title": "EV 树脂吸头矮底架",
+  "role": "adapter",
+  "dimensionsMm": [
+   130.5,
+   98,
+   51.5
+  ],
+  "dimensionSource": "整体包络取自官方定义；托面高度由套装叠放关系推算，角耳和壁板按产品图复原。",
+  "description": "高低底架分别支承储液槽和树脂吸头上适配器。"
+ },
+ {
+  "id": "R04/other/ev_resin_tips_flex_tall_adapter",
+  "family": "other",
+  "familyTitle": "其他适配器与耗材",
+  "revision": "R04",
+  "clips": [],
+  "title": "EV 树脂吸头高底架",
+  "role": "adapter",
+  "dimensionsMm": [
+   130.5,
+   98,
+   67.5
+  ],
+  "dimensionSource": "整体包络取自官方定义；托面高度由套装叠放关系推算，角耳和壁板按产品图复原。",
+  "description": "高低底架分别支承储液槽和树脂吸头上适配器。"
+ },
+ {
+  "id": "R04/other/nest_1_reservoir_195ml",
+  "family": "other",
+  "familyTitle": "其他适配器与耗材",
+  "revision": "R04",
+  "clips": [],
+  "title": "NEST 195 mL 单槽储液槽",
+  "role": "payload",
+  "dimensionsMm": [
+   127.76,
+   85.48,
+   31.4
+  ],
+  "dimensionSource": "外尺寸、上口和两段内腔几何采用第5版 JSON；外壁裙边和倒角按图估形。",
+  "description": "透明单槽配 8 × 12 个微凹集液区，作为树脂吸头适配器的可拆载荷。"
+ },
+ {
+  "id": "R04/other/opentrons_calibration_adapter_heatershaker_module",
+  "family": "other",
+  "familyTitle": "其他适配器与耗材",
+  "revision": "R04",
+  "clips": [],
+  "title": "热振模块校准块",
+  "role": "fixture",
+  "dimensionsMm": [
+   111,
+   75,
+   13.85
+  ],
+  "dimensionSource": "外包络、探测方口、定位点和模块叠放取自 shared-data；倒角、印字、隐藏裙边按图复原。",
+  "description": "校准块包含一个矩形探针触测区和一个零深度定位点；两处定义容量均为零。"
+ },
+ {
+  "id": "R04/other/opentrons_calibration_adapter_temperature_module",
+  "family": "other",
+  "familyTitle": "其他适配器与耗材",
+  "revision": "R04",
+  "clips": [],
+  "title": "温控模块校准块",
+  "role": "fixture",
+  "dimensionsMm": [
+   127.75,
+   85.5,
+   15
+  ],
+  "dimensionSource": "外包络、探测方口、定位点和模块叠放取自 shared-data；倒角、印字、隐藏裙边按图复原。",
+  "description": "校准块包含一个矩形探针触测区和一个零深度定位点；两处定义容量均为零。"
+ },
+ {
+  "id": "R04/other/opentrons_calibration_adapter_thermocycler_module",
+  "family": "other",
+  "familyTitle": "其他适配器与耗材",
+  "revision": "R04",
+  "clips": [],
+  "title": "热循环模块校准块",
+  "role": "fixture",
+  "dimensionsMm": [
+   116.25,
+   80.5,
+   26.4
+  ],
+  "dimensionSource": "外包络、探测方口、定位点和模块叠放取自 shared-data；倒角、印字、隐藏裙边按图复原。",
+  "description": "校准块包含一个矩形探针触测区和一个零深度定位点；两处定义容量均为零。"
+ },
+ {
+  "id": "R04/other/opentrons_flex_deck_riser",
+  "family": "other",
+  "familyTitle": "其他适配器与耗材",
+  "revision": "R04",
+  "clips": [],
+  "title": "Flex 叠盖增高架",
+  "role": "adapter",
+  "dimensionsMm": [
+   140,
+   98,
+   55
+  ],
+  "dimensionSource": "140 × 98 × 55 mm 为官方包络，首盖底距基面 21 mm 源自子盖对本架的叠放字段。",
+  "description": "四角高柱围住堆叠自密封盖；两侧保留夹爪接近空间。"
+ },
+ {
+  "id": "R04/other/opentrons_tough_pcr_auto_sealing_lid",
+  "family": "other",
+  "familyTitle": "其他适配器与耗材",
+  "revision": "R04",
+  "clips": [],
+  "title": "Tough PCR 自密封盖",
+  "role": "payload",
+  "dimensionsMm": [
+   127.7,
+   85.48,
+   12.8
+  ],
+  "dimensionSource": "127.7 × 85.48 × 12.8 mm 为定义包络；夹爪基准和盖间叠合来自第2版，侧耳截面与膜厚为外观复原。",
+  "description": "橙色框、两长边夹持耳和密封膜构成独立盖；最多五件装于增高架。"
+ },
+ {
+  "id": "R04/pipette/flex_96channel_1000",
+  "family": "pipette",
+  "familyTitle": "96 通道移液器",
+  "revision": "R04",
+  "clips": [
+   "TipEjectPreview_3mm"
+  ],
+  "title": "Flex 96 通道移液器 · 1000 µL",
+  "role": "pipette",
+  "dimensionsMm": [
+   161,
+   112.5,
+   396.5
+  ],
+  "dimensionSource": "机身含裸喷嘴的长、宽、高来自官方规格单。v10.1.0 中 p1000/3_7 软件边界的 XY 为 161 × 113 mm。",
+  "description": "96 个裸喷嘴端点逐项读取官方 nozzleMap。退枪头组件可移动，四个提拉销接收孔与本版枪头盒适配架配对。"
+ },
+ {
+  "id": "R04/pipette/flex_96channel_200",
+  "family": "pipette",
+  "familyTitle": "96 通道移液器",
+  "revision": "R04",
+  "clips": [
+   "TipEjectPreview_3mm"
+  ],
+  "title": "Flex 96 通道移液器 · 200 µL",
+  "role": "pipette",
+  "dimensionsMm": [
+   161,
+   112.5,
+   396.5
+  ],
+  "dimensionSource": "机身含裸喷嘴的长、宽、高来自官方规格单。v10.1.0 中 p200/3_3 软件边界的 XY 为 161 × 113 mm。",
+  "description": "96 个裸喷嘴端点逐项读取官方 nozzleMap。退枪头组件可移动，四个提拉销接收孔与本版枪头盒适配架配对。"
+ },
+ {
+  "id": "R04/pipette/flex_96channel_mounting_plate",
+  "family": "pipette",
+  "familyTitle": "96 通道移液器",
+  "revision": "R04",
+  "clips": [],
+  "title": "Flex 96 通道机头双座安装板",
+  "role": "fixture",
+  "dimensionsMm": [
+   132,
+   13,
+   145
+  ],
+  "dimensionSource": "本版模型实测近似包络。官方安装图可确认框形、连接顺序与双座占用，未找到带板厚、孔距及销位的工程尺寸图。",
+  "description": "独立开框安装板，左右挂点中心距 54 mm。归位时仅两枚定位销与旧挂座网格相交，实际滑座槽的尺寸待核。"
+ },
+ {
+  "id": "R04/tips/flex_empty_tiprack_1000ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "1000 µL 空枪头盒",
+  "role": "fixture",
+  "dimensionsMm": [
+   127.75,
+   85.75,
+   93.0
+  ],
+  "dimensionSource": "127.75 × 85.75 × 99 mm 是整盒定义包络；空盒的 93 mm 顶面按枪头肩部落座关系推定，壁厚和侧标按实物图复原。",
+  "description": "基座、可拆中板及 96 个贯通孔分组。保留 96 个空位的软件坐标。"
+ },
+ {
+  "id": "R04/tips/flex_empty_tiprack_200ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "200 µL 空枪头盒",
+  "role": "fixture",
+  "dimensionsMm": [
+   127.75,
+   85.75,
+   93.0
+  ],
+  "dimensionSource": "127.75 × 85.75 × 99 mm 是整盒定义包络；空盒的 93 mm 顶面按枪头肩部落座关系推定，壁厚和侧标按实物图复原。",
+  "description": "基座、可拆中板及 96 个贯通孔分组。保留 96 个空位的软件坐标。"
+ },
+ {
+  "id": "R04/tips/flex_empty_tiprack_20ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "20 µL 空枪头盒",
+  "role": "fixture",
+  "dimensionsMm": [
+   127.75,
+   85.75,
+   93.0
+  ],
+  "dimensionSource": "127.75 × 85.75 × 99 mm 是整盒定义包络；空盒的 93 mm 顶面按枪头肩部落座关系推定，壁厚和侧标按实物图复原。",
+  "description": "基座、可拆中板及 96 个贯通孔分组。保留 96 个空位的软件坐标。"
+ },
+ {
+  "id": "R04/tips/flex_empty_tiprack_50ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "50 µL 空枪头盒",
+  "role": "fixture",
+  "dimensionsMm": [
+   127.75,
+   85.75,
+   93.0
+  ],
+  "dimensionSource": "127.75 × 85.75 × 99 mm 是整盒定义包络；空盒的 93 mm 顶面按枪头肩部落座关系推定，壁厚和侧标按实物图复原。",
+  "description": "基座、可拆中板及 96 个贯通孔分组。保留 96 个空位的软件坐标。"
+ },
+ {
+  "id": "R04/tips/flex_filter_tip_1000ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "1000 µL 滤芯枪头",
+  "role": "tip",
+  "dimensionsMm": [
+   7.9,
+   7.9,
+   95.6
+  ],
+  "dimensionSource": "长度按 shared-data，近端最大外径与出液端外径按规格图，锥面段和内壁据剖面图估形。 规格表正文 95.50 mm，图示与软件均为 95.60 mm。",
+  "description": "口部为本件原点，远端沿负 Z。枪头壁从口部贯通至出口。"
+ },
+ {
+  "id": "R04/tips/flex_filter_tip_200ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "200 µL 滤芯枪头",
+  "role": "tip",
+  "dimensionsMm": [
+   7.8,
+   7.8,
+   58.35
+  ],
+  "dimensionSource": "长度按 shared-data，近端最大外径与出液端外径按规格图，锥面段和内壁据剖面图估形。",
+  "description": "口部为本件原点，远端沿负 Z。枪头壁从口部贯通至出口。"
+ },
+ {
+  "id": "R04/tips/flex_filter_tip_20ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "20 µL 滤芯枪头",
+  "role": "tip",
+  "dimensionsMm": [
+   7.6,
+   7.6,
+   52.0
+  ],
+  "dimensionSource": "长度 52 mm 取自 shared-data。尚未查到 20 µL 尺寸图；口部外径、远端外径、锥面及壁厚据参考图估形。",
+  "description": "口部为本件原点，远端沿负 Z。枪头壁从口部贯通至出口。"
+ },
+ {
+  "id": "R04/tips/flex_filter_tip_50ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "50 µL 滤芯枪头",
+  "role": "tip",
+  "dimensionsMm": [
+   7.75,
+   7.75,
+   57.9
+  ],
+  "dimensionSource": "长度按 shared-data，近端最大外径与出液端外径按规格图，锥面段和内壁据剖面图估形。 规格图长度 57.85 mm，软件为 57.90 mm。",
+  "description": "口部为本件原点，远端沿负 Z。枪头壁从口部贯通至出口。"
+ },
+ {
+  "id": "R04/tips/flex_tip_1000ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "1000 µL 无滤芯枪头",
+  "role": "tip",
+  "dimensionsMm": [
+   7.9,
+   7.9,
+   95.6
+  ],
+  "dimensionSource": "长度按 shared-data，近端最大外径与出液端外径按规格图，锥面段和内壁据剖面图估形。 规格表正文 95.50 mm，图示与软件均为 95.60 mm。",
+  "description": "口部为本件原点，远端沿负 Z。枪头壁从口部贯通至出口。"
+ },
+ {
+  "id": "R04/tips/flex_tip_200ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "200 µL 无滤芯枪头",
+  "role": "tip",
+  "dimensionsMm": [
+   7.8,
+   7.8,
+   58.35
+  ],
+  "dimensionSource": "长度按 shared-data，近端最大外径与出液端外径按规格图，锥面段和内壁据剖面图估形。",
+  "description": "口部为本件原点，远端沿负 Z。枪头壁从口部贯通至出口。"
+ },
+ {
+  "id": "R04/tips/flex_tip_20ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "20 µL 无滤芯枪头",
+  "role": "tip",
+  "dimensionsMm": [
+   7.6,
+   7.6,
+   52.0
+  ],
+  "dimensionSource": "长度 52 mm 取自 shared-data。尚未查到 20 µL 尺寸图；口部外径、远端外径、锥面及壁厚据参考图估形。",
+  "description": "口部为本件原点，远端沿负 Z。枪头壁从口部贯通至出口。"
+ },
+ {
+  "id": "R04/tips/flex_tip_50ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "50 µL 无滤芯枪头",
+  "role": "tip",
+  "dimensionsMm": [
+   7.75,
+   7.75,
+   57.9
+  ],
+  "dimensionSource": "长度按 shared-data，近端最大外径与出液端外径按规格图，锥面段和内壁据剖面图估形。 规格图长度 57.85 mm，软件为 57.90 mm。",
+  "description": "口部为本件原点，远端沿负 Z。枪头壁从口部贯通至出口。"
+ },
+ {
+  "id": "R04/tips/opentrons_flex_96_filtertiprack_1000ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "1000 µL 带滤芯枪头盒",
+  "role": "tiprack",
+  "dimensionsMm": [
+   127.75,
+   85.75,
+   99
+  ],
+  "dimensionSource": "127.75 × 85.75 × 99 mm 是整盒定义包络；空盒的 93 mm 顶面按枪头肩部落座关系推定，壁厚和侧标按实物图复原。",
+  "description": "基座、可拆中板及 96 个贯通孔分组。装好枪头后每支可独立移动。"
+ },
+ {
+  "id": "R04/tips/opentrons_flex_96_filtertiprack_200ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "200 µL 带滤芯枪头盒",
+  "role": "tiprack",
+  "dimensionsMm": [
+   127.75,
+   85.75,
+   99
+  ],
+  "dimensionSource": "127.75 × 85.75 × 99 mm 是整盒定义包络；空盒的 93 mm 顶面按枪头肩部落座关系推定，壁厚和侧标按实物图复原。",
+  "description": "基座、可拆中板及 96 个贯通孔分组。装好枪头后每支可独立移动。"
+ },
+ {
+  "id": "R04/tips/opentrons_flex_96_filtertiprack_20ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "20 µL 带滤芯枪头盒",
+  "role": "tiprack",
+  "dimensionsMm": [
+   127.75,
+   85.75,
+   99
+  ],
+  "dimensionSource": "127.75 × 85.75 × 99 mm 是整盒定义包络；空盒的 93 mm 顶面按枪头肩部落座关系推定，壁厚和侧标按实物图复原。",
+  "description": "基座、可拆中板及 96 个贯通孔分组。装好枪头后每支可独立移动。"
+ },
+ {
+  "id": "R04/tips/opentrons_flex_96_filtertiprack_50ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "50 µL 带滤芯枪头盒",
+  "role": "tiprack",
+  "dimensionsMm": [
+   127.75,
+   85.75,
+   99
+  ],
+  "dimensionSource": "127.75 × 85.75 × 99 mm 是整盒定义包络；空盒的 93 mm 顶面按枪头肩部落座关系推定，壁厚和侧标按实物图复原。",
+  "description": "基座、可拆中板及 96 个贯通孔分组。装好枪头后每支可独立移动。"
+ },
+ {
+  "id": "R04/tips/opentrons_flex_96_tiprack_1000ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "1000 µL 无滤芯枪头盒",
+  "role": "tiprack",
+  "dimensionsMm": [
+   127.75,
+   85.75,
+   99
+  ],
+  "dimensionSource": "127.75 × 85.75 × 99 mm 是整盒定义包络；空盒的 93 mm 顶面按枪头肩部落座关系推定，壁厚和侧标按实物图复原。",
+  "description": "基座、可拆中板及 96 个贯通孔分组。装好枪头后每支可独立移动。"
+ },
+ {
+  "id": "R04/tips/opentrons_flex_96_tiprack_200ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "200 µL 无滤芯枪头盒",
+  "role": "tiprack",
+  "dimensionsMm": [
+   127.75,
+   85.75,
+   99
+  ],
+  "dimensionSource": "127.75 × 85.75 × 99 mm 是整盒定义包络；空盒的 93 mm 顶面按枪头肩部落座关系推定，壁厚和侧标按实物图复原。",
+  "description": "基座、可拆中板及 96 个贯通孔分组。装好枪头后每支可独立移动。"
+ },
+ {
+  "id": "R04/tips/opentrons_flex_96_tiprack_20ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "20 µL 无滤芯枪头盒",
+  "role": "tiprack",
+  "dimensionsMm": [
+   127.75,
+   85.75,
+   99
+  ],
+  "dimensionSource": "127.75 × 85.75 × 99 mm 是整盒定义包络；空盒的 93 mm 顶面按枪头肩部落座关系推定，壁厚和侧标按实物图复原。",
+  "description": "基座、可拆中板及 96 个贯通孔分组。装好枪头后每支可独立移动。"
+ },
+ {
+  "id": "R04/tips/opentrons_flex_96_tiprack_50ul",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "50 µL 无滤芯枪头盒",
+  "role": "tiprack",
+  "dimensionsMm": [
+   127.75,
+   85.75,
+   99
+  ],
+  "dimensionSource": "127.75 × 85.75 × 99 mm 是整盒定义包络；空盒的 93 mm 顶面按枪头肩部落座关系推定，壁厚和侧标按实物图复原。",
+  "description": "基座、可拆中板及 96 个贯通孔分组。装好枪头后每支可独立移动。"
+ },
+ {
+  "id": "R04/tips/opentrons_flex_96_tiprack_adapter",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "Flex 96 通道枪头盒适配架",
+  "role": "adapter",
+  "dimensionsMm": [
+   156.5,
+   93,
+   132
+  ],
+  "dimensionSource": "外包络与甲板偏置取自适配架 /1 定义。板厚、插销直径和水平位置按官方照片复原。",
+  "description": "铝制短边立板带双提拉销，盒底落在槽位 Z11 mm。"
+ },
+ {
+  "id": "R04/tips/opentrons_flex_tiprack_lid",
+  "family": "tips",
+  "familyTitle": "枪头系统",
+  "revision": "R04",
+  "clips": [],
+  "title": "Flex 枪头盒透明盖",
+  "role": "payload",
+  "dimensionsMm": [
+   121,
+   78.75,
+   17
+  ],
+  "dimensionSource": "长宽高及堆叠重叠量取自盖定义，外壳在盒框上的横向居中和壁厚据照片估形。",
+  "description": "落座时盖定义原点在盒根上方 84.75 mm，顶面在 101.75 mm。"
+ },
+ {
+  "id": "R04/shaker/opentrons_96_deep_well_adapter",
+  "family": "shaker",
+  "familyTitle": "热振荡适配器",
+  "revision": "R04",
+  "clips": [],
+  "title": "96 孔深孔板热适配器",
+  "role": "adapter",
+  "dimensionsMm": [
+   114.2,
+   78.2,
+   17.55
+  ],
+  "dimensionSource": "外廓按官方 shared-data 适配器定义，孔口导角、紧固件剖面及凸耳细节按官方实物图复原。",
+  "description": "底部浅凹阵列参照 NEST 深孔板和实物图；适配器本身未定义液体孔。"
+ },
+ {
+  "id": "R04/shaker/opentrons_96_flat_bottom_adapter",
+  "family": "shaker",
+  "familyTitle": "热振荡适配器",
+  "revision": "R04",
+  "clips": [],
+  "title": "96 孔平底板热适配器",
+  "role": "adapter",
+  "dimensionsMm": [
+   111,
+   75,
+   7.9
+  ],
+  "dimensionSource": "外廓按官方 shared-data 适配器定义，孔口导角、紧固件剖面及凸耳细节按官方实物图复原。",
+  "description": "中央固定孔和低位梳齿边承接 NEST 96 孔平底板，液体孔属于上层板。"
+ },
+ {
+  "id": "R04/shaker/opentrons_96_pcr_adapter",
+  "family": "shaker",
+  "familyTitle": "热振荡适配器",
+  "revision": "R04",
+  "clips": [],
+  "title": "96 孔 PCR 热适配器",
+  "role": "adapter",
+  "dimensionsMm": [
+   111,
+   75,
+   13.85
+  ],
+  "dimensionSource": "外廓按官方 shared-data 适配器定义，孔口导角、紧固件剖面及凸耳细节按官方实物图复原。",
+  "description": "96 个承管孔的孔底、名义 Ø5.64 孔径和 12 mm 深度取自适配器定义；顶部导入倒角按实物复原。"
+ },
+ {
+  "id": "R04/shaker/opentrons_universal_flat_adapter",
+  "family": "shaker",
+  "familyTitle": "热振荡适配器",
+  "revision": "R04",
+  "clips": [],
+  "title": "通用平底热适配器",
+  "role": "adapter",
+  "dimensionsMm": [
+   111,
+   75,
+   12
+  ],
+  "dimensionSource": "外廓按官方 shared-data 适配器定义，孔口导角、紧固件剖面及凸耳细节按官方实物图复原。",
+  "description": "中央固定孔、平面和短边挡耳按实物复原；不同上层耗材使用各自堆叠参数。"
+ },
+ {
+  "id": "R04/shaker/opentrons_universal_flat_adapter_type_b",
+  "family": "shaker",
+  "familyTitle": "热振荡适配器",
+  "revision": "R04",
+  "clips": [],
+  "title": "通用平底热适配器 Type B",
+  "role": "adapter",
+  "dimensionsMm": [
+   111,
+   75,
+   9.8
+  ],
+  "dimensionSource": "外廓按官方 shared-data 适配器定义，孔口导角、紧固件剖面及凸耳细节按官方实物图复原。",
+  "description": "Type B 单独定义为 9.8 mm 高，实物图可见分层台面。此处仅展示空载装配。"
+ },
+ {
+  "id": "R04/temperature/nest_1p5ml_snapcap_tube_reference",
+  "family": "temperature",
+  "familyTitle": "温控适配器",
+  "revision": "R04",
+  "clips": [
+   "Close_Snapcap"
+  ],
+  "title": "NEST · 1.5 mL 开盖微量管",
+  "role": "payload",
+  "dimensionsMm": [
+   12.2,
+   23.3,
+   38.35
+  ],
+  "dimensionSource": "管内四段型面与开口取自 NEST 1.5 mL snapcap 组合 /3；外壁、开盖包络及铰链定位为估形。",
+  "description": "独立铰链可播放合盖动作；吸排坐标来自组合定义的井底与井口。"
+ },
+ {
+  "id": "R04/temperature/opentrons_96_deep_well_temp_mod_adapter",
+  "family": "temperature",
+  "familyTitle": "温控适配器",
+  "revision": "R04",
+  "clips": [],
+  "title": "温控 · 96 深孔板铝座",
+  "role": "adapter",
+  "dimensionsMm": [
+   127.75,
+   85.5,
+   21.4
+  ],
+  "dimensionSource": "外形与角偏移为温控深孔适配器 /1；围齿、底座厚度及凹面截形按实物图与 NEST 井底包络拟合。",
+  "description": "周边竖向定位齿与 96 个下凹托面承托 NEST 2 mL 深孔板。"
+ },
+ {
+  "id": "R04/temperature/opentrons_96_well_aluminum_block",
+  "family": "temperature",
+  "familyTitle": "温控适配器",
+  "revision": "R04",
+  "clips": [],
+  "title": "温控 · 96 孔 PCR 铝块",
+  "role": "adapter",
+  "dimensionsMm": [
+   127.76,
+   85.48,
+   18.16
+  ],
+  "dimensionSource": "软件尺寸及孔位取自裸块定义 /1；2020 版图纸外形为 127.75 × 85.50 × 18.50 mm。",
+  "description": "8 × 12 机械座孔，API 名义 Ø5.34、深 14.78 mm。可见锥口按白皮书视图标定约 Ø6.26 mm，剖面标注锥角 17°。"
+ },
+ {
+  "id": "R04/temperature/opentrons_aluminum_flat_bottom_plate",
+  "family": "temperature",
+  "familyTitle": "温控适配器",
+  "revision": "R04",
+  "clips": [],
+  "title": "温控 · Flex 平底板铝座",
+  "role": "adapter",
+  "dimensionsMm": [
+   134,
+   92,
+   11.2
+  ],
+  "dimensionSource": "软件外廓 134 × 92 × 11.2 mm。四角导向、内收底脚和中央凸台按官方照片拟合；裙边承托高度取自 NEST 200 µL 平板装配关系。",
+  "description": "四角带倒角导向，中央承托面保存 NEST 平底板放置原点。"
+ },
+ {
+  "id": "R04/temperature/temperature_24_tube_block",
+  "family": "temperature",
+  "familyTitle": "温控适配器",
+  "revision": "R04",
+  "clips": [],
+  "title": "温控 · 24 孔微量管铝块",
+  "role": "adapter",
+  "dimensionsMm": [
+   127.75,
+   85.5,
+   42.0
+  ],
+  "dimensionSource": "外形、上台、孔口、孔深和节距取自白皮书第 7 页。",
+  "description": "4 × 6 个 Ø11.50 mm 圆柱座孔，孔底 Z3.50、孔口 Z42.00，孔距 17.25 mm。"
+ },
+ {
+  "id": "R05/room/ceiling",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "吸声吊顶与四盏嵌灯",
+  "role": "architecture",
+  "dimensionsMm": [
+   5598.0,
+   4298.0,
+   47.5
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/daylight_window",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "采光窗",
+  "role": "architecture",
+  "dimensionsMm": [
+   2500.0,
+   177.0,
+   1446.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/door",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "带竖向观察窗的实验室门",
+  "role": "architecture",
+  "dimensionsMm": [
+   992.0,
+   144.0,
+   2106.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/floor",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "耐磨卷材地面",
+  "role": "architecture",
+  "dimensionsMm": [
+   5820.0,
+   4520.0,
+   56.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/instrument_bench_frame",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "仪器台架",
+  "role": "furniture",
+  "dimensionsMm": [
+   2036.0,
+   1038.0,
+   868.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/instrument_drawers",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "设备台抽屉柜",
+  "role": "furniture",
+  "dimensionsMm": [
+   480.0,
+   655.5,
+   782.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/instrument_worktop",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "仪器台面",
+  "role": "furniture",
+  "dimensionsMm": [
+   2090.0,
+   1100.0,
+   32.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/pipette_stand",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "三位手动移液器架",
+  "role": "fixture",
+  "dimensionsMm": [
+   219.0,
+   122.0,
+   268.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/room_back",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "后墙",
+  "role": "architecture",
+  "dimensionsMm": [
+   5600.0,
+   117.0,
+   2950.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/room_front",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "前墙",
+  "role": "architecture",
+  "dimensionsMm": [
+   5600.0,
+   117.0,
+   2950.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/room_left",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "左墙",
+  "role": "architecture",
+  "dimensionsMm": [
+   4300.0,
+   117.0,
+   2950.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/room_right",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "右墙",
+  "role": "architecture",
+  "dimensionsMm": [
+   4300.0,
+   117.0,
+   2950.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/service_raceway",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "台面电源线槽",
+  "role": "furniture",
+  "dimensionsMm": [
+   1450.0,
+   59.5,
+   66.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/shelf",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "可移墙上搁板",
+  "role": "furniture",
+  "dimensionsMm": [
+   1070.0,
+   235.0,
+   207.47
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/shelf_bottle_0",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "棕色试剂瓶 · 1",
+  "role": "fixture",
+  "dimensionsMm": [
+   60.0,
+   60.36,
+   145.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/shelf_bottle_1",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "棕色试剂瓶 · 2",
+  "role": "fixture",
+  "dimensionsMm": [
+   60.0,
+   60.36,
+   145.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/shelf_bottle_2",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "蓝盖试剂瓶 · 3",
+  "role": "fixture",
+  "dimensionsMm": [
+   64.0,
+   64.38,
+   164.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/shelf_bottle_3",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "蓝盖试剂瓶 · 4",
+  "role": "fixture",
+  "dimensionsMm": [
+   58.0,
+   58.34,
+   134.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/shelf_bottle_4",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "棕色试剂瓶 · 5",
+  "role": "fixture",
+  "dimensionsMm": [
+   68.0,
+   68.4,
+   151.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/shelf_bottle_5",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "蓝盖试剂瓶 · 6",
+  "role": "fixture",
+  "dimensionsMm": [
+   58.0,
+   58.34,
+   137.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/sink_basin",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "不锈钢水盆与鹅颈龙头",
+  "role": "furniture",
+  "dimensionsMm": [
+   580.0,
+   430.0,
+   484.61
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/sink_cabinet",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "水槽下双门柜",
+  "role": "furniture",
+  "dimensionsMm": [
+   870.0,
+   695.5,
+   789.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/stool",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "五脚脚圈实验凳",
+  "role": "furniture",
+  "dimensionsMm": [
+   488.07,
+   480.0,
+   645.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/stop_pendant",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "急停按钮（实物外观估形）",
+  "role": "fixture",
+  "dimensionsMm": [
+   67.0,
+   99.5,
+   61.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/tall_cabinet",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "双门高柜",
+  "role": "furniture",
+  "dimensionsMm": [
+   780.0,
+   585.5,
+   2130.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/upper_cabinet",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "双门吊柜",
+  "role": "furniture",
+  "dimensionsMm": [
+   776.0,
+   341.5,
+   430.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/wash_backsplash",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "清洗区防溅瓷砖",
+  "role": "architecture",
+  "dimensionsMm": [
+   2050.0,
+   16.0,
+   508.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/wash_bench_frame",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "洗涤台架",
+  "role": "furniture",
+  "dimensionsMm": [
+   2016.0,
+   838.0,
+   868.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/wash_bottle",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "弯嘴洗瓶",
+  "role": "fixture",
+  "dimensionsMm": [
+   90.39,
+   68.0,
+   199.99
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/wash_drawers",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "洗涤台抽屉柜",
+  "role": "furniture",
+  "dimensionsMm": [
+   480.0,
+   655.5,
+   782.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/room/wash_worktop",
+  "family": "room",
+  "familyTitle": "实验室设施",
+  "revision": "R05",
+  "clips": [],
+  "title": "洗涤台面",
+  "role": "furniture",
+  "dimensionsMm": [
+   2070.0,
+   900.0,
+   32.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ },
+ {
+  "id": "R05/device/flex",
+  "family": "device",
+  "familyTitle": "整机装配",
+  "revision": "R05",
+  "clips": [
+   "TipEjectPreview_3mm"
+  ],
+  "title": "Opentrons Flex 主机总成",
+  "role": "device",
+  "dimensionsMm": [
+   871.6,
+   701.05,
+   840.0
+  ],
+  "dimensionSource": "模型静止姿态的网格外包络，设备 XYZ 顺序（mm）。"
+ }
+]

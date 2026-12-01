@@ -1,0 +1,18 @@
+{
+  "r07motion": {
+    "frames": 30,
+    "visible_points_all_frames": 973,
+    "median_per_view_p10_p90_spread_8bit": 5.471082590781705,
+    "fraction_of_adjacent_pixel_samples_changing_over_32_luminance_levels": 0.4010348371549066,
+    "intervals_with_over_3pct_samples_changing_over_32": 19,
+    "max_interval_fraction_changing_over_32": 0.9835560123329907
+  },
+  "r08motion": {
+    "frames": 30,
+    "visible_points_all_frames": 973,
+    "median_per_view_p10_p90_spread_8bit": 4.141439434337805,
+    "fraction_of_adjacent_pixel_samples_changing_over_32_luminance_levels": 0.0,
+    "intervals_with_over_3pct_samples_changing_over_32": 0,
+    "max_interval_fraction_changing_over_32": 0.0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "r07": {
+    "median_rim_minus_aperture_8bit": 15.007,
+    "median_rim_8bit": 204.791,
+    "median_aperture_8bit": 189.874,
+    "rims_over_8_levels_contrast": 96,
+    "sample_count": 96
+  },
+  "r08": {
+    "median_rim_minus_aperture_8bit": 12.972,
+    "median_rim_8bit": 178.532,
+    "median_aperture_8bit": 165.649,
+    "rims_over_8_levels_contrast": 78,
+    "sample_count": 96
+  }
+}

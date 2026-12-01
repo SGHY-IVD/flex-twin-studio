@@ -1,0 +1,12 @@
+**/__pycache__/
+*.pyc
+lab07/output/
+lab07/pack/cache/assets.fragment
+lab08/base/
+lab08/patched/
+lab08/pack/cache/
+lab08/output/*.html
+lab08/output/*.blend
+lab08/review/*.html
+lab08/geometry/planes.so
+node_modules/

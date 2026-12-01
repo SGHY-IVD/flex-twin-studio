@@ -106,3 +106,7 @@ Read these first:
 - `docs/ASSET_PIPELINE_CONTRACT.md`
 
 For multi-agent work, every agent should state the layer it is editing before changing files.
+
+## R08 实验室建模与材质交接
+
+[R08 开发交接与复现步骤](docs/handoffs/FLEX_LAB_R08.md) · [逐项资产清单](workbenches/flex-lab/assets-r08.json) · [浏览器同机位对照](docs/handoffs/media/Flex_R07_R08_Comparison.jpg)

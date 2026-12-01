@@ -1,0 +1,81 @@
+{
+ "R03/stacker/flex_stacker_gen1": {
+  "triangles": 49357,
+  "pairs": []
+ },
+ "R03/stacker/flex_stacker_labware_shuttle": {
+  "triangles": 8947,
+  "pairs": []
+ },
+ "R03/windows/flex_stacker_right_lower_window": {
+  "triangles": 23180,
+  "pairs": []
+ },
+ "R03/windows/flex_stacker_window_access_cover": {
+  "triangles": 4768,
+  "pairs": []
+ },
+ "R03/chute/flex_waste_chute_front_half_panel": {
+  "triangles": 10088,
+  "pairs": []
+ },
+ "R03/robot/flex_robot_base_deck_rim_r02": {
+  "triangles": 22597,
+  "pairs": [
+   [
+    "coincident",
+    "CARRIAGE_X_MESH",
+    "CARRIAGE_X_RIGHT_MOUNT_MESH",
+    13,
+    8820.00065,
+    2.98e-05,
+    2.98e-05
+   ],
+   [
+    "coincident",
+    "CARRIAGE_X_LEFT_MOUNT_MESH",
+    "CARRIAGE_X_MESH",
+    13,
+    8820.00065,
+    2.98e-05,
+    2.98e-05
+   ],
+   [
+    "near",
+    "FLEX_BODY_MESH",
+    "FLEX_BODY_MESH",
+    97,
+    5975.36448,
+    0.0014901,
+    0.0221804
+   ]
+  ]
+ },
+ "R05/room/door": {
+  "triangles": 2880,
+  "pairs": [
+   [
+    "near",
+    "VISION_FRAME.001",
+    "VISION_FRAME.002",
+    6,
+    3.10805,
+    0.0008053,
+    0.0030105
+   ],
+   [
+    "near",
+    "VISION_FRAME",
+    "VISION_FRAME.002",
+    6,
+    3.10803,
+    0.0008052,
+    0.0030105
+   ]
+  ]
+ },
+ "R05/room/daylight_window": {
+  "triangles": 2692,
+  "pairs": []
+ }
+}
