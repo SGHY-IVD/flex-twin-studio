@@ -62,6 +62,16 @@ button {
   touch-action: none;
 }
 
+.viewport-unavailable {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(32rem, 80%);
+  margin: 0;
+  text-align: center;
+}
+
 .render-canvas:active {
   cursor: grabbing;
 }
