@@ -1,0 +1,138 @@
+{
+  "browser": "Chromium 143.0.7499.0",
+  "method": "Native touch events through CDP, coarse pointer, mobile emulation, SwiftShader WebGL. Positions and view vectors sampled from the real release camera. Viewports in CSS pixels. No physical phone/GPU measurement.",
+  "reproduce": "python verify.py PATH/Flex_Lab_R12_Stream.html /tmp/flex-touch --chromium /path/to/chromium --profile all",
+  "runs": [
+    {
+      "streamSha256": "b92da0a7eb4c34a69bd20b20a9dd52146d971e8beeb220fb04051bf1f8ea49c7",
+      "checks": [
+        "simultaneous-diagonal-and-look",
+        "release-look-keeps-motion",
+        "release-stick-keeps-look-and-full-release-stops",
+        "native-two-pointer-cancel",
+        "trusted-window-blur-stops",
+        "joystick-held-photo"
+      ],
+      "simultaneousContacts": [
+        3,
+        4
+      ],
+      "stickRightForward": [
+        0.70711,
+        0.70711
+      ],
+      "cameraTravelMeters": 0.2242,
+      "viewChangeDegrees": 7.98,
+      "screenshot": {
+        "name": "Flex_Lab_R12_3_Mobile.jpg",
+        "sha256": "94d89cac5f74bb6cb2ef38de9a7f4fd60400d19e5807472e298024cf86a2d7d2",
+        "pixels": [
+          1139,
+          527
+        ],
+        "joystickHeld": true
+      }
+    },
+    {
+      "streamSha256": "0d27087a578f13f3bc60b90c39c7a1a6991fa0e969838e965233c375edb74415",
+      "checks": [
+        "room-wall-collision"
+      ],
+      "axis": "z",
+      "maxCenterZ": 1.98,
+      "from": [
+        0.3701180175204982,
+        1.62,
+        0.8787354954059166
+      ],
+      "to": [
+        0.27138455998197436,
+        1.62,
+        1.936620037634639
+      ],
+      "lastTravelNormal": 0.0
+    },
+    {
+      "streamSha256": "25671abbf96b38360164bdfa409ea8a6262998a45e11980dcbce17c1a86783e9",
+      "checks": [
+        "touch-F-stops-held-stick",
+        "installed-real-plate-by-touch",
+        "portrait-motion-and-no-mouse-lock"
+      ],
+      "asset": "R04/core/nest_96_wellplate_200ul_flat",
+      "slot": "A2",
+      "instanceVerified": true,
+      "mouseLockRequests": 0,
+      "trustedContactEvents": 20,
+      "layout": {
+        "unit": "[centerX,centerY,width,height] in CSS px; each visible button is reachable and no tested control overlaps another.",
+        "844x390": {
+          "pad": [
+            62,
+            337,
+            88,
+            88
+          ],
+          "deckHudOpen": [
+            64,
+            34,
+            104,
+            44
+          ],
+          "touchAction": [
+            795,
+            348,
+            66,
+            44
+          ],
+          "nextAction": [
+            789,
+            297,
+            78,
+            44
+          ],
+          "exitWalk": [
+            794,
+            34,
+            76,
+            44
+          ]
+        },
+        "390x844": {
+          "pad": [
+            66,
+            778,
+            96,
+            96
+          ],
+          "deckHudOpen": [
+            64,
+            34,
+            104,
+            44
+          ],
+          "exitWalk": [
+            340,
+            34,
+            76,
+            44
+          ]
+        }
+      }
+    }
+  ],
+  "finalPackage": {
+    "streamSha256": "60bec464533a44f8fc1cef861d292984f640b8a75c8f3cda9f721235a9af86f4",
+    "appDeltaAfterMenuRun": "Compatibility click suppression keyed to the originating pointer id.",
+    "additionalTargetedTests": "../../touch/qa.json",
+    "scope": "Independent motion and collision tests identify their input hashes above. The shipped stream was also exercised end to end for the dual-touch F button, A2 installation, and portrait controls.",
+    "releaseMenuChecks": [
+      "landscape-controls",
+      "touch-F-stops-held-stick",
+      "installed-real-plate-by-touch",
+      "portrait-controls",
+      "portrait-motion-and-no-mouse-lock"
+    ],
+    "releaseMenuBrowser": "143.0.7499.0"
+  }
+}

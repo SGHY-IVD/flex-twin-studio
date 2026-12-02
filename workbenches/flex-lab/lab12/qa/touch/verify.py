@@ -116,7 +116,7 @@ def run(entry,output,chromium,screenshot,profile):
     with serve(entry) as url,sync_playwright() as pw:
         b=pw.chromium.launch(executable_path=chromium,args=['--no-sandbox','--disable-dev-shm-usage','--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-gpu-watchdog'])
         ctx=b.new_context(viewport={'width':844,'height':390},has_touch=True,is_mobile=True,
-                          device_scale_factor=1.35 if profile=='picture' else .62,reduced_motion='reduce',locale='zh-CN')
+                          device_scale_factor=1.35 if profile=='picture' else .42,reduced_motion='reduce',locale='zh-CN')
         ctx.add_init_script(INIT);p=ctx.new_page();p.set_default_timeout(90000)
         p.on('pageerror',lambda e: report['errors'].append(str(e)));p.goto(url,wait_until='domcontentloaded')
         p.wait_for_function("window.flexReview?.state().ready && flexWalkControls.state().input==='touch' && document.querySelector('#stickThumb')",timeout=180000)
@@ -142,36 +142,46 @@ def run(entry,output,chromium,screenshot,profile):
             t.cdp.send('Emulation.setDeviceMetricsOverride',{'width':844,'height':390,'deviceScaleFactor':.62,'mobile':True})
         if profile=='picture':
             report['passed']=True;save();b.close();return
-        # Steering and diagonal translation occur on two distinct trusted contacts.
-        drive(t,4,.33,-.33);x,y=look_point(p);t.down(9,x,y)
-        start=t.pose();t.move(9,x-55,y+13);after=t.moved(start)
-        assert abs(after['t']['x'])>.2 and after['t']['forward']>.2 and math.dist(after['v'],start['v'])>.06,(start,after)
-        assert after['t']['stickPointer']!=after['t']['lookPointer'] and after['t']['lookPointer'] is not None,after
-        assert p.evaluate('Math.max(...touchProof.counts)')>=2
-        passed('simultaneous-diagonal-and-look',{'before':start,'after':after})
-        t.up(9);a=t.pose();after=t.moved(a)
-        assert a['t']['lookPointer'] is None and math.dist(after['v'],a['v'])<.0003
-        passed('release-look-keeps-motion')
-        t.down(9,x,y);t.up(4);a=t.stable();t.move(9,x+45,y-15);after=t.pose()
-        assert math.dist(a['v'],after['v'])>.04 and math.dist(a['p'],after['p'])<.0015
-        t.up(9);t.stable();passed('release-stick-keeps-look-and-full-release-stops')
-        drive(t,4,-.28,.28);t.down(9,x,y);t.cancel();s=t.stable()
-        assert s['t']['magnitude']==0 and s['t']['lookPointer'] is None and p.evaluate('touchProof.cancels')>=2
-        passed('native-two-pointer-cancel')
-        # Browser focus moves to a same-origin test frame, yielding a trusted main-window blur.
-        drive(t,4,-.35,0);cnt=p.evaluate('touchProof.blur');base=t.pose();t.moved(base,.012)
-        p.evaluate("""()=>{let f=document.createElement('iframe');f.id='touchTestBlur';f.style.cssText='position:fixed;left:-200px;width:80px;height:40px';f.srcdoc='<input>';document.body.append(f)}""")
-        p.frame_locator('#touchTestBlur').locator('input').focus()
-        p.wait_for_function("n=>touchProof.blur>n",arg=cnt);s=t.stable()
-        assert s['t']['magnitude']==0
-        t.up(4);p.evaluate("document.getElementById('touchTestBlur').remove()")
-        passed('trusted-window-blur-stops')
-        # Walking backward holds against the front wall. Sliding along the wall is allowed.
-        drive(t,4,0,.48)
-        p.wait_for_function("flexReview.state().pos[2]>1.85",timeout=75000)
-        p.wait_for_timeout(1150);a=t.pose();p.wait_for_timeout(800);after=t.pose()
-        assert 1.85<after['p'][2]<=1.9801 and abs(after['p'][2]-a['p'][2])<.025,(a,after)
-        t.up(4);t.stable();passed('room-wall-collision',{'from':a['p'],'to':after['p']})
+        if profile in ('all','behavior','collision'):
+            # Start from the real entry pose, so the backwards path cannot meet
+            # the side of a cabinet before reaching the wall.
+            drive(t,4,0,.48)
+            initial=t.pose();samples=[initial]
+            for _ in range(70):
+                p.wait_for_timeout(650)
+                measured=t.pose();samples.append(measured)
+                if len(samples)%5==0: print('wall progress',measured['p'],measured['t'],flush=True)
+                if measured['p'][2]>1.85 and len(samples)>4 and abs(samples[-4]['p'][2]-measured['p'][2])<.004:break
+            after=samples[-1];prev=samples[-4]
+            assert 1.85<after['p'][2]<=1.9801 and abs(after['p'][2]-prev['p'][2])<.025,(initial,prev,after)
+            t.up(4);t.stable();passed('room-wall-collision',{'from':initial['p'],'to':after['p'],'lastTravelNormal':after['p'][2]-prev['p'][2]})
+            if profile=='collision':
+                report['passed']=True;save();b.close();return
+        if profile!='menu':
+            # Steering and diagonal translation occur on two distinct trusted contacts.
+            drive(t,4,.33,-.33);x,y=look_point(p);t.down(9,x,y)
+            start=t.pose();t.move(9,x-55,y+13);after=t.moved(start)
+            assert abs(after['t']['x'])>.2 and after['t']['forward']>.2 and math.dist(after['v'],start['v'])>.06,(start,after)
+            assert after['t']['stickPointer']!=after['t']['lookPointer'] and after['t']['lookPointer'] is not None,after
+            assert p.evaluate('Math.max(...touchProof.counts)')>=2
+            passed('simultaneous-diagonal-and-look',{'before':start,'after':after})
+            t.up(9);a=t.pose();after=t.moved(a)
+            assert a['t']['lookPointer'] is None and math.dist(after['v'],a['v'])<.0003
+            passed('release-look-keeps-motion')
+            t.down(9,x,y);t.up(4);a=t.stable();t.move(9,x+45,y-15);after=t.pose()
+            assert math.dist(a['v'],after['v'])>.04 and math.dist(a['p'],after['p'])<.0015
+            t.up(9);t.stable();passed('release-stick-keeps-look-and-full-release-stops')
+            drive(t,4,-.28,.28);t.down(9,x,y);t.cancel();s=t.stable()
+            assert s['t']['magnitude']==0 and s['t']['lookPointer'] is None and p.evaluate('touchProof.cancels')>=2
+            passed('native-two-pointer-cancel')
+            # Browser focus moves to a same-origin test frame, yielding a trusted main-window blur.
+            drive(t,4,-.35,0);cnt=p.evaluate('touchProof.blur');base=t.pose();t.moved(base,.012)
+            p.evaluate("""()=>{let f=document.createElement('iframe');f.id='touchTestBlur';f.style.cssText='position:fixed;left:-200px;width:80px;height:40px';f.srcdoc='<input>';document.body.append(f)}""")
+            p.frame_locator('#touchTestBlur').locator('input').focus()
+            p.wait_for_function("n=>touchProof.blur>n",arg=cnt);s=t.stable()
+            assert s['t']['magnitude']==0
+            t.up(4);p.evaluate("document.getElementById('touchTestBlur').remove()")
+            passed('trusted-window-blur-stops')
         # Keep the physical stick finger down while a second contact hits the F HUD.
         drive(t,4,0,-.31);t.moved(t.pose(),.01);button=geom(p)['deckHudOpen']
         t.down(9,button['x'],button['y']);t.up(9)
@@ -199,5 +209,5 @@ def run(entry,output,chromium,screenshot,profile):
 if __name__=='__main__':
     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('entry',type=Path);ap.add_argument('output',type=Path)
     ap.add_argument('--chromium');ap.add_argument('--screenshot',type=Path)
-    ap.add_argument('--profile',choices=['all','behavior','picture'],default='all')
+    ap.add_argument('--profile',choices=['all','behavior','picture','menu','collision'],default='all')
     a=ap.parse_args();run(a.entry,a.output,a.chromium,a.screenshot,a.profile)

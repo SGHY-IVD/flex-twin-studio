@@ -1,9 +1,9 @@
 {
   "release": {
-    "Flex_Lab_R12.html": "438c96211d487b089539741bb4d32431a8d35f6ec7dab5b9a4a3198e592fb9be",
-    "Flex_Lab_R12_Stream.html": "0d27087a578f13f3bc60b90c39c7a1a6991fa0e969838e965233c375edb74415"
+    "Flex_Lab_R12.html": "4b2269aa103df733df3487b9c82937a961eea5727f4732cdc8985baa33c444a9",
+    "Flex_Lab_R12_Stream.html": "60bec464533a44f8fc1cef861d292984f640b8a75c8f3cda9f721235a9af86f4"
   },
-  "scope": "Each browser run identifies the actual source it opened. Follow-up release changes adjust the installation cue timing and touch-action CSS.",
+  "scope": "Each browser run identifies its input hash. Later revisions adjusted the installation cue timing and touch handling. The two-finger button tests and their inputs are recorded in the touch QA.",
   "assembly": {
     "entry": "Flex_Lab_R12_Stream.html",
     "sha256": "c74d08d1e1139a20dfe1817e81683e7b457bcb73c5df66fc5e9d5eb062042fa1",
@@ -536,12 +536,72 @@
         0.48
       ],
       "calls": 2798
-    }
+    },
+    "note": "The offline opening passed with network disabled. A separate attempt to drive to the exact camera position with held keys ended in a renderer process crash under concurrent SwiftShader load; the final photograph is the explicitly recorded fixed world pose on the later release."
   },
   "media": {
+    "Flex_Lab_R12_3_First_Person_Open_Door.jpg": "772cdadf6e800eb8a02c11072ae12de70bd55d3fe0b27d86d277770627c947e7",
     "Flex_Lab_R12_3_Mobile.jpg": "94d89cac5f74bb6cb2ef38de9a7f4fd60400d19e5807472e298024cf86a2d7d2",
     "Flex_Lab_R12_3_Deck_Configuration.jpg": "de411c7edc135b742b2fb366bd2db14d024dfb9eea2381568413f4f5f51f8dbf",
     "Flex_Lab_R12_3_Opening_Preview.mp4": "82761258b27f85ab1a3f33122bac9220d633029b01689d122ed7dc449a288573"
   },
-  "previewTiming": "Seven post-splash WebGL frames replayed on their presentation timestamps, then held for one second. The measured slow-renderer capture timings are not a benchmark."
+  "previewTiming": "Seven post-splash WebGL frames replayed on their presentation timestamps, then held for one second. The measured slow-renderer capture timings are not a benchmark.",
+  "obliquePhotograph": {
+    "camera": {
+      "eye": [
+        1.36,
+        1.6,
+        -0.03
+      ],
+      "d": [
+        -0.5917694453756654,
+        -0.12680773829478553,
+        -0.7960708015172637
+      ],
+      "upper": -1.466076617379418,
+      "lower": -2.356194439672407,
+      "exposure": 0.84
+    },
+    "input": {
+      "mode": "walk",
+      "input": "waiting",
+      "touch": {
+        "x": 0,
+        "forward": 0,
+        "magnitude": 0,
+        "stickPointer": null,
+        "lookPointer": null
+      },
+      "regions": true,
+      "arrival": {
+        "phase": "door-open",
+        "reducedMotion": true,
+        "elapsedMs": 2400,
+        "eyeOffset": 0,
+        "doorOpens": 1
+      }
+    },
+    "counts": 8,
+    "entry": "Flex_Lab_R12_Stream.html",
+    "sourceSHA256": "0d27087a578f13f3bc60b90c39c7a1a6991fa0e969838e965233c375edb74415",
+    "note": "Photographic fixture in a real open first-person session; native runtime rendering and exposure; camera fixed for reproducibility."
+  },
+  "mediaSources": {
+    "Flex_Lab_R12_3_First_Person_Open_Door.jpg": "0d27087a578f13f3bc60b90c39c7a1a6991fa0e969838e965233c375edb74415",
+    "Flex_Lab_R12_3_Deck_Configuration.jpg": "c74d08d1e1139a20dfe1817e81683e7b457bcb73c5df66fc5e9d5eb062042fa1",
+    "Flex_Lab_R12_3_Opening_Preview.mp4": "bd8864a7c5301396ee076e6d21003bf7e9265d1580dcf51353c97b1acc4fe608"
+  },
+  "touchEvidence": {
+    "sourceSHA256": "b92da0a7eb4c34a69bd20b20a9dd52146d971e8beeb220fb04051bf1f8ea49c7",
+    "checks": [
+      "landscape-controls",
+      "joystick-held-photo",
+      "simultaneous-diagonal-and-look",
+      "release-look-keeps-motion",
+      "release-stick-keeps-look-and-full-release-stops",
+      "native-two-pointer-cancel",
+      "trusted-window-blur-stops"
+    ],
+    "source": "lab12/qa/touch/"
+  }
 }

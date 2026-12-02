@@ -1,5 +1,8 @@
+import {bindSecondaryButtons} from './secondary-tap.js';
+
 // The stick owns one pointer. The canvas owns a second, independent look pointer.
 export function bindJoystick(walk, active) {
+  bindSecondaryButtons(walk);
   const base = document.getElementById('pad');
   const thumb = document.getElementById('stickThumb');
   const deadZone = .14;

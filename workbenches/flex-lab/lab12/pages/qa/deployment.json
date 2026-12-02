@@ -1,9 +1,9 @@
 {
-  "scope": "Final mobile-joystick R12.3 stream, staged from the release build. HTTPS first-frame and network behavior were captured separately on the preceding R12.3 integration candidate.",
+  "scope": "Release stream with independent joystick and secondary-touch buttons, staged and compared to the offline archive. The HTTPS first-frame and network-behavior run used an earlier R12.3 integration candidate.",
   "release": "R12.3",
   "route": "/flex-twin-studio/flex-lab/",
-  "htmlBytes": 6104905,
-  "sourceAndDeployedHTMLsha256": "0d27087a578f13f3bc60b90c39c7a1a6991fa0e969838e965233c375edb74415",
+  "htmlBytes": 6106477,
+  "sourceAndDeployedHTMLsha256": "60bec464533a44f8fc1cef861d292984f640b8a75c8f3cda9f721235a9af86f4",
   "joystickControl": [
     "div",
     "group",
@@ -14,6 +14,6 @@
   "studioHDRSHA256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
   "thirdPartyNoticesSHA256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
   "rootIndexSHA256": "c61186ee81a4f09bfd7e4b6cacd08d6cfb499baa600fdb9977667b69ed6836d2",
-  "deployedFileBytes": 524907186,
+  "deployedFileBytes": 524908758,
   "matchesStreamInOfflineArchive": true
 }

@@ -4,7 +4,8 @@
     "Radial dead zone stops drift; half throw produces half walking speed; a diagonal is capped at 1.27 m/s",
     "Two native Chromium touch contacts simultaneously move and turn; releasing both immediately stops translation without selecting",
     "A stationary tap on the view still selects the aimed object",
-    "Pointer cancellation and opening configuration clear the handle, close restores touch without mouse capture",
+    "While the first finger stays down, a second finger activates each HUD button once, dragging out cancels, and closing the modal restores touch",
+    "A normal primary tap uses the native click path and activates exactly once",
     "Landscape and portrait both retain a reachable thumb pad",
     "On a hybrid pointer profile the first real touch activates touch, and a later genuine mouse click acquires native Pointer Lock"
   ],
@@ -18,5 +19,12 @@
     "look": 3,
     "x": 0.7071070399928333,
     "forward": 0.707106522380167
+  },
+  "secondaryButtonClicks": {
+    "deckHudOpen": 1,
+    "closePanel": 1,
+    "exitWalk": 1,
+    "touchAction": 1,
+    "nextAction": 1
   }
 }

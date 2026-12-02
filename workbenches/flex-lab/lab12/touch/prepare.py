@@ -13,7 +13,8 @@ def change(source, old, new):
 
 def prepare(stage):
     ui = Path(stage) / "ui"
-    (ui / "joystick.js").write_text((HERE / "joystick.js").read_text())
+    for name in ("joystick.js", "secondary-tap.js"):
+        (ui / name).write_text((HERE / name).read_text())
     path = ui / "index.html"
     html = change(path.read_text(), "width=device-width,initial-scale=1", "width=device-width,initial-scale=1,viewport-fit=cover")
     start = html.index('<div id="pad"')

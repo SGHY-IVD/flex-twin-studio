@@ -20,8 +20,15 @@ let picks=0,uses=0,denied=0;
 const canvas=document.getElementById('view');
 const walk=new Walk(eye,canvas,{redraw(){},select(){picks++;},use(){uses++;},exit(){walk.leave();},rejected(){denied++;}});
 walk.enter();walk.input.enter(false);
-document.querySelector('#deckHudOpen').onclick=()=>walk.input.suspend();
-document.querySelector('#closePanel').onclick=()=>walk.input.resume();
+const counts=window.buttonCounts={};
+for(const id of ['deckHudOpen','closePanel','exitWalk','touchAction','nextAction']) {
+  counts[id]=0;
+  document.getElementById(id).onclick=()=>{
+    counts[id]++;
+    if(id==='deckHudOpen'){walk.input.suspend();document.getElementById('deckHud').showModal();}
+    if(id==='closePanel'){document.getElementById('deckHud').close();walk.input.resume();}
+  };
+}
 window.inputSample=()=>({state:walk.input.state,...walk.input.touchState(),picks,uses,denied,
     pos:eye.position.toArray(),view:eye.getWorldDirection(new T.Vector3()).toArray(),locked:document.pointerLockElement===canvas});
 window.sampleSpeed=()=>{const p=eye.position.clone();walk.step(.01);const speed=eye.position.distanceTo(p)/.01;eye.position.copy(p);return speed;};
@@ -38,9 +45,11 @@ require(path.resolve(ui,'../node_modules/esbuild')).buildSync({stdin:{contents:f
     (folder/"style.css").write_text((ui/"style.css").read_text())
     (folder/"index.html").write_text('''<!doctype html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="stylesheet" href="style.css"><style>#stage{position:fixed;inset:0}#closePanel{position:absolute;top:65px;left:15px}</style>
+<link rel="stylesheet" href="style.css"><style>#stage{position:fixed;inset:0}#deckHud #closePanel{min-width:62px;min-height:44px}</style>
 </head><body class="immersive"><section id="stage"><canvas id="view" tabindex="0"></canvas>
-<div id="walkHelp"></div><button id="deckHudOpen">配置</button><button id="closePanel">关闭</button>'''+pad+
+<div id="walkHelp"></div><button id="deckHudOpen">配置</button><button id="exitWalk">退出</button>
+<button id="touchAction">操作</button><button id="nextAction">切换</button>
+<dialog id="deckHud"><button id="closePanel">关闭</button></dialog>'''+pad+
 '''</section><script src="input.js"></script></body></html>''')
 
 
@@ -115,14 +124,36 @@ def run(stage, output, executable):
 
                 native("touchStart",left);native("touchMove",full);native("touchCancel");normal()
                 native("touchStart",left);native("touchMove",full)
-                p.locator("#deckHudOpen").evaluate("b=>b.click()")
+                def button_point(id):
+                    box=p.locator("#"+id).bounding_box()
+                    point=(9,box["x"]+box["width"]/2,box["y"]+box["height"]/2)
+                    assert p.evaluate("([id,x,y])=>document.getElementById(id).contains(document.elementFromPoint(x,y))", [id,*point[1:]]),id
+                    return point
+                def finger_tap(point):
+                    native("touchStart",point);native("touchEnd",point)
+                for id in ["touchAction","nextAction","exitWalk"]:
+                    finger_tap(button_point(id))
+                f=button_point("deckHudOpen")
+                native("touchStart",f)
+                outside=shifted(f,0,70)
+                native("touchMove",outside);native("touchEnd",outside)
+                assert not p.locator("#deckHud").evaluate("d=>d.open")
+                assert p.evaluate("buttonCounts.deckHudOpen")==0
+                finger_tap(f)
+                p.wait_for_function("document.querySelector('#deckHud').open")
                 assert sample()["magnitude"]==0 and sample()["state"]=="suspended"
-                native("touchEnd")
-                # This lightweight harness calls the same panel handoff that the
-                # workbench dialog uses. The integrated mobile suite exercises the dialog itself.
-                p.locator("#closePanel").evaluate("b=>b.click()")
+                finger_tap(button_point("closePanel"))
                 p.wait_for_function("inputSample().state==='touch' && !inputSample().locked")
-                check("Pointer cancellation and opening configuration clear the handle, close restores touch without mouse capture")
+                native("touchEnd",full);normal()
+                counts=p.evaluate("buttonCounts")
+                assert all(v==1 for v in counts.values()),counts
+                data["secondaryButtonClicks"]=counts
+                check("While the first finger stays down, a second finger activates each HUD button once, dragging out cancels, and closing the modal restores touch")
+                p.wait_for_timeout(500)
+                finger_tap(button_point("touchAction"))
+                p.wait_for_function("buttonCounts.touchAction===2")
+                assert p.evaluate("buttonCounts.touchAction")==2
+                check("A normal primary tap uses the native click path and activates exactly once")
                 p.set_viewport_size({"width":390,"height":780})
                 assert p.locator("#pad").is_visible() and p.locator("#pad").bounding_box()["width"]>=90
                 check("Landscape and portrait both retain a reachable thumb pad")
