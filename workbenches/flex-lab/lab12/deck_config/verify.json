@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "threeRevision": "187",
+  "stablePlacedIds": true,
+  "savedVersion": 1,
+  "nativeSlots": 14,
+  "testedTipPorts": 96,
+  "failureIsolation": [
+    "incoming GLB failed",
+    "helper GLB failed",
+    "post-attach observer failed",
+    "children edited during preload",
+    "concurrent same-slot replacement"
+  ],
+  "multislot": [
+    "B1",
+    "A1"
+  ],
+  "hydratedPlacements": 4,
+  "stagedSHA256": {
+    "assembly/assembly.js": "a3f219167c6732baa4dfff81084446c9f18b228b647b82f37f258fd0d92a255c",
+    "assembly/deck.js": "7eae187c514f74fcd2d886b02ca76d430583ad6f88661af6cb42c332fc8c9710",
+    "assembly/placement.js": "077e1f28baef8ee9cafa946d8e25ddf4689708714e859400d6148a6d8c9114f3",
+    "assembly/mounts.json": "90c141b676fbdc1e43ab31c30ccf6a94c7448cdf1f7a4de6a4570a31936f0f72"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "href": "/flex-twin-studio/flex-lab/",
+  "secure": true,
+  "sha256API": true,
+  "mode": "walk",
+  "ready": true,
+  "drawCalls": 1589,
+  "registryCount": 129,
+  "catalogCount": 128,
+  "firstRenderedFrameMs": 34836,
+  "firstContentfulPaintMs": 5160,
+  "rootHTTPStatus": 200,
+  "rootLabLink": "/flex-twin-studio/flex-lab/",
+  "labIndexSHA256": "f9fae3d70de742478bfaaf5ba199ec646db4ffb14abd14022eaba0ae82236771",
+  "rootIndexSHA256": "c61186ee81a4f09bfd7e4b6cacd08d6cfb499baa600fdb9977667b69ed6836d2",
+  "initialModels": [
+    "models/R03/modules/flex_heater_shaker_module_v1_left.glb",
+    "models/R03/plates/flex_stacker_deck_plate.glb",
+    "models/R03/stacker/flex_stacker_gen1.glb",
+    "models/R03/windows/flex_stacker_right_lower_window.glb",
+    "models/R03/windows/flex_stacker_window_access_cover.glb",
+    "models/R04/shaker/opentrons_96_deep_well_adapter.glb",
+    "models/room.glb"
+  ],
+  "initialModelCount": 7,
+  "externalRequests": [],
+  "browserErrors": [],
+  "websiteBytes": 524899836,
+  "environment": "Local HTTPS project-site rehearsal, Chromium with SwiftShader",
+  "scope": "R12.3 Pages integration candidate, before mobile joystick"
+}

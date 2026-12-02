@@ -76,7 +76,7 @@ def get_summary(page):
       marks: performance.getEntriesByType('mark').filter(m => m.name.startsWith('flex.startup.')).map(m => [m.name.slice(13),Math.round(m.startTime)]),
       samples: window.startSamples,
       ready: window.flexReview.state().ready,
-      workspaceVisible: [...document.querySelectorAll('[data-workbench]')].every(n => !n.inert && getComputedStyle(n).visibility === 'visible')
+      workspaceVisible: !!document.querySelector('#view').getClientRects().length && [...document.querySelectorAll('[data-workbench]')].every(n => !n.inert)
     })""")
     assert info["ready"] and info["workspaceVisible"]
     assert [p for p, _ in info["marks"]] == PHASES, info["marks"]
@@ -131,14 +131,15 @@ def run(args):
         assert 2 < room_bar < 3, room_bar
         result["progressAt4MiB"] = room_bar
         page.set_viewport_size({"width":1366,"height":768})
-        page.screenshot(path=photos/"Flex_Lab_R12_2_Startup_Desktop.jpg", quality=92, animations="allow")
+        version = page.locator(".launch-revision").inner_text().strip().replace(".", "_")
+        page.screenshot(path=photos/f"Flex_Lab_{version}_Startup_Desktop.jpg", quality=92, animations="allow")
         page.set_viewport_size({"width":390,"height":844})
         page.emulate_media(reduced_motion="reduce")
         assert page.locator(".launch-hero").evaluate("n=>getComputedStyle(n).animationName")== "none"
         rect = page.locator("#startup-title").bounding_box()
         assert 0 <= rect["x"] <= 390 - rect["width"]
         assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
-        page.screenshot(path=photos/"Flex_Lab_R12_2_Startup_Mobile.jpg", quality=92)
+        page.screenshot(path=photos/f"Flex_Lab_{version}_Startup_Mobile.jpg", quality=92)
         page.locator("#search").evaluate("n=>n.focus()")
         assert page.locator("main :focus").count() == 0
         page.set_viewport_size({"width":460,"height":320})
@@ -149,6 +150,8 @@ def run(args):
         result["stream"] = get_summary(page)
         result["errorAndRetry"] = {"error":failure, "focus":"retry", "samePageRetryRecovered":True}
         result["mobile"] = {"viewport":[390,844], "titleBounds":rect, "reducedMotion":"none"}
+        if page.evaluate("flexReview.state().mode") == "walk":
+            page.keyboard.press("Escape")
         page.locator("#inspect").click()
         page.wait_for_function("window.flexReview.state().preview")
         print("Single model inspection complete", flush=True)

@@ -8,12 +8,10 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -24,8 +22,6 @@ jobs:
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
-        with:
-          version: 10.32.1
 
       - name: Setup Node
         uses: actions/setup-node@v4
@@ -37,14 +33,33 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build web demo
+        env:
+          VITE_FLEX_LAB_PATH: ./flex-lab/
         run: pnpm run build
 
+      - name: Set up Python for the GLB build
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: workbenches/flex-lab/lab12/pages/requirements.txt
+
+      - name: Install the model build dependencies
+        run: python -m pip install -r workbenches/flex-lab/lab12/pages/requirements.txt
+
+      - name: Build and verify the Flex Lab subdirectory
+        run: python workbenches/flex-lab/lab12/pages/build.py --site dist/renderer
+
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: dist/renderer
 
   deploy:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

@@ -1,0 +1,547 @@
+{
+  "release": {
+    "Flex_Lab_R12.html": "438c96211d487b089539741bb4d32431a8d35f6ec7dab5b9a4a3198e592fb9be",
+    "Flex_Lab_R12_Stream.html": "0d27087a578f13f3bc60b90c39c7a1a6991fa0e969838e965233c375edb74415"
+  },
+  "scope": "Each browser run identifies the actual source it opened. Follow-up release changes adjust the installation cue timing and touch-action CSS.",
+  "assembly": {
+    "entry": "Flex_Lab_R12_Stream.html",
+    "sha256": "c74d08d1e1139a20dfe1817e81683e7b457bcb73c5df66fc5e9d5eb062042fa1",
+    "browser": "143.0.7499.0",
+    "errors": [],
+    "externalRequests": [],
+    "checks": [
+      "Revealed first-person room, camera landing, two moving hinge nodes, startup emitters and stable room exposure",
+      "HUD region switch disables the camera layer and re-enables actual region line submissions",
+      "Cancel preserves B1 heater shaker, adapter and all other installed items",
+      "Confirmed replacement loads the real compatible B1 module and removes its former dependent adapter",
+      "Compatible consumable mounted on B1 and exact parented assembly restored on reload"
+    ],
+    "reloadedB1": [
+      {
+        "id": "placed-1",
+        "assetId": "R03/modules/temperature_module_v2_left",
+        "slot": "B1",
+        "parentId": null
+      },
+      {
+        "id": "placed-4",
+        "assetId": "R04/temperature/opentrons_96_well_aluminum_block",
+        "slot": "B1",
+        "parentId": "placed-1"
+      },
+      {
+        "id": "placed-5",
+        "assetId": "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt",
+        "slot": "B1",
+        "parentId": "placed-4"
+      }
+    ],
+    "otherSlotsUnchanged": true,
+    "regions": {
+      "drawsWhileOff": 8,
+      "drawsAfterReenable": 12
+    },
+    "feedbackFrames": [
+      {
+        "id": "placed-1",
+        "before": 45276.70000000112,
+        "visibleFrames": 0,
+        "positions": []
+      },
+      {
+        "id": "placed-4",
+        "before": 68424.80000000075,
+        "visibleFrames": 0,
+        "positions": []
+      },
+      {
+        "id": "placed-5",
+        "before": 86262.40000000037,
+        "visibleFrames": 1,
+        "positions": [
+          [
+            0.3717,
+            1.0763,
+            -1.2866
+          ]
+        ]
+      }
+    ]
+  },
+  "offlineOpening": {
+    "entry": "Flex_Lab_R12.html",
+    "sha256": "bd8864a7c5301396ee076e6d21003bf7e9265d1580dcf51353c97b1acc4fe608",
+    "browser": "143.0.7499.0",
+    "errors": [],
+    "externalRequests": [],
+    "networkDisabled": true,
+    "checks": [
+      "Revealed first-person room, camera landing, two moving hinge nodes, startup emitters and stable room exposure",
+      "Standalone file finished its real WebGL opening with the network disabled"
+    ],
+    "sampledFrames": [
+      {
+        "presentationMs": 0,
+        "splash": true,
+        "camera": [
+          0.37,
+          1.8,
+          0.88
+        ],
+        "upper": 0,
+        "lower": 0,
+        "pull": [
+          0.54,
+          0.998,
+          -0.9451
+        ],
+        "status": [
+          [
+            "R10_ROBOT_STATUS_LENS",
+            0.12,
+            "f1f5f5"
+          ]
+        ],
+        "rails": {
+          "left": [
+            0.208,
+            0.4202
+          ],
+          "right": [
+            0.208,
+            0.4202
+          ]
+        },
+        "spots": [
+          0.0384
+        ],
+        "exposure": 0.84
+      },
+      {
+        "presentationMs": 0,
+        "splash": false,
+        "camera": [
+          0.37,
+          1.8,
+          0.88
+        ],
+        "upper": 0,
+        "lower": 0,
+        "pull": [
+          0.54,
+          0.998,
+          -0.9451
+        ],
+        "status": [
+          [
+            "R10_ROBOT_STATUS_LENS",
+            0.12,
+            "f1f5f5"
+          ]
+        ],
+        "rails": {
+          "left": [
+            0.208,
+            0.4202
+          ],
+          "right": [
+            0.208,
+            0.4202
+          ]
+        },
+        "spots": [
+          0.0384
+        ],
+        "exposure": 0.84
+      },
+      {
+        "presentationMs": 320,
+        "splash": false,
+        "camera": [
+          0.37,
+          1.7349,
+          0.88
+        ],
+        "upper": 0,
+        "lower": 0,
+        "pull": [
+          0.54,
+          0.998,
+          -0.9451
+        ],
+        "status": [
+          [
+            "R10_ROBOT_STATUS_LENS",
+            0.7656,
+            "f1f5f5"
+          ]
+        ],
+        "rails": {
+          "left": [
+            0.208,
+            0.4202
+          ],
+          "right": [
+            0.208,
+            0.4202
+          ]
+        },
+        "spots": [
+          0.0384
+        ],
+        "exposure": 0.84
+      },
+      {
+        "presentationMs": 532,
+        "splash": false,
+        "camera": [
+          0.37,
+          1.62,
+          0.88
+        ],
+        "upper": 0,
+        "lower": 0,
+        "pull": [
+          0.54,
+          0.998,
+          -0.9451
+        ],
+        "status": [
+          [
+            "R10_ROBOT_STATUS_LENS",
+            1.5755,
+            "f1f5f5"
+          ]
+        ],
+        "rails": {
+          "left": [
+            0.208,
+            0.4202
+          ],
+          "right": [
+            0.208,
+            0.4202
+          ]
+        },
+        "spots": [
+          0.0384
+        ],
+        "exposure": 0.84
+      },
+      {
+        "presentationMs": 646,
+        "splash": false,
+        "camera": [
+          0.37,
+          1.632,
+          0.88
+        ],
+        "upper": 0,
+        "lower": 0,
+        "pull": [
+          0.54,
+          0.998,
+          -0.9451
+        ],
+        "status": [
+          [
+            "R10_ROBOT_STATUS_LENS",
+            2.0052,
+            "f1f5f5"
+          ]
+        ],
+        "rails": {
+          "left": [
+            0.208,
+            0.4202
+          ],
+          "right": [
+            0.208,
+            0.4202
+          ]
+        },
+        "spots": [
+          0.0384
+        ],
+        "exposure": 0.84
+      },
+      {
+        "presentationMs": 980,
+        "splash": false,
+        "camera": [
+          0.37,
+          1.62,
+          0.88
+        ],
+        "upper": -0.1837,
+        "lower": -0.3831,
+        "pull": [
+          0.54,
+          1.0718,
+          -0.656
+        ],
+        "status": [
+          [
+            "R10_ROBOT_STATUS_LENS",
+            2.7,
+            "f1f5f5"
+          ]
+        ],
+        "rails": {
+          "left": [
+            0.5044,
+            1.019
+          ],
+          "right": [
+            0.5044,
+            1.019
+          ]
+        },
+        "spots": [
+          0.0931
+        ],
+        "exposure": 0.84
+      },
+      {
+        "presentationMs": 1340,
+        "splash": false,
+        "camera": [
+          0.37,
+          1.62,
+          0.88
+        ],
+        "upper": -0.8029,
+        "lower": -1.4765,
+        "pull": [
+          0.54,
+          1.8273,
+          -0.4326
+        ],
+        "status": [
+          [
+            "R10_ROBOT_STATUS_LENS",
+            2.5077,
+            "f1f5f5"
+          ]
+        ],
+        "rails": {
+          "left": [
+            1.6886,
+            3.4115
+          ],
+          "right": [
+            1.6886,
+            3.4115
+          ]
+        },
+        "spots": [
+          0.3117
+        ],
+        "exposure": 0.84
+      },
+      {
+        "presentationMs": 2400,
+        "splash": false,
+        "camera": [
+          0.37,
+          1.62,
+          0.88
+        ],
+        "upper": -1.4661,
+        "lower": -2.3562,
+        "pull": [
+          0.54,
+          2.0168,
+          -1.0209
+        ],
+        "status": [
+          [
+            "R10_ROBOT_STATUS_LENS",
+            1.5,
+            "f1f5f5"
+          ]
+        ],
+        "rails": {
+          "left": [
+            2.6,
+            5.2529
+          ],
+          "right": [
+            2.6,
+            5.2529
+          ]
+        },
+        "spots": [
+          0.48
+        ],
+        "exposure": 0.84
+      },
+      {
+        "presentationMs": 2400,
+        "splash": false,
+        "camera": [
+          0.37,
+          1.62,
+          0.88
+        ],
+        "upper": -1.4661,
+        "lower": -2.3562,
+        "pull": [
+          0.54,
+          2.0168,
+          -1.0209
+        ],
+        "status": [
+          [
+            "R10_ROBOT_STATUS_LENS",
+            1.5,
+            "f1f5f5"
+          ]
+        ],
+        "rails": {
+          "left": [
+            2.6,
+            5.2529
+          ],
+          "right": [
+            2.6,
+            5.2529
+          ]
+        },
+        "spots": [
+          0.48
+        ],
+        "exposure": 0.84
+      }
+    ]
+  },
+  "lateIntegration": {
+    "entry": "Flex_Lab_R12.html",
+    "sha256": "a0e5346965a76ea2b510679fd631f21daeae09fd6c5d08b2e5ef070004e11917",
+    "browser": "143.0.7499.0",
+    "errors": [],
+    "externalRequests": [],
+    "keys": [
+      "Revealed first-person room, camera landing, two moving hinge nodes, startup emitters and stable room exposure"
+    ],
+    "firstPose": {
+      "ms": 30211.6,
+      "splash": true,
+      "input": "waiting",
+      "arrival": "armed",
+      "presentationMs": 0,
+      "camera": [
+        0.37,
+        1.8,
+        0.88
+      ],
+      "look": [
+        0.0918,
+        -0.1548,
+        -0.9837
+      ],
+      "fov": 59,
+      "upper": 0,
+      "lower": 0,
+      "pullOrigin": [
+        0.54,
+        1.4638,
+        -0.9404
+      ],
+      "pull": [
+        0.54,
+        0.998,
+        -0.9451
+      ],
+      "roomDoor": 0,
+      "exposure": 0.84,
+      "ceiling": true,
+      "regionLayer": true,
+      "regionDraws": 0,
+      "status": [
+        [
+          "R10_ROBOT_STATUS_LENS",
+          0.12,
+          "f1f5f5"
+        ]
+      ],
+      "rails": {
+        "left": [
+          0.208,
+          0.4202
+        ],
+        "right": [
+          0.208,
+          0.4202
+        ]
+      },
+      "spots": [
+        0.0384
+      ],
+      "calls": 2826
+    },
+    "finalPose": {
+      "ms": 35342.6,
+      "splash": false,
+      "input": "waiting",
+      "arrival": "door-open",
+      "presentationMs": 2400,
+      "camera": [
+        0.37,
+        1.62,
+        0.88
+      ],
+      "look": [
+        0.0918,
+        -0.1548,
+        -0.9837
+      ],
+      "fov": 59,
+      "upper": -1.4661,
+      "lower": -2.3562,
+      "pullOrigin": [
+        0.54,
+        1.6518,
+        -0.7315
+      ],
+      "pull": [
+        0.54,
+        2.0168,
+        -1.0209
+      ],
+      "roomDoor": 0,
+      "exposure": 0.84,
+      "ceiling": true,
+      "regionLayer": true,
+      "regionDraws": 32,
+      "status": [
+        [
+          "R10_ROBOT_STATUS_LENS",
+          1.5,
+          "f1f5f5"
+        ]
+      ],
+      "rails": {
+        "left": [
+          2.6,
+          5.2529
+        ],
+        "right": [
+          2.6,
+          5.2529
+        ]
+      },
+      "spots": [
+        0.48
+      ],
+      "calls": 2798
+    }
+  },
+  "media": {
+    "Flex_Lab_R12_3_Mobile.jpg": "94d89cac5f74bb6cb2ef38de9a7f4fd60400d19e5807472e298024cf86a2d7d2",
+    "Flex_Lab_R12_3_Deck_Configuration.jpg": "de411c7edc135b742b2fb366bd2db14d024dfb9eea2381568413f4f5f51f8dbf",
+    "Flex_Lab_R12_3_Opening_Preview.mp4": "82761258b27f85ab1a3f33122bac9220d633029b01689d122ed7dc449a288573"
+  },
+  "previewTiming": "Seven post-splash WebGL frames replayed on their presentation timestamps, then held for one second. The measured slow-renderer capture timings are not a benchmark."
+}

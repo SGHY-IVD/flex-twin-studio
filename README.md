@@ -4,6 +4,8 @@ FLEX Twin Studio is a clean-room digital-twin framework and static configuration
 
 Web demo target: `https://sghy-ivd.github.io/flex-twin-studio/`
 
+The immersive Flex Lab workbench has its own Pages target at `https://sghy-ivd.github.io/flex-twin-studio/flex-lab/`. It opens in first person with an interactive deck and loads models on demand. [Build and publish the lab](workbenches/flex-lab/lab12/README.md#github-pages).
+
 The first release target is a static FLEX configuration simulator: users can inspect the device, configure deck hardware, place modules, adapters, labware, tip racks, pipettes, and gripper hardware, and validate the resulting device state against official Opentrons data where available.
 
 The project is intentionally architecture-first. Protocol analysis, motion playback, room scenes, and digital-human interaction are future action sources, not separate simulation systems.

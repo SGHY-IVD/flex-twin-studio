@@ -1,0 +1,14 @@
+{
+  "fixture": "Real staged navigation.js + walk-input.js + Three PerspectiveCamera, no WebGL renderer",
+  "checks": [
+    "User click captures the actual native pointer; unbuttoned mouse changes the real perspective camera; WASD translates and E operates",
+    "Suspending configuration releases native lock without leaving first-person, blocks movement, then Enter recaptures from the hint",
+    "Focus loss releases the pointer and preserves the first-person camera",
+    "Escape releases and exits; entering walk again from a user click reacquires native lock",
+    "Browser sandbox denial keeps first-person active and restores the clickable capture hint"
+  ],
+  "blurDriver": "DOM blur event on the real input listener",
+  "chromium": "143.0.7499.0",
+  "touchCoverage": "The shipped joystick path has its own native Chromium contact regression in ../touch/qa.json.",
+  "source": "R12.3 arrival overlay applied to the R12.2 ui/navigation.js and ui/walk-input.js, before the joystick overlay"
+}

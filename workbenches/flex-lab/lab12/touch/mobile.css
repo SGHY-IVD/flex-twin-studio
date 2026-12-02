@@ -1,0 +1,45 @@
+/* Local touch surfaces keep their own gestures; the configuration dialog can still scroll. */
+body.touch-walk #stage {overscroll-behavior:contain}
+body.touch-walk #view {touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+body.touch-walk #pad {
+  --stick-size:clamp(96px,23vmin,126px);position:absolute;z-index:7;
+  inset:auto auto max(18px,calc(env(safe-area-inset-bottom) + 12px)) max(18px,calc(env(safe-area-inset-left) + 12px));
+  width:var(--stick-size);height:var(--stick-size);box-sizing:border-box;border-radius:50%;
+  background:radial-gradient(circle,#314b43ac 0%,#263c35a3 48%,#1d2d298f 100%);
+  border:1px solid #e0fff28a;box-shadow:0 2px 8px #0b191e33,inset 0 0 0 7px #16342b30;
+  display:block;touch-action:none;user-select:none;-webkit-user-select:none;cursor:default;
+}
+.stick-marks,.stick-marks::before,.stick-marks::after {position:absolute;pointer-events:none}
+.stick-marks {inset:7%;border-radius:50%;border:1px solid #d2e9df40}
+.stick-marks::before,.stick-marks::after {content:"";inset:0;border-radius:50%;
+  background:linear-gradient(#e7fff0ad,#e7fff0ad) center top/2px 5px no-repeat,
+    linear-gradient(#e7fff0ad,#e7fff0ad) center bottom/2px 5px no-repeat;}
+.stick-marks::after {transform:rotate(90deg)}
+#stickThumb {
+  position:absolute;left:50%;top:50%;width:36%;height:36%;border-radius:50%;pointer-events:none;
+  transform:translate(calc(-50% + var(--stick-x,0px)),calc(-50% + var(--stick-y,0px)));
+  background:linear-gradient(145deg,#dff4eaeb,#9dbbadde);border:1px solid #edfdf1bd;
+  box-shadow:0 2px 6px #0c251c77,inset 0 1px 2px #f4fff966;
+}
+#pad[data-held] {border-color:#83efce}
+#pad[data-held] #stickThumb {background:linear-gradient(145deg,#d4ffec,#85d0b3)}
+body.touch-walk #deckHudOpen,#deckHud button,body.touch-walk #exitWalk,body.touch-walk #touchAction,body.touch-walk #nextAction {touch-action:manipulation}
+body.touch-walk #deckHudOpen,body.touch-walk #exitWalk {min-width:44px;min-height:44px;top:max(12px,calc(env(safe-area-inset-top) + 6px))}
+body.touch-walk #deckHudOpen {left:max(12px,calc(env(safe-area-inset-left) + 6px))}
+body.touch-walk #exitWalk {right:max(12px,calc(env(safe-area-inset-right) + 6px))}
+body.touch-walk #touchAction,body.touch-walk #nextAction {
+  position:absolute;inset:auto max(16px,calc(env(safe-area-inset-right) + 10px)) max(20px,calc(env(safe-area-inset-bottom) + 12px)) auto;
+  z-index:7;max-width:min(45vw,230px);min-width:66px;min-height:44px;padding:8px 14px;
+  transform:none;border-radius:7px;color:#f0fff4;background:#1d3630eb;border:1px solid #c1e5d7aa;
+}
+body.touch-walk #nextAction {bottom:max(71px,calc(env(safe-area-inset-bottom) + 65px));font-size:12px}
+body.touch-walk #walkHelp {bottom:max(13px,calc(env(safe-area-inset-bottom) + 6px));max-width:calc(100% - 270px);
+  white-space:normal;text-align:center;font-size:11px;line-height:1.35}
+.immersive #target,.immersive #hintPoint {pointer-events:none}
+@media(max-width:560px) and (orientation:portrait) {
+  body.touch-walk #walkHelp {bottom:auto;top:max(63px,calc(env(safe-area-inset-top) + 54px));max-width:85%;
+    width:max-content;padding:4px 9px}
+}
+@media(max-height:390px) and (orientation:landscape) {
+  body.touch-walk #pad {--stick-size:88px;bottom:max(9px,env(safe-area-inset-bottom))}
+}

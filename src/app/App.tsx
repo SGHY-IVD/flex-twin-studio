@@ -133,6 +133,11 @@ export function App(): JSX.Element {
           <strong>{copy.appSubtitle}</strong>
         </div>
         <div className="hud-facts">
+          {import.meta.env.VITE_FLEX_LAB_PATH && (
+            <a className="mode-button lab-link" href={import.meta.env.VITE_FLEX_LAB_PATH}>
+              {copy.immersiveLab} <span aria-hidden="true">↗</span>
+            </a>
+          )}
           <div className="segmented-control" role="group" aria-label="Language">
             <button
               className={locale === 'zh' ? 'mode-button active' : 'mode-button'}

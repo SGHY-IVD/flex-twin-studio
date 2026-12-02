@@ -1,0 +1,29 @@
+<button type="button" id="deckHudOpen" aria-haspopup="dialog" aria-controls="deckHud"><span class="dh-glyph" aria-hidden="true">▦</span>配置甲板 <kbd>F</kbd></button>
+<dialog id="deckHud" aria-labelledby="dhTitle">
+  <div class="dh-head"><div><span class="dh-mark" aria-hidden="true"></span><h2 id="dhTitle">甲板配置</h2></div><div><button type="button" id="dhRegions" aria-pressed="true">操作区</button><button type="button" id="dhClose" aria-label="关闭甲板配置">×</button></div></div>
+  <div class="dh-work">
+    <section class="dh-map" aria-label="甲板位置">
+      <div class="dh-mapline"><h3>甲板位</h3><span class="dh-direction">后侧</span></div>
+      <div id="dhGrid"></div>
+      <div class="dh-mapline dh-front"><span class="dh-key"><i></i> 已装入</span><span class="dh-direction">前侧</span></div>
+      <div id="dhAux"></div>
+    </section>
+    <section class="dh-context" aria-label="安装目标">
+      <label for="dhTarget">安装位置</label><select id="dhTarget"></select><small id="dhCarrier" hidden></small>
+      <div class="dh-current"><small>当前部件</small><strong id="dhCurrent"></strong></div>
+      <button type="button" id="dhRemove" hidden>移除部件</button>
+    </section>
+  </div>
+  <div class="dh-catalog">
+    <div class="dh-caption"><h3>兼容部件</h3><span id="dhCount"></span></div>
+    <div class="dh-categories" aria-label="部件类别">
+      <button type="button" data-kind="module">模块</button><button type="button" data-kind="labware">耗材</button><button type="button" data-kind="accessory">配件</button>
+    </div>
+    <div class="dh-list" id="dhChoices" aria-label="兼容候选"></div>
+  </div>
+  <div class="dh-footer"><span id="dhStatus" role="status" aria-live="polite"></span><button type="button" id="dhApply" disabled>装入</button></div>
+  <section id="dhConfirmBox" aria-label="确认装配更改" hidden>
+    <h3 id="dhConfirmTitle"></h3><p id="dhConfirmText"></p><ul id="dhEffects"></ul>
+    <div><button type="button" id="dhCancel">取消</button><button type="button" id="dhConfirm">确认</button></div>
+  </section>
+</dialog>
