@@ -1,0 +1,93 @@
+{
+  "models": {
+    "R03/robot/flex_robot_base_deck_rim_r02": {
+      "removedOldDraws": [],
+      "remainingOldDraws": [],
+      "originalUIsha256": "aeaed3d8aa587eefbc2eb2691d88f59b7c81da453385c2e3eb5cb7024b3af3b5",
+      "R10inkAtlasSha256": "99b7f74369f486b41aaf5b3e3fc69986df611ac6abede36e724c931df89117f5",
+      "glassAndUIUVsPreserved": true,
+      "emissiveFactor": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "R05/device/flex": {
+      "removedOldDraws": [],
+      "remainingOldDraws": [],
+      "originalUIsha256": "aeaed3d8aa587eefbc2eb2691d88f59b7c81da453385c2e3eb5cb7024b3af3b5",
+      "R10inkAtlasSha256": "99b7f74369f486b41aaf5b3e3fc69986df611ac6abede36e724c931df89117f5",
+      "glassAndUIUVsPreserved": true,
+      "emissiveFactor": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "room": {
+      "removedOldDraws": [
+        "R06_BROW_FLEX",
+        "R06_BROW_OPENTRONS"
+      ],
+      "remainingOldDraws": [],
+      "originalUIsha256": "aeaed3d8aa587eefbc2eb2691d88f59b7c81da453385c2e3eb5cb7024b3af3b5",
+      "R10inkAtlasSha256": "99b7f74369f486b41aaf5b3e3fc69986df611ac6abede36e724c931df89117f5",
+      "glassAndUIUVsPreserved": true,
+      "emissiveFactor": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    }
+  },
+  "screenPixels": {
+    "studio": {
+      "lumaPercentiles": [
+        1,
+        10,
+        50,
+        90,
+        99
+      ],
+      "r11": [
+        110.72,
+        181.15,
+        189.21,
+        200.14,
+        200.14
+      ],
+      "r12": [
+        110.14,
+        180.58,
+        188.89,
+        199.21,
+        199.21
+      ],
+      "bezelMaxChannelDelta": 0
+    },
+    "dim": {
+      "lumaPercentiles": [
+        1,
+        10,
+        50,
+        90,
+        99
+      ],
+      "r11": [
+        12.0,
+        54.14,
+        61.21,
+        72.35,
+        72.35
+      ],
+      "r12": [
+        57.56,
+        129.36,
+        139.0,
+        152.0,
+        152.0
+      ],
+      "bezelMaxChannelDelta": 0
+    }
+  }
+}

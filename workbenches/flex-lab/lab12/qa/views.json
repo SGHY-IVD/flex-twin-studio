@@ -1,0 +1,281 @@
+{
+  "room": {
+    "title": "实验室全景",
+    "eye": [
+      0.96,
+      1.62,
+      1.77
+    ],
+    "target": [
+      -0.22,
+      1.2,
+      -1.39
+    ],
+    "fov": 55
+  },
+  "overview": {
+    "title": "整机与默认装配",
+    "eye": [
+      1.63,
+      1.68,
+      0.54
+    ],
+    "target": [
+      0.6,
+      1.375,
+      -1.34
+    ],
+    "fov": 36
+  },
+  "left": {
+    "title": "截图圈出的左侧挡板",
+    "eye": [
+      -0.69,
+      1.095,
+      -0.972
+    ],
+    "target": [
+      0.102,
+      0.999,
+      -1.225
+    ],
+    "fov": 36
+  },
+  "right": {
+    "title": "右侧挡板 · 工作台单件检视",
+    "asset": "R05/device/flex",
+    "eye": [
+      1.13,
+      -0.012,
+      0.007
+    ],
+    "target": [
+      0.665,
+      -0.067,
+      -0.19
+    ],
+    "fov": 36
+  },
+  "rear": {
+    "title": "默认装配 · 背板",
+    "eye": [
+      0.14,
+      1.39,
+      -2.06
+    ],
+    "target": [
+      0.49,
+      1.32,
+      -1.637
+    ],
+    "fov": 61
+  },
+  "back-face": {
+    "title": "背板表面 · 工作台单件检视",
+    "asset": "R05/device/flex",
+    "eye": [
+      -0.1,
+      0.3,
+      -1.42
+    ],
+    "target": [
+      0.23,
+      0.25,
+      -0.606
+    ],
+    "fov": 43
+  },
+  "feet": {
+    "title": "台面与前侧脚垫",
+    "eye": [
+      0.32,
+      0.958,
+      -0.37
+    ],
+    "target": [
+      0.54,
+      0.945,
+      -1.075
+    ],
+    "fov": 44
+  },
+  "stacker": {
+    "title": "主机与堆栈支撑",
+    "eye": [
+      1.57,
+      0.969,
+      -0.415
+    ],
+    "target": [
+      0.962,
+      0.955,
+      -1.303
+    ],
+    "fov": 43
+  },
+  "underside": {
+    "title": "四个支点 · 工作台单件检视",
+    "asset": "R05/device/flex",
+    "eye": [
+      0.233,
+      -1.42,
+      -0.1
+    ],
+    "target": [
+      0.233,
+      -0.125,
+      -0.257
+    ],
+    "fov": 43
+  },
+  "identity": {
+    "title": "上部品牌与触控屏",
+    "eye": [
+      0.77,
+      1.648,
+      -0.18
+    ],
+    "target": [
+      0.56,
+      1.548,
+      -0.95
+    ],
+    "fov": 36
+  },
+  "brand": {
+    "title": "横梁品牌近景",
+    "eye": [
+      0.46,
+      1.707,
+      -0.58
+    ],
+    "target": [
+      0.45,
+      1.694,
+      -0.948
+    ],
+    "fov": 36
+  },
+  "screen": {
+    "title": "前触控屏近景",
+    "eye": [
+      0.933,
+      1.51,
+      -0.65
+    ],
+    "target": [
+      0.847,
+      1.385,
+      -0.936
+    ],
+    "fov": 43
+  },
+  "door": {
+    "title": "双折前门行程",
+    "eye": [
+      -0.54,
+      1.46,
+      -0.12
+    ],
+    "target": [
+      0.47,
+      1.43,
+      -1.045
+    ],
+    "fov": 45
+  },
+  "handle": {
+    "title": "前门把手与板边",
+    "eye": [
+      0.72,
+      1.104,
+      -0.59
+    ],
+    "target": [
+      0.6,
+      0.997,
+      -0.947
+    ],
+    "fov": 33
+  },
+  "caddy-thermal": {
+    "title": "温控托架与银色侧壳",
+    "asset": "R03/modules/temperature_module_v2_left",
+    "eye": [
+      -0.117,
+      0.058,
+      0.228
+    ],
+    "target": [
+      0.018,
+      -0.019,
+      -0.032
+    ],
+    "fov": 31,
+    "materialLight": true
+  },
+  "caddy-heater": {
+    "title": "热振托架与螺孔",
+    "asset": "R03/modules/flex_heater_shaker_module_v1_left",
+    "eye": [
+      -0.152,
+      0.074,
+      0.153
+    ],
+    "target": [
+      -0.022,
+      -0.007,
+      -0.035
+    ],
+    "fov": 32,
+    "materialLight": true
+  },
+  "caddy-thermal-right": {
+    "title": "右温控托架与按钮侧",
+    "asset": "R03/modules/temperature_module_v2_right",
+    "eye": [
+      0.278,
+      0.086,
+      0.146
+    ],
+    "target": [
+      0.142,
+      -0.019,
+      -0.037
+    ],
+    "fov": 31,
+    "materialLight": true
+  },
+  "silver-block": {
+    "title": "铝制 96 孔热块",
+    "asset": "R04/temperature/opentrons_96_well_aluminum_block",
+    "eye": [
+      0.114,
+      0.156,
+      0.082
+    ],
+    "target": [
+      0.06,
+      0.01,
+      -0.043
+    ],
+    "fov": 35,
+    "materialLight": true
+  },
+  "case-thermocycler": {
+    "title": "热循环仪涂装壳体",
+    "asset": "R03/modules/flex_thermocycler_module_v2",
+    "eye": [
+      0.368,
+      0.087,
+      0.107
+    ],
+    "target": [
+      0.053,
+      0.002,
+      -0.1
+    ],
+    "fov": 35,
+    "materialLight": true
+  }
+}

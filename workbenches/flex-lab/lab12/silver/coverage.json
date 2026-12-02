@@ -1,0 +1,395 @@
+{
+  "checkedGLBs": 129,
+  "liveMaterialNames": 170,
+  "silverGLBs": 80,
+  "primitivesBySubstrate": {
+    "brushed-aluminum": 406,
+    "brushed-steel": 349,
+    "engraving": 20,
+    "machined-aluminum": 159,
+    "powder-coat": 131,
+    "silver-paint": 45,
+    "small-steel": 40,
+    "thermal-aluminum": 168
+  },
+  "assetsBySubstrate": {
+    "brushed-aluminum": 34,
+    "brushed-steel": 33,
+    "engraving": 4,
+    "machined-aluminum": 20,
+    "powder-coat": 35,
+    "silver-paint": 14,
+    "small-steel": 14,
+    "thermal-aluminum": 15
+  },
+  "roughness": {
+    "MAT_FLEX_96_STEEL_R11": {
+      "profile": "small-steel",
+      "before": {
+        "p05": 0.43,
+        "median": 0.43,
+        "p95": 0.43
+      },
+      "after": {
+        "p05": 0.38,
+        "median": 0.38,
+        "p95": 0.38
+      }
+    },
+    "MAT_FLEX_ALUMINUM_R06": {
+      "profile": "brushed-aluminum",
+      "before": {
+        "p05": 0.2157,
+        "median": 0.2706,
+        "p95": 0.3255
+      },
+      "after": {
+        "p05": 0.4568,
+        "median": 0.4645,
+        "p95": 0.4722
+      }
+    },
+    "MAT_FLEX_DECK_R06": {
+      "profile": "machined-aluminum",
+      "before": {
+        "p05": 0.2235,
+        "median": 0.2941,
+        "p95": 0.3686
+      },
+      "after": {
+        "p05": 0.4765,
+        "median": 0.4845,
+        "p95": 0.4925
+      }
+    },
+    "MAT_FLEX_ENCLOSURE_METAL_R10": {
+      "profile": "small-steel",
+      "before": {
+        "p05": 0.39,
+        "median": 0.39,
+        "p95": 0.39
+      },
+      "after": {
+        "p05": 0.38,
+        "median": 0.38,
+        "p95": 0.38
+      }
+    },
+    "MAT_FLEX_LIGHT_COAT_R06": {
+      "profile": "powder-coat",
+      "before": {
+        "p05": 0.3137,
+        "median": 0.349,
+        "p95": 0.3882
+      },
+      "after": {
+        "p05": 0.5251,
+        "median": 0.5295,
+        "p95": 0.536
+      }
+    },
+    "MAT_FLEX_STEEL_R06": {
+      "profile": "brushed-steel",
+      "before": {
+        "p05": 0.2275,
+        "median": 0.2784,
+        "p95": 0.3333
+      },
+      "after": {
+        "p05": 0.4175,
+        "median": 0.4246,
+        "p95": 0.4316
+      }
+    },
+    "MAT_LAB_HARDWARE_R06": {
+      "profile": "brushed-steel",
+      "before": {
+        "p05": 0.2275,
+        "median": 0.2784,
+        "p95": 0.3333
+      },
+      "after": {
+        "p05": 0.4175,
+        "median": 0.4246,
+        "p95": 0.4316
+      }
+    },
+    "MAT_LAB_HARDWARE_R06_FLAT": {
+      "profile": "brushed-steel",
+      "before": {
+        "p05": 0.225,
+        "median": 0.225,
+        "p95": 0.225
+      },
+      "after": {
+        "p05": 0.425,
+        "median": 0.425,
+        "p95": 0.425
+      }
+    },
+    "MAT_LAB_STAINLESS_R06": {
+      "profile": "brushed-steel",
+      "before": {
+        "p05": 0.2275,
+        "median": 0.2784,
+        "p95": 0.3333
+      },
+      "after": {
+        "p05": 0.4175,
+        "median": 0.4246,
+        "p95": 0.4316
+      }
+    },
+    "MAT_LAB_STAINLESS_R06_FLAT": {
+      "profile": "brushed-steel",
+      "before": {
+        "p05": 0.205,
+        "median": 0.205,
+        "p95": 0.205
+      },
+      "after": {
+        "p05": 0.425,
+        "median": 0.425,
+        "p95": 0.425
+      }
+    },
+    "MAT_MARK_ENGRAVE_R06": {
+      "profile": "engraving",
+      "before": {
+        "p05": 0.4314,
+        "median": 0.4784,
+        "p95": 0.5255
+      },
+      "after": {
+        "p05": 0.5109,
+        "median": 0.5195,
+        "p95": 0.528
+      }
+    },
+    "R09_MODULE_BRUSHED_SILVER": {
+      "profile": "brushed-aluminum",
+      "before": {
+        "p05": 0.36,
+        "median": 0.36,
+        "p95": 0.36
+      },
+      "after": {
+        "p05": 0.465,
+        "median": 0.465,
+        "p95": 0.465
+      }
+    },
+    "R09_MODULE_PALE_METAL_CASE": {
+      "profile": "silver-paint",
+      "before": {
+        "p05": 0.47,
+        "median": 0.47,
+        "p95": 0.47
+      },
+      "after": {
+        "p05": 0.51,
+        "median": 0.51,
+        "p95": 0.51
+      }
+    },
+    "R09_MODULE_SATIN_THERMAL_ALUMINUM": {
+      "profile": "thermal-aluminum",
+      "before": {
+        "p05": 0.55,
+        "median": 0.55,
+        "p95": 0.55
+      },
+      "after": {
+        "p05": 0.5,
+        "median": 0.5,
+        "p95": 0.5
+      }
+    },
+    "R09_MODULE_SILVER_WHITE_COAT": {
+      "profile": "silver-paint",
+      "before": {
+        "p05": 0.46,
+        "median": 0.46,
+        "p95": 0.46
+      },
+      "after": {
+        "p05": 0.51,
+        "median": 0.51,
+        "p95": 0.51
+      }
+    },
+    "R09_MODULE_STEEL_OPTICAL_RIM": {
+      "profile": "small-steel",
+      "before": {
+        "p05": 0.32,
+        "median": 0.32,
+        "p95": 0.32
+      },
+      "after": {
+        "p05": 0.38,
+        "median": 0.38,
+        "p95": 0.38
+      }
+    },
+    "R09_SATIN_REGISTER_SKIRT": {
+      "profile": "brushed-aluminum",
+      "before": {
+        "p05": 0.4,
+        "median": 0.4,
+        "p95": 0.4
+      },
+      "after": {
+        "p05": 0.465,
+        "median": 0.465,
+        "p95": 0.465
+      }
+    },
+    "R11_GRIPPER_LIP": {
+      "profile": "small-steel",
+      "before": {
+        "p05": 0.35,
+        "median": 0.35,
+        "p95": 0.35
+      },
+      "after": {
+        "p05": 0.38,
+        "median": 0.38,
+        "p95": 0.38
+      }
+    },
+    "R11_GRIPPER_PIN": {
+      "profile": "small-steel",
+      "before": {
+        "p05": 0.26,
+        "median": 0.26,
+        "p95": 0.26
+      },
+      "after": {
+        "p05": 0.38,
+        "median": 0.38,
+        "p95": 0.38
+      }
+    },
+    "R11_GRIPPER_SCREW": {
+      "profile": "small-steel",
+      "before": {
+        "p05": 0.32,
+        "median": 0.32,
+        "p95": 0.32
+      },
+      "after": {
+        "p05": 0.38,
+        "median": 0.38,
+        "p95": 0.38
+      }
+    },
+    "R11_NARROW_SILVER": {
+      "profile": "silver-paint",
+      "before": {
+        "p05": 0.42,
+        "median": 0.42,
+        "p95": 0.42
+      },
+      "after": {
+        "p05": 0.51,
+        "median": 0.51,
+        "p95": 0.51
+      }
+    },
+    "R11_NARROW_STEEL": {
+      "profile": "small-steel",
+      "before": {
+        "p05": 0.29,
+        "median": 0.29,
+        "p95": 0.29
+      },
+      "after": {
+        "p05": 0.38,
+        "median": 0.38,
+        "p95": 0.38
+      }
+    }
+  },
+  "silverAssets": [
+    "R03/chute/flex_waste_chute",
+    "R03/chute/flex_waste_chute_front_half_panel",
+    "R03/hepa/flex_hepa_uv_module",
+    "R03/modules/absorbance_reader_v1",
+    "R03/modules/flex_heater_shaker_module_v1_left",
+    "R03/modules/flex_heater_shaker_module_v1_right",
+    "R03/modules/flex_magnetic_block_v1",
+    "R03/modules/flex_thermocycler_module_v2",
+    "R03/modules/opentrons_flex_lid_absorbance_plate_reader_module",
+    "R03/modules/temperature_module_v2_left",
+    "R03/modules/temperature_module_v2_right",
+    "R03/plates/flex_deck_tile_col_1",
+    "R03/plates/flex_deck_tile_col_2",
+    "R03/plates/flex_deck_tile_col_3",
+    "R03/plates/flex_stacker_deck_plate",
+    "R03/plates/flex_stacker_waste_chute_deck_plate",
+    "R03/plates/flex_staging_area_right_slot",
+    "R03/plates/flex_waste_chute_deck_plate",
+    "R03/plates/flex_waste_chute_staging_deck_plate",
+    "R03/robot/flex_gripper",
+    "R03/robot/flex_pipette_8ch",
+    "R03/robot/flex_pipette_single",
+    "R03/robot/flex_robot_base_deck_rim_r02",
+    "R03/stacker/flex_stacker_gen1",
+    "R03/stacker/flex_stacker_labware_shuttle",
+    "R03/stacker/flex_stacker_power_data_hub",
+    "R03/vacuum/QC/vacuum_collar_short",
+    "R03/vacuum/QC/vacuum_collar_tall",
+    "R03/vacuum/QC/vacuum_module_v1",
+    "R03/vacuum/QC/vacuum_spacer_12_8mm",
+    "R03/vacuum/QC/vacuum_spacer_3_2mm",
+    "R03/vacuum/QC/vacuum_spacer_5_2mm",
+    "R03/vacuum/QC/vacuum_spacer_7_25mm",
+    "R03/vacuum/common/vacuum_carboy_holder",
+    "R03/vacuum/common/vacuum_control_box",
+    "R03/vacuum/common/vacuum_support_grid_384",
+    "R03/vacuum/common/vacuum_support_grid_96",
+    "R03/vacuum/common/vacuum_waste_carboy",
+    "R03/vacuum/v10.1.0/vacuum_collar_short",
+    "R03/vacuum/v10.1.0/vacuum_collar_tall",
+    "R03/vacuum/v10.1.0/vacuum_legacy_spacer_short",
+    "R03/vacuum/v10.1.0/vacuum_legacy_spacer_tall",
+    "R03/vacuum/v10.1.0/vacuum_module_v1",
+    "R03/windows/flex_stacker_right_lower_window",
+    "R03/windows/flex_stacker_window_access_cover",
+    "R04/other/ev_resin_tips_flex_96_labware",
+    "R04/other/ev_resin_tips_flex_short_adapter",
+    "R04/other/ev_resin_tips_flex_tall_adapter",
+    "R04/other/opentrons_calibration_adapter_heatershaker_module",
+    "R04/other/opentrons_calibration_adapter_temperature_module",
+    "R04/other/opentrons_calibration_adapter_thermocycler_module",
+    "R04/other/opentrons_flex_deck_riser",
+    "R04/other/opentrons_tough_pcr_auto_sealing_lid",
+    "R04/pipette/flex_96channel_1000",
+    "R04/pipette/flex_96channel_200",
+    "R04/pipette/flex_96channel_mounting_plate",
+    "R04/shaker/opentrons_96_deep_well_adapter",
+    "R04/shaker/opentrons_96_flat_bottom_adapter",
+    "R04/shaker/opentrons_96_pcr_adapter",
+    "R04/shaker/opentrons_universal_flat_adapter",
+    "R04/shaker/opentrons_universal_flat_adapter_type_b",
+    "R04/temperature/opentrons_96_deep_well_temp_mod_adapter",
+    "R04/temperature/opentrons_96_well_aluminum_block",
+    "R04/temperature/opentrons_aluminum_flat_bottom_plate",
+    "R04/temperature/temperature_24_tube_block",
+    "R04/tips/opentrons_flex_96_tiprack_adapter",
+    "R05/device/flex",
+    "R05/room/ceiling",
+    "R05/room/door",
+    "R05/room/instrument_drawers",
+    "R05/room/pipette_stand",
+    "R05/room/service_raceway",
+    "R05/room/shelf",
+    "R05/room/sink_basin",
+    "R05/room/sink_cabinet",
+    "R05/room/stool",
+    "R05/room/tall_cabinet",
+    "R05/room/upper_cabinet",
+    "R05/room/wash_drawers",
+    "room"
+  ]
+}

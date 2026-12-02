@@ -1,0 +1,109 @@
+{
+  "baseline": "9f807ab9e9f8e04fb8c122691b45c790f5626e19",
+  "models": 129,
+  "changedModels": 97,
+  "unchangedModels": 32,
+  "assetsByLayer": {
+    "silver": 80,
+    "caddies": 4,
+    "panels": 3,
+    "identity": 3,
+    "door": 3,
+    "supports": 4,
+    "room-finishes": 27
+  },
+  "modelValidation": {
+    "inputFiles": 129,
+    "completed": 129,
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "reciprocalClipPairs": 17,
+    "lampBindings": 14,
+    "embeddedImages": 2007,
+    "clips": 48,
+    "contractActions": 64
+  },
+  "validatorWarnings": {
+    "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 2348
+  },
+  "textureValidation": {
+    "assets": 129,
+    "embeddedReferences": 2007,
+    "uniqueDecodedImages": 140,
+    "decodedReferencesByMime": {
+      "image/png": 2007
+    },
+    "errors": 0
+  },
+  "originalDatumsInChangedModels": 5625,
+  "packReconstruction": {
+    "decodedPages": 377,
+    "reconstructedModelFiles": 129,
+    "catalogEntries": 128,
+    "matchedStandaloneGLBsByteForByte": true,
+    "portableImages": true,
+    "studioHDRVerified": true,
+    "totalNodeOccurrences": 20006,
+    "totalAnchorNamedNodeOccurrences": 13282,
+    "totalAnimationClipOccurrences": 48
+  },
+  "archives": {
+    "Flex_Lab_R12_Offline.zip": {
+      "sha256": "80d0ce2e24773bfe3fc65a53a3cec8cbc3c59917e4dddc2044c31bdc49ebc881",
+      "bytes": 42906240
+    },
+    "Flex_Lab_R12_Updated_Assets.zip": {
+      "sha256": "710fa0e0fa03f4ae43f22d23d1bc06b1951be009676365afc3a3db74809cf309",
+      "bytes": 181705961
+    }
+  },
+  "offlineSHA256": "262b836cf0784d733f9b07cd1b5bb57557e905423df4b383d038e654d91bb227",
+  "streamSHA256": "67a69e994852a4ea657a126200211bbecd142fd5f9dc028f8a2dba1853774596",
+  "workbench": {
+    "browser": "143.0.7499.0",
+    "startupGLBs": 7,
+    "inspection": {
+      "assetId": "R03/robot/flex_pipette_8ch",
+      "catalogSelectionGLBRequests": 0,
+      "previewGLBGETs": [
+        "R03/robot/flex_pipette_8ch"
+      ],
+      "sha256": "23551579a132709fd15bb5c7a817c68bbdaff43ce626219e206901cafddd63c2",
+      "previewReady": true
+    },
+    "offlineCases": {
+      "B1 latch interlock and instance isolation": {
+        "B1": "placed-1",
+        "second": "placed-5",
+        "deltaMm": 3,
+        "closedState": {
+          "latch": "closed"
+        }
+      },
+      "B1 slow orbit carries mounted plate": {
+        "seconds": 14.8195,
+        "sampledFrames": 12,
+        "peakMm": 0.9992635001715442,
+        "attachmentErrorMm": 0.0
+      },
+      "Eight-channel tip attachment and ejection": {
+        "picked": {
+          "total": 8,
+          "attached": 8
+        },
+        "ejected": {
+          "total": 8,
+          "attached": 0
+        }
+      }
+    },
+    "offlineExternalRequests": [],
+    "streamExternalRequests": [],
+    "pageErrors": []
+  },
+  "visualReview": {
+    "filename": "Flex_Lab_R12_Visual_Review.pdf",
+    "pages": 13,
+    "sha256": "982698536cc783667ee82498314943490690cbac9a2773a24d91aa20ae5a7454"
+  }
+}

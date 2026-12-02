@@ -1,0 +1,15 @@
+{
+  "entry": "Flex_Lab_R12_Stream.html",
+  "sha256": "67a69e994852a4ea657a126200211bbecd142fd5f9dc028f8a2dba1853774596",
+  "browser": "143.0.7499.0",
+  "tests": [
+    "orbit click on the real pull; two hinges move; live shadow passes stop at rest",
+    "native first-person E folds the same door and immediately trips the mounted UV simulation",
+    "bare-machine preview folds and closes independently of the open installed front door"
+  ],
+  "movingShadowFrames": 4,
+  "additionalIdleShadowFrames": 0,
+  "sampledMovingFrames": 3,
+  "externalRequests": [],
+  "pageErrors": []
+}

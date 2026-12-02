@@ -1,0 +1,68 @@
+[
+  {
+    "asset": "R03/modules/temperature_module_v2_left",
+    "framePixels": [
+      680,
+      318
+    ],
+    "cropXYXY": [
+      346,
+      159,
+      372,
+      178
+    ],
+    "meanLumaR11R12": [
+      149.45,
+      188.38
+    ],
+    "highpassRmsR11R12": [
+      4.26,
+      0.395
+    ],
+    "changedPixelFraction": 0.2891
+  },
+  {
+    "asset": "R03/robot/flex_pipette_single",
+    "framePixels": [
+      680,
+      318
+    ],
+    "cropXYXY": [
+      121,
+      111,
+      148,
+      133
+    ],
+    "meanLumaR11R12": [
+      199.88,
+      199.5
+    ],
+    "highpassRmsR11R12": [
+      0.508,
+      0.278
+    ],
+    "changedPixelFraction": 0.323
+  },
+  {
+    "asset": "R05/room/sink_basin",
+    "framePixels": [
+      680,
+      318
+    ],
+    "cropXYXY": [
+      351,
+      194,
+      379,
+      217
+    ],
+    "meanLumaR11R12": [
+      113.13,
+      137.97
+    ],
+    "highpassRmsR11R12": [
+      1.176,
+      0.382
+    ],
+    "changedPixelFraction": 0.5731
+  }
+]

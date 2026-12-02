@@ -1,0 +1,118 @@
+{
+  "R03/modules/flex_heater_shaker_module_v1_left": {
+    "deckFasteners": [
+      {
+        "caddyLocalXZmm": [
+          -107.0,
+          -43.0
+        ],
+        "oldFrameCenterHitYmm": -0.0,
+        "newFrameCenterHitYmm": null,
+        "hexFloorYmm": -1.49,
+        "crownYmm": -0.42,
+        "driveDepthMm": 1.07
+      },
+      {
+        "caddyLocalXZmm": [
+          140.0,
+          -43.0
+        ],
+        "oldFrameCenterHitYmm": null,
+        "newFrameCenterHitYmm": null,
+        "hexFloorYmm": -1.49,
+        "crownYmm": -0.42,
+        "driveDepthMm": 1.07
+      }
+    ],
+    "contactClearanceMm": 0.12,
+    "originalAnchors": 22,
+    "sourceClipsPreserved": true
+  },
+  "R03/modules/flex_heater_shaker_module_v1_right": {
+    "deckFasteners": [
+      {
+        "caddyLocalXZmm": [
+          -107.0,
+          -43.0
+        ],
+        "oldFrameCenterHitYmm": -0.0,
+        "newFrameCenterHitYmm": null,
+        "hexFloorYmm": -1.49,
+        "crownYmm": -0.42,
+        "driveDepthMm": 1.07
+      },
+      {
+        "caddyLocalXZmm": [
+          140.0,
+          -43.0
+        ],
+        "oldFrameCenterHitYmm": null,
+        "newFrameCenterHitYmm": null,
+        "hexFloorYmm": -1.49,
+        "crownYmm": -0.42,
+        "driveDepthMm": 1.07
+      }
+    ],
+    "contactClearanceMm": 0.12,
+    "originalAnchors": 22,
+    "sourceClipsPreserved": true
+  },
+  "R03/modules/temperature_module_v2_left": {
+    "deckFasteners": [
+      {
+        "caddyLocalXZmm": [
+          -107.0,
+          -43.0
+        ],
+        "oldFrameCenterHitYmm": null,
+        "newFrameCenterHitYmm": null,
+        "hexFloorYmm": -2.52,
+        "crownYmm": -1.45,
+        "driveDepthMm": 1.07
+      },
+      {
+        "caddyLocalXZmm": [
+          140.0,
+          -43.0
+        ],
+        "oldFrameCenterHitYmm": null,
+        "newFrameCenterHitYmm": null,
+        "hexFloorYmm": -2.52,
+        "crownYmm": -1.45,
+        "driveDepthMm": 1.07
+      }
+    ],
+    "contactClearanceMm": 0.085,
+    "originalAnchors": 23,
+    "sourceClipsPreserved": true
+  },
+  "R03/modules/temperature_module_v2_right": {
+    "deckFasteners": [
+      {
+        "caddyLocalXZmm": [
+          -107.0,
+          -43.0
+        ],
+        "oldFrameCenterHitYmm": null,
+        "newFrameCenterHitYmm": null,
+        "hexFloorYmm": -2.52,
+        "crownYmm": -1.45,
+        "driveDepthMm": 1.07
+      },
+      {
+        "caddyLocalXZmm": [
+          140.0,
+          -43.0
+        ],
+        "oldFrameCenterHitYmm": null,
+        "newFrameCenterHitYmm": null,
+        "hexFloorYmm": -2.52,
+        "crownYmm": -1.45,
+        "driveDepthMm": 1.07
+      }
+    ],
+    "contactClearanceMm": 0.085,
+    "originalAnchors": 23,
+    "sourceClipsPreserved": true
+  }
+}
