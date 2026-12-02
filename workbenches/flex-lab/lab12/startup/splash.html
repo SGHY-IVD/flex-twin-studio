@@ -1,0 +1,26 @@
+<section id="startup" aria-labelledby="startup-title">
+  <div class="launch-art" aria-hidden="true">
+    <img id="startup-poster" src="POSTER_SRC" alt="" fetchpriority="high">
+    <div class="launch-instrument"><i></i></div>
+  </div>
+  <div class="launch-shell">
+    <div class="launch-mast"><span class="launch-mark" aria-hidden="true"><i></i><i></i><i></i></span>FLEX TWIN STUDIO<span class="launch-revision">STARTUP_REVISION</span></div>
+    <div class="launch-hero">
+      <h1 id="startup-title"><span lang="en">FLEX</span><strong>虚拟实验室</strong></h1>
+      <div class="launch-rule" aria-hidden="true"></div>
+    </div>
+    <div class="launch-dock">
+      <div class="launch-status">
+        <span class="launch-signal" aria-hidden="true"></span>
+        <span id="startup-label" role="status">正在读取工作台</span>
+        <span id="startup-count">阶段 01 / 07</span>
+      </div>
+      <div class="launch-track">
+        <progress id="startup-progress" max="7" value="0" aria-label="已完成的启动阶段">0 / 7</progress>
+      </div>
+      <div class="launch-detail" id="startup-detail">载入三维装配工作台</div>
+      <div class="launch-actions" hidden><button type="button" id="startup-retry">重新加载</button><button type="button" id="startup-catalog" hidden>浏览资产目录</button></div>
+    </div>
+  </div>
+  <noscript><style>#startup .launch-dock{display:none}</style><p class="launch-noscript">请启用 JavaScript 后重新加载，以进入三维工作台。</p></noscript>
+</section>

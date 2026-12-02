@@ -40,7 +40,7 @@ def prepare_stage(out, overlays=()):
     for patch in [mounts, motion, lights, stream.prepare, *overlays]:
         patch(stage)
     page = stage / "ui/index.html"
-    page.write_text(page.read_text().replace("R10", "R12.1"))
+    page.write_text(page.read_text().replace("R10", "R12.2"))
     app = stage / "ui/app.js"
     text = app.read_text().replace("'_R10.glb'", "'_R12.glb'")
     # R11 used the R10 workspace key. Import saved placements on first open.
@@ -185,7 +185,7 @@ def build_models(base, out, layers):
         rows.append(row)
     index = {
         "revision": "R12",
-        "release": "R12.1",
+        "release": "R12.2",
         "r11ManifestSHA256": sha(base_file.read_bytes()),
         "studioHDRSha256": manifest["studioHDRSha256"],
         "assets": rows,
@@ -243,7 +243,7 @@ def release_files(out, index):
         .replace("assets-r10.json", "assets-r12.json")
     )
     (out / "extract_models.py").write_text(text)
-    docs_root = "https://github.com/SGHY-IVD/flex-twin-studio/blob/fix/flex-lab-r12-window-visibility/workbenches/flex-lab/lab12/"
+    docs_root = "https://github.com/SGHY-IVD/flex-twin-studio/blob/fix/flex-lab-r12-window-reflections/workbenches/flex-lab/lab12/"
     notes = re.sub(
         r"\]\(((?!https?:)[a-zA-Z][^)]*)\)",
         lambda m: "](" + docs_root + m[1] + ")",
@@ -254,7 +254,7 @@ def release_files(out, index):
     all_updates = [r for r in index["assets"] if r["r12Layers"]]
     for archive_name, files, manifest in [
         (
-            "Flex_Lab_R12_1_Offline.zip",
+            "Flex_Lab_R12_2_Offline.zip",
             common + ["Flex_Lab_R12.html", "extract_models.py"],
             [],
         ),
@@ -263,8 +263,9 @@ def release_files(out, index):
             [r["model"] for r in all_updates],
             all_updates,
         ),
+        ("Flex_Lab_R12_2_Viewer_Update.zip", common, []),
         (
-            "Flex_Lab_R12_1_Window_Update.zip",
+            "Flex_Lab_R12_2_Window_Update.zip",
             common + [r["model"] for r in window_updates],
             window_updates,
         ),
@@ -293,7 +294,7 @@ def release_files(out, index):
                 )
     # Keep the original R12 build output name for existing release tooling.
     shutil.copyfile(
-        out / "Flex_Lab_R12_1_Offline.zip", out / "Flex_Lab_R12_Offline.zip"
+        out / "Flex_Lab_R12_2_Offline.zip", out / "Flex_Lab_R12_Offline.zip"
     )
 
 
@@ -341,7 +342,11 @@ def main():
         if a.reuse_models
         else build_models(base, out, layers)
     )
-    if index.get("release") != "R12.1":
+    # R12.2 changes the renderer only. R12.1 and R12.2 use identical GLBs.
+    if a.reuse_models and index.get("release") == "R12.1":
+        index["release"] = "R12.2"
+        write_json(out / "assets-r12.json", index)
+    if index.get("release") != "R12.2":
         raise ValueError(
             "Rebuild the window materials before reusing the model directory"
         )
@@ -353,9 +358,10 @@ def main():
     from lab12.lighting.prepare import prepare as lighting
 
     from lab12.windows.prepare import prepare as view_windows
+    from lab12.startup.prepare import prepare as startup
 
     stage = prepare_stage(
-        out, [door_rig, panel_controls, supports_runtime, lighting, view_windows]
+        out, [door_rig, panel_controls, supports_runtime, lighting, view_windows, startup]
     )
     fill_catalog(stage, index["assets"])
     hdr = base / "studio.hdr"
