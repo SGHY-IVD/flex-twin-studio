@@ -40,7 +40,7 @@ def prepare_stage(out, overlays=()):
     for patch in [mounts, motion, lights, stream.prepare, *overlays]:
         patch(stage)
     page = stage / "ui/index.html"
-    page.write_text(page.read_text().replace("R10", "R12"))
+    page.write_text(page.read_text().replace("R10", "R12.1"))
     app = stage / "ui/app.js"
     text = app.read_text().replace("'_R10.glb'", "'_R12.glb'")
     # R11 used the R10 workspace key. Import saved placements on first open.
@@ -185,6 +185,7 @@ def build_models(base, out, layers):
         rows.append(row)
     index = {
         "revision": "R12",
+        "release": "R12.1",
         "r11ManifestSHA256": sha(base_file.read_bytes()),
         "studioHDRSha256": manifest["studioHDRSha256"],
         "assets": rows,
@@ -242,19 +243,33 @@ def release_files(out, index):
         .replace("assets-r10.json", "assets-r12.json")
     )
     (out / "extract_models.py").write_text(text)
-    docs_root = "https://github.com/SGHY-IVD/flex-twin-studio/blob/develop/flex-lab-r12-chassis-lighting/workbenches/flex-lab/lab12/"
+    docs_root = "https://github.com/SGHY-IVD/flex-twin-studio/blob/fix/flex-lab-r12-window-visibility/workbenches/flex-lab/lab12/"
     notes = re.sub(
         r"\]\(((?!https?:)[a-zA-Z][^)]*)\)",
         lambda m: "](" + docs_root + m[1] + ")",
         (HERE / "README.md").read_text(),
     )
     common = ["Flex_Lab_R12_Stream.html", "assets-r12.json"]
-    changed = [r for r in index["assets"] if r["sha256"] != r["r11Sha256"]]
-    for label, files in [
-        ("Offline", common + ["Flex_Lab_R12.html", "extract_models.py"]),
-        ("Updated_Assets", [r["model"] for r in changed]),
+    window_updates = [r for r in index["assets"] if "view-windows" in r["r12Layers"]]
+    all_updates = [r for r in index["assets"] if r["r12Layers"]]
+    for archive_name, files, manifest in [
+        (
+            "Flex_Lab_R12_1_Offline.zip",
+            common + ["Flex_Lab_R12.html", "extract_models.py"],
+            [],
+        ),
+        (
+            "Flex_Lab_R12_Updated_Assets.zip",
+            [r["model"] for r in all_updates],
+            all_updates,
+        ),
+        (
+            "Flex_Lab_R12_1_Window_Update.zip",
+            common + [r["model"] for r in window_updates],
+            window_updates,
+        ),
     ]:
-        archive = out / f"Flex_Lab_R12_{label}.zip"
+        archive = out / archive_name
 
         def put(z, name, data):
             member = ZipInfo(name, date_time=(2026, 12, 2, 0, 0, 0))
@@ -270,12 +285,16 @@ def release_files(out, index):
                 "THIRD_PARTY_LICENSES.txt",
                 (LAB / "lab08/ui/THIRD_PARTY_LICENSES.txt").read_bytes(),
             )
-            if label == "Updated_Assets":
+            if manifest:
                 put(
                     z,
                     "manifest.json",
-                    json.dumps(changed, ensure_ascii=False, indent=1),
+                    json.dumps(manifest, ensure_ascii=False, indent=1),
                 )
+    # Keep the original R12 build output name for existing release tooling.
+    shutil.copyfile(
+        out / "Flex_Lab_R12_1_Offline.zip", out / "Flex_Lab_R12_Offline.zip"
+    )
 
 
 def main():
@@ -305,6 +324,7 @@ def main():
     from lab12.caddies.surface import apply as caddies
     from lab12.lighting.surface import apply as materials
     from lab12.silver.surface import apply as silver
+    from lab12.windows.surface import apply as windows
 
     layers = [
         ("panels", panels),
@@ -314,12 +334,17 @@ def main():
         ("room-finishes", materials),
         ("caddies", caddies),
         ("silver", silver),
+        ("view-windows", windows),
     ]
     index = (
         read_json(out / "assets-r12.json")
         if a.reuse_models
         else build_models(base, out, layers)
     )
+    if index.get("release") != "R12.1":
+        raise ValueError(
+            "Rebuild the window materials before reusing the model directory"
+        )
     if a.models_only:
         return
     from lab12.panels.prepare import prepare as panel_controls
@@ -327,7 +352,11 @@ def main():
     from lab12.supports.prepare import prepare as supports_runtime
     from lab12.lighting.prepare import prepare as lighting
 
-    stage = prepare_stage(out, [door_rig, panel_controls, supports_runtime, lighting])
+    from lab12.windows.prepare import prepare as view_windows
+
+    stage = prepare_stage(
+        out, [door_rig, panel_controls, supports_runtime, lighting, view_windows]
+    )
     fill_catalog(stage, index["assets"])
     hdr = base / "studio.hdr"
     if sha(hdr.read_bytes()) != index["studioHDRSha256"]:

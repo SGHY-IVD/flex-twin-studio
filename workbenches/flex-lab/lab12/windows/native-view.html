@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>*{margin:0}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script></head><body><script type="module">
+import * as T from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const renderer = new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(innerWidth,innerHeight);
+renderer.toneMapping = T.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1;
+document.body.append(renderer.domElement);
+const scene = new T.Scene();
+scene.background = new T.Color(0xb9bdc0);
+const pmrem = new T.PMREMGenerator(renderer), room = new RoomEnvironment();
+scene.environment = pmrem.fromScene(room,.035).texture;
+scene.environmentIntensity = .85;
+room.dispose();pmrem.dispose();
+const camera = new T.PerspectiveCamera(38,innerWidth/innerHeight,.005,12);
+const url = new URLSearchParams(location.search).get('model');
+const model = await new GLTFLoader().loadAsync(url);
+scene.add(model.scene);
+for(const [position,intensity] of [[[.34,1.8,.95],1.6],[[-1,.8,-.5],1.25]]){
+  const light=new T.DirectionalLight(0xffffff,intensity);
+  light.position.fromArray(position);scene.add(light);
+}
+const contents=[], panes=[];
+model.scene.traverse(o=>{
+  if (/^(FRONT_DOOR_CLEAR_PC_|WINDOW_[LR]_|TOP_TRANSPARENT_ACCESS_PANEL)/.test(o.name)) panes.push(o);
+  if (['C2_PLATE','D1_FULL_RACK_HOLDER','D1_TIP_RACK','D2_DEEP_PLATE'].includes(o.name)) contents.push(o);
+});
+window.draw=({eye,look,fov,off,mask})=>{
+  camera.position.fromArray(eye);camera.lookAt(...look);
+  camera.fov=fov;camera.updateProjectionMatrix();
+  for(const pane of panes) pane.visible=!off;
+  for(const item of contents) item.visible=!(mask==='all'||mask===item.name);
+  renderer.render(scene,camera);
+  return contents.map(o=>o.name);
+};
+</script></body></html>

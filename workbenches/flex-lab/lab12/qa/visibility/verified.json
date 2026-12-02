@@ -1,0 +1,256 @@
+{
+  "baselinePageSHA256": "67a69e994852a4ea657a126200211bbecd142fd5f9dc028f8a2dba1853774596",
+  "revisedCapturePageSHA256": "3c9b2cea461124d91adc3cf2ef82192745690e610dbba443394639c19195e631",
+  "finalPageSHA256": "495e723dcadca47190feeab4b0ce69779be22b44190f88bf6d7bd34baac89177",
+  "posterSHA256": "ba4a3514c2bfed107e3fec9c1ec3887878fa46d677511034492b54d6b87b95a9",
+  "chromium": "143.0.7499.0",
+  "note": "Final page differs from the captured revision only in its embedded still poster.",
+  "method": "Counts use max(|ΔR|,|ΔG|,|ΔB|) >= 12 in the object's projected bounds after excluding every other toggled object's projected bounds. Energy is the sum of the largest per-pixel channel differences divided by the no-glass reference.",
+  "defaultAssemblyRows": 8,
+  "mountedAssemblyRows": 12,
+  "views": {
+    "front": {
+      "pose": {
+        "eye": [
+          0.498,
+          1.4,
+          -0.32
+        ],
+        "target": [
+          0.498,
+          1.12,
+          -1.215
+        ],
+        "fov": 33,
+        "width": 560,
+        "height": 350
+      },
+      "objects": {
+        "D2-deep": {
+          "oldClosed": 19,
+          "newClosed": 2848,
+          "oldNoGlass": 2848,
+          "newNoGlass": 2848,
+          "oldRelativeEnergy": 0.0022,
+          "newRelativeEnergy": 0.9221
+        },
+        "C2-flat": {
+          "oldClosed": 0,
+          "newClosed": 468,
+          "oldNoGlass": 488,
+          "newNoGlass": 487,
+          "oldRelativeEnergy": 0.0,
+          "newRelativeEnergy": 0.9221
+        },
+        "D1-loaded-tiprack": {
+          "oldClosed": 6516,
+          "newClosed": 6489,
+          "oldNoGlass": 6496,
+          "newNoGlass": 6496,
+          "oldRelativeEnergy": 0.8798,
+          "newRelativeEnergy": 0.9253
+        },
+        "B1-added-deep": {
+          "oldClosed": 0,
+          "newClosed": 510,
+          "oldNoGlass": 510,
+          "newNoGlass": 510,
+          "oldRelativeEnergy": 0.0003,
+          "newRelativeEnergy": 0.9222
+        },
+        "B2-added-tip": {
+          "oldClosed": 0,
+          "newClosed": 26,
+          "oldNoGlass": 26,
+          "newNoGlass": 26,
+          "oldRelativeEnergy": 0.0,
+          "newRelativeEnergy": 0.9207
+        }
+      },
+      "closedPNGSHA256": [
+        "182030986e17a5c566bac12a7e45ccd31e12929f6864dd792134a6a2d2356431",
+        "84add9cf3cd22971e027b42fc7f8877bc3c366f6495e4e1b82f03e906892ebce"
+      ]
+    },
+    "left": {
+      "pose": {
+        "eye": [
+          -0.54,
+          1.405,
+          -1.295
+        ],
+        "target": [
+          0.45,
+          1.13,
+          -1.295
+        ],
+        "fov": 32,
+        "width": 560,
+        "height": 350
+      },
+      "objects": {
+        "D2-deep": {
+          "oldClosed": 0,
+          "newClosed": 284,
+          "oldNoGlass": 301,
+          "newNoGlass": 301,
+          "oldRelativeEnergy": 0.0065,
+          "newRelativeEnergy": 0.9223
+        },
+        "C2-flat": {
+          "oldClosed": 0,
+          "newClosed": 998,
+          "oldNoGlass": 1018,
+          "newNoGlass": 1018,
+          "oldRelativeEnergy": 0.0,
+          "newRelativeEnergy": 0.9227
+        },
+        "D1-loaded-tiprack": {
+          "oldClosed": 1001,
+          "newClosed": 917,
+          "oldNoGlass": 945,
+          "newNoGlass": 945,
+          "oldRelativeEnergy": 0.8409,
+          "newRelativeEnergy": 0.9148
+        },
+        "B1-added-deep": {
+          "oldClosed": 9,
+          "newClosed": 2348,
+          "oldNoGlass": 2358,
+          "newNoGlass": 2358,
+          "oldRelativeEnergy": 0.0016,
+          "newRelativeEnergy": 0.9225
+        },
+        "B2-added-tip": {
+          "oldClosed": 0,
+          "newClosed": 8,
+          "oldNoGlass": 8,
+          "newNoGlass": 8,
+          "oldRelativeEnergy": 0.0,
+          "newRelativeEnergy": 0.9241
+        }
+      },
+      "closedPNGSHA256": [
+        "03388ce4c8cb785760c3916213a5c63213e2ce4158bdfdf7c6f0fac3afc17523",
+        "a81d80e1ac6101155db17b0820e0dfddb87564c088fbe29fb23863a254d3c7c2"
+      ]
+    },
+    "oblique": {
+      "pose": {
+        "eye": [
+          -0.34,
+          1.47,
+          -0.39
+        ],
+        "target": [
+          0.49,
+          1.12,
+          -1.23
+        ],
+        "fov": 28,
+        "width": 560,
+        "height": 350
+      },
+      "objects": {
+        "D2-deep": {
+          "oldClosed": 0,
+          "newClosed": 1822,
+          "oldNoGlass": 1825,
+          "newNoGlass": 1825,
+          "oldRelativeEnergy": 0.0,
+          "newRelativeEnergy": 0.9211
+        },
+        "C2-flat": {
+          "oldClosed": 0,
+          "newClosed": 0,
+          "oldNoGlass": 0,
+          "newNoGlass": 0,
+          "oldRelativeEnergy": null,
+          "newRelativeEnergy": null
+        },
+        "D1-loaded-tiprack": {
+          "oldClosed": 2090,
+          "newClosed": 2050,
+          "oldNoGlass": 2059,
+          "newNoGlass": 2059,
+          "oldRelativeEnergy": 0.8983,
+          "newRelativeEnergy": 0.9236
+        },
+        "B1-added-deep": {
+          "oldClosed": 0,
+          "newClosed": 160,
+          "oldNoGlass": 161,
+          "newNoGlass": 161,
+          "oldRelativeEnergy": 0.0037,
+          "newRelativeEnergy": 0.9218
+        },
+        "B2-added-tip": {
+          "oldClosed": 0,
+          "newClosed": 24,
+          "oldNoGlass": 24,
+          "newNoGlass": 24,
+          "oldRelativeEnergy": 0.0,
+          "newRelativeEnergy": 0.9226
+        }
+      },
+      "closedPNGSHA256": [
+        "661b7ce8e4b2a200238f4b40677d0642aabc51f4f93d1bbb16fd5eacaaf365bd",
+        "53ce64c9ac702e160e0f0921a6d701ff3912ad926441ffca698d2d10e870e612"
+      ]
+    }
+  },
+  "standaloneInspector": {
+    "asset": "R05/device/flex",
+    "scope": "Only the embedded GLB contents, without B1/B2 room additions.",
+    "embeddedLabwareAndToolIDs": [
+      "flat96",
+      "tip_holder",
+      "tips",
+      "deep96",
+      "head"
+    ],
+    "glbSHA256": "c554051abe59bad95efd2f2e04529fab212743ce65086dcee0418cd84fc6b0bb",
+    "releases": [
+      {
+        "pageSHA256": "67a69e994852a4ea657a126200211bbecd142fd5f9dc028f8a2dba1853774596",
+        "testedEmbeddedIDs": [
+          "existing-flat96",
+          "existing-tips",
+          "existing-deep96",
+          "existing-head"
+        ],
+        "visiblePixelsClosed": {
+          "existing-tips": 8576,
+          "existing-deep96": 8,
+          "existing-flat96": 0
+        }
+      },
+      {
+        "pageSHA256": "495e723dcadca47190feeab4b0ce69779be22b44190f88bf6d7bd34baac89177",
+        "testedEmbeddedIDs": [
+          "existing-flat96",
+          "existing-tips",
+          "existing-deep96",
+          "existing-head"
+        ],
+        "visiblePixelsClosed": {
+          "existing-tips": 8105,
+          "existing-deep96": 1775,
+          "existing-flat96": 456
+        }
+      }
+    ]
+  },
+  "unmodifiedDefault": {
+    "before": {
+      "front": {
+        "D2": 19,
+        "C2": 0
+      },
+      "left": {
+        "D2": 0,
+        "C2": 0
+      }
+    }
+  }
+}

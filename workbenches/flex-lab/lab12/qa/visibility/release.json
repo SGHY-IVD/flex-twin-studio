@@ -1,0 +1,135 @@
+{
+  "release": "R12.1",
+  "base": "ad6876c92892ff272e89b9eb1021989f721e582c",
+  "updated": [
+    "R03/chute/flex_waste_chute_front_half_panel",
+    "R03/robot/flex_robot_base_deck_rim_r02",
+    "R03/windows/flex_stacker_right_lower_window",
+    "R05/device/flex",
+    "room"
+  ],
+  "unchanged": 124,
+  "unchangedTriangleCountsAndClipLists": 129,
+  "validator": {
+    "inputFiles": 129,
+    "completed": 129,
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "reciprocalClipPairs": 17,
+    "lampBindings": 14,
+    "embeddedImages": 2007,
+    "clips": 48,
+    "contractActions": 64
+  },
+  "images": {
+    "assets": 129,
+    "embeddedReferences": 2007,
+    "uniqueDecodedImages": 140,
+    "decodedReferencesByMime": {
+      "image/png": 2007
+    },
+    "errors": 0
+  },
+  "offline": {
+    "decodedPages": 377,
+    "reconstructedModelFiles": 129,
+    "catalogEntries": 128,
+    "matchedStandaloneGLBsByteForByte": true,
+    "portableImages": true,
+    "studioHDRVerified": true,
+    "totalNodeOccurrences": 20006,
+    "totalAnchorNamedNodeOccurrences": 13282,
+    "totalAnimationClipOccurrences": 48
+  },
+  "verifiedWindowUpdateAgainstOriginalR12": true,
+  "streamSHA256": "495e723dcadca47190feeab4b0ce69779be22b44190f88bf6d7bd34baac89177",
+  "offlineSHA256": "066888345ce3bb57156d39a262916eadf92d45a6a920679d3ee0f941ff42307e",
+  "posterSHA256": "ba4a3514c2bfed107e3fec9c1ec3887878fa46d677511034492b54d6b87b95a9",
+  "archives": {
+    "Offline": {
+      "bytes": 43013917,
+      "sha256": "0f35b8d74567efaef1068a591bb5a93da3d93542679cb194c70247e7ff8fc8ab"
+    },
+    "Window_Update": {
+      "bytes": 38416889,
+      "sha256": "36a8f99d210d5a7bb3a5c3c64a4c8f2a9d8d4963bebc8011a8c464741ae845b8"
+    }
+  },
+  "savedWorkspaces": {
+    "invalid saved mount": {
+      "totalInstalled": 8,
+      "saved": {
+        "version": 1,
+        "removed": [],
+        "placed": [
+          {
+            "id": "placed-1",
+            "assetId": "R03/modules/flex_heater_shaker_module_v1_left",
+            "targetId": "B1"
+          },
+          {
+            "id": "placed-2",
+            "assetId": "R04/shaker/opentrons_96_deep_well_adapter",
+            "targetId": "@placed-1"
+          },
+          {
+            "id": "placed-3",
+            "assetId": "R03/stacker/flex_stacker_gen1",
+            "targetId": "B3"
+          }
+        ]
+      },
+      "pageErrors": []
+    },
+    "intentionally cleared deck": {
+      "totalInstalled": 0,
+      "saved": {
+        "version": 1,
+        "removed": [
+          "existing-tip_holder",
+          "existing-tips",
+          "existing-deep96",
+          "existing-flat96",
+          "existing-head"
+        ],
+        "placed": []
+      },
+      "pageErrors": []
+    }
+  },
+  "offlineBrowser": {
+    "pageSHA256": "066888345ce3bb57156d39a262916eadf92d45a6a920679d3ee0f941ff42307e",
+    "stage": "default",
+    "camera": {
+      "eye": [
+        0.498,
+        1.4,
+        -0.32
+      ],
+      "target": [
+        0.498,
+        1.12,
+        -1.215
+      ],
+      "fov": 33,
+      "width": 400,
+      "height": 250
+    },
+    "errors": [],
+    "installedCount": 8,
+    "viewContribution": {
+      "boxXYXY": [
+        0,
+        0,
+        400,
+        250
+      ],
+      "referencePixels12": 7031,
+      "closedPixels12": 7014,
+      "retentionOnReference": 0.9975821362537335,
+      "closedEnergy": 532726,
+      "hiddenEnergy": 576481,
+      "energyRatio": 0.9240998402375794
+    }
+  }
+}
