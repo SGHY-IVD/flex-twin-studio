@@ -1,0 +1,733 @@
+{
+  "method": "Y-prime = .2126R + .7152G + .0722B on the 8-bit sRGB WebGL framebuffer. Region coordinates are normalized left, top, right, bottom.",
+  "pages": [
+    {
+      "entry": "Flex_Lab_R11_Stream.html",
+      "sha256": "36ad98000b2471fac9d104e5f115ebd1054e2b5c85bf84cb829ac5d9e7ed9613",
+      "browser": "143.0.7499.0"
+    },
+    {
+      "entry": "Flex_Lab_R12_Stream.html",
+      "sha256": "67a69e994852a4ea657a126200211bbecd142fd5f9dc028f8a2dba1853774596",
+      "browser": "143.0.7499.0"
+    }
+  ],
+  "views": {
+    "wide": {
+      "stages": {
+        "R11": {
+          "pngSHA256": "87e2869e98557aacfb4ce38a7751ef53253a3a3395f8dd540f384e63b5ea86f7",
+          "position": [
+            0.96,
+            1.6199999999999999,
+            1.7700000000000002
+          ],
+          "direction": [
+            -0.3471429167743747,
+            -0.12355934325867575,
+            -0.9296369635652749
+          ],
+          "samples": {
+            "frame": {
+              "displayLumaP05P50P95": [
+                76.15,
+                175.52,
+                196.72
+              ],
+              "medianRGB": [
+                169.0,
+                177.0,
+                174.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "back_wall": {
+              "displayLumaP05P50P95": [
+                191.72,
+                193.72,
+                196.79
+              ],
+              "medianRGB": [
+                190.0,
+                195.0,
+                192.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "vinyl_floor": {
+              "displayLumaP05P50P95": [
+                134.95,
+                146.66,
+                155.73
+              ],
+              "medianRGB": [
+                136.0,
+                150.0,
+                146.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "sage_drawer": {
+              "displayLumaP05P50P95": [
+                145.01,
+                151.53,
+                155.53
+              ],
+              "medianRGB": [
+                134.0,
+                157.0,
+                149.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            }
+          },
+          "atlasSurfaces": 98,
+          "contact": true
+        },
+        "R12": {
+          "pngSHA256": "7b2993b8f845ec0b212aa18941b6de6db9dda4e60017dec5631be3704c1b80b4",
+          "position": [
+            0.9600000000000004,
+            1.6199999999999999,
+            1.7700000000000002
+          ],
+          "direction": [
+            -0.347142916774375,
+            -0.12355934325867578,
+            -0.929636963565275
+          ],
+          "samples": {
+            "frame": {
+              "displayLumaP05P50P95": [
+                34.88,
+                141.79,
+                189.58
+              ],
+              "medianRGB": [
+                132.0,
+                144.0,
+                139.0
+              ],
+              "percentBelow12": 0.351,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "back_wall": {
+              "displayLumaP05P50P95": [
+                180.58,
+                184.58,
+                192.58
+              ],
+              "medianRGB": [
+                181.0,
+                186.0,
+                181.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "vinyl_floor": {
+              "displayLumaP05P50P95": [
+                88.02,
+                101.81,
+                112.39
+              ],
+              "medianRGB": [
+                88.0,
+                106.0,
+                101.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "sage_drawer": {
+              "displayLumaP05P50P95": [
+                98.4,
+                108.19,
+                113.05
+              ],
+              "medianRGB": [
+                83.0,
+                116.0,
+                105.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            }
+          },
+          "atlasSurfaces": 98,
+          "contact": true
+        }
+      },
+      "fixedRegions": {
+        "back_wall": [
+          0.42,
+          0.125,
+          0.64,
+          0.23
+        ],
+        "vinyl_floor": [
+          0.4,
+          0.89,
+          0.68,
+          0.98
+        ],
+        "sage_drawer": [
+          0.77,
+          0.75,
+          0.87,
+          0.87
+        ]
+      },
+      "cameraShiftMetres": [
+        4.440892098500626e-16,
+        0.0,
+        0.0
+      ],
+      "directionMaxDelta": 2.7755575615628914e-16,
+      "size": [
+        940,
+        701
+      ]
+    },
+    "device": {
+      "stages": {
+        "R11": {
+          "pngSHA256": "68856a28c8f3a5cd57e814951782e9122fb0fc748559c2f2b73c81e3625c9f2f",
+          "position": [
+            1.62,
+            1.8,
+            0.5700000000000001
+          ],
+          "direction": [
+            -0.4602811908632733,
+            -0.1959612990804034,
+            -0.8658755075645734
+          ],
+          "samples": {
+            "frame": {
+              "displayLumaP05P50P95": [
+                43.8,
+                174.79,
+                196.01
+              ],
+              "medianRGB": [
+                171.0,
+                176.0,
+                173.0
+              ],
+              "percentBelow12": 0.011,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "back_wall": {
+              "displayLumaP05P50P95": [
+                190.72,
+                192.01,
+                193.72
+              ],
+              "medianRGB": [
+                189.0,
+                193.0,
+                190.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "resin_worktop": {
+              "displayLumaP05P50P95": [
+                114.44,
+                118.58,
+                167.65
+              ],
+              "medianRGB": [
+                114.0,
+                120.0,
+                119.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "lower_door_frame": {
+              "displayLumaP05P50P95": [
+                40.54,
+                41.72,
+                45.51
+              ],
+              "medianRGB": [
+                37.0,
+                43.0,
+                43.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            }
+          },
+          "atlasSurfaces": 98,
+          "contact": true
+        },
+        "R12": {
+          "pngSHA256": "3b58f661b12e58b3304c18dcb66eb5f6f1b55b298e81fe90df01f6716bb3e848",
+          "position": [
+            1.62,
+            1.8,
+            0.5700000000000001
+          ],
+          "direction": [
+            -0.4602811908632733,
+            -0.1959612990804034,
+            -0.8658755075645734
+          ],
+          "samples": {
+            "frame": {
+              "displayLumaP05P50P95": [
+                19.01,
+                138.8,
+                189.58
+              ],
+              "medianRGB": [
+                131.0,
+                141.0,
+                137.0
+              ],
+              "percentBelow12": 0.548,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "back_wall": {
+              "displayLumaP05P50P95": [
+                179.43,
+                182.36,
+                183.58
+              ],
+              "medianRGB": [
+                178.0,
+                184.0,
+                179.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "resin_worktop": {
+              "displayLumaP05P50P95": [
+                54.73,
+                58.8,
+                131.5
+              ],
+              "medianRGB": [
+                52.0,
+                61.0,
+                59.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "lower_door_frame": {
+              "displayLumaP05P50P95": [
+                16.23,
+                17.24,
+                31.3
+              ],
+              "medianRGB": [
+                8.0,
+                20.0,
+                20.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            }
+          },
+          "atlasSurfaces": 98,
+          "contact": true
+        }
+      },
+      "fixedRegions": {
+        "back_wall": [
+          0.4,
+          0.07,
+          0.63,
+          0.17
+        ],
+        "resin_worktop": [
+          0.84,
+          0.71,
+          0.96,
+          0.84
+        ],
+        "lower_door_frame": [
+          0.33,
+          0.797,
+          0.47,
+          0.815
+        ]
+      },
+      "cameraShiftMetres": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "directionMaxDelta": 0.0,
+      "size": [
+        940,
+        701
+      ]
+    },
+    "tips": {
+      "stages": {
+        "R11": {
+          "pngSHA256": "2b1b2edfba0cec05008e4c2ffc0ce9238c2ac7139680792a3e0f3a937320810c",
+          "position": [
+            0.256663011610508,
+            1.2795000600814819,
+            -0.5826874926686287
+          ],
+          "direction": [
+            0.2151412658785835,
+            -0.33674285094039147,
+            -0.9166888720043993
+          ],
+          "samples": {
+            "frame": {
+              "displayLumaP05P50P95": [
+                37.08,
+                64.86,
+                154.51
+              ],
+              "medianRGB": [
+                60.0,
+                66.0,
+                65.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "chamber_rear": {
+              "displayLumaP05P50P95": [
+                57.86,
+                61.86,
+                64.94
+              ],
+              "medianRGB": [
+                58.0,
+                63.0,
+                62.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "blue_rack": {
+              "displayLumaP05P50P95": [
+                122.12,
+                130.33,
+                131.41
+              ],
+              "medianRGB": [
+                80.0,
+                142.0,
+                163.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "rack_base": {
+              "displayLumaP05P50P95": [
+                57.37,
+                57.65,
+                58.65
+              ],
+              "medianRGB": [
+                53.0,
+                59.0,
+                58.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            }
+          },
+          "atlasSurfaces": 98,
+          "contact": true
+        },
+        "R12": {
+          "pngSHA256": "87f0c3bafaf75f6a5d34e1d937a9a089a5839be84d8958f1ebce65eb6cb1c452",
+          "position": [
+            0.25666301161050825,
+            1.2935000600814819,
+            -0.5826874926686291
+          ],
+          "direction": [
+            0.21514126587858323,
+            -0.3367428509403917,
+            -0.9166888720043993
+          ],
+          "samples": {
+            "frame": {
+              "displayLumaP05P50P95": [
+                17.95,
+                30.94,
+                145.3
+              ],
+              "medianRGB": [
+                22.0,
+                33.0,
+                32.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "chamber_rear": {
+              "displayLumaP05P50P95": [
+                24.94,
+                27.94,
+                30.23
+              ],
+              "medianRGB": [
+                21.0,
+                30.0,
+                28.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "blue_rack": {
+              "displayLumaP05P50P95": [
+                92.83,
+                101.06,
+                103.35
+              ],
+              "medianRGB": [
+                16.0,
+                121.0,
+                152.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "rack_base": {
+              "displayLumaP05P50P95": [
+                25.52,
+                26.23,
+                26.52
+              ],
+              "medianRGB": [
+                17.0,
+                29.0,
+                26.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            }
+          },
+          "atlasSurfaces": 98,
+          "contact": true
+        }
+      },
+      "fixedRegions": {
+        "chamber_rear": [
+          0.44,
+          0.07,
+          0.71,
+          0.18
+        ],
+        "blue_rack": [
+          0.4,
+          0.4,
+          0.51,
+          0.43
+        ],
+        "rack_base": [
+          0.38,
+          0.62,
+          0.55,
+          0.68
+        ]
+      },
+      "cameraShiftMetres": [
+        2.7755575615628914e-16,
+        0.014000000000000012,
+        -3.3306690738754696e-16
+      ],
+      "directionMaxDelta": 2.7755575615628914e-16,
+      "size": [
+        940,
+        701
+      ]
+    },
+    "inspect": {
+      "stages": {
+        "R11": {
+          "pngSHA256": "d1b358ff51913b54228d445e19b792ebb5197ffa34c5a6460a55b9b602da7804",
+          "position": [
+            0.48839334808637175,
+            0.4419882926372644,
+            0.6630555345743054
+          ],
+          "direction": [
+            -0.5456249232715004,
+            -0.4364999386172003,
+            -0.7153748994004121
+          ],
+          "samples": {
+            "frame": {
+              "displayLumaP05P50P95": [
+                161.43,
+                192.3,
+                192.3
+              ],
+              "medianRGB": [
+                184.0,
+                195.0,
+                190.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "front_housing": {
+              "displayLumaP05P50P95": [
+                160.43,
+                161.43,
+                162.43
+              ],
+              "medianRGB": [
+                159.0,
+                162.0,
+                163.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "background": {
+              "displayLumaP05P50P95": [
+                192.3,
+                192.3,
+                192.3
+              ],
+              "medianRGB": [
+                184.0,
+                195.0,
+                190.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            }
+          },
+          "atlasSurfaces": 98,
+          "contact": true
+        },
+        "R12": {
+          "pngSHA256": "156e922b8a6e25d68cbb25ab4ded237fc1cadad106b56427508c53e1b9fe8c6c",
+          "position": [
+            0.48839334808637175,
+            0.4419882926372644,
+            0.6630555345743054
+          ],
+          "direction": [
+            -0.5456249232715004,
+            -0.4364999386172003,
+            -0.7153748994004121
+          ],
+          "samples": {
+            "frame": {
+              "displayLumaP05P50P95": [
+                153.22,
+                178.58,
+                178.58
+              ],
+              "medianRGB": [
+                174.0,
+                180.0,
+                178.0
+              ],
+              "percentBelow12": 0.02,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "front_housing": {
+              "displayLumaP05P50P95": [
+                152.22,
+                153.22,
+                154.22
+              ],
+              "medianRGB": [
+                150.0,
+                154.0,
+                155.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            },
+            "background": {
+              "displayLumaP05P50P95": [
+                178.58,
+                178.58,
+                178.58
+              ],
+              "medianRGB": [
+                174.0,
+                180.0,
+                178.0
+              ],
+              "percentBelow12": 0.0,
+              "percentAbove245": 0.0,
+              "percentClippedAnyChannel": 0.0
+            }
+          },
+          "atlasSurfaces": 98,
+          "contact": true
+        }
+      },
+      "fixedRegions": {
+        "front_housing": [
+          0.45,
+          0.3,
+          0.52,
+          0.55
+        ],
+        "background": [
+          0.17,
+          0.26,
+          0.28,
+          0.35
+        ]
+      },
+      "cameraShiftMetres": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "directionMaxDelta": 0.0,
+      "size": [
+        940,
+        701
+      ]
+    }
+  }
+}

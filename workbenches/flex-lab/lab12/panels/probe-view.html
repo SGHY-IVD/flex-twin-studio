@@ -1,0 +1,65 @@
+<!doctype html><meta charset="utf-8">
+<style>*{margin:0}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {HDRLoader} from 'three/addons/loaders/HDRLoader.js';
+import {bindInstrumentProbes} from './local-reflections.js';
+
+const renderer = new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(innerWidth,innerHeight);
+renderer.toneMapping = T.AgXToneMapping;
+renderer.toneMappingExposure = .89;
+document.body.append(renderer.domElement);
+const scene = new T.Scene();
+scene.background = new T.Color(0xd8dadd);
+const pmrem = new T.PMREMGenerator(renderer);
+async function environment(name) {
+  const image = await new HDRLoader().loadAsync('/baked/'+name+'.hdr');
+  image.mapping = T.EquirectangularReflectionMapping;
+  const map = pmrem.fromEquirectangular(image);
+  image.dispose();
+  return map.texture;
+}
+const room = await environment('room'), chamber = await environment('chamber');
+scene.environment = room;
+scene.environmentIntensity = .52;
+const file = new URLSearchParams(location.search).get('model');
+const model = await new GLTFLoader().loadAsync('/'+file+'.glb');
+scene.add(model.scene);
+// Reproduce the host's position in the production room, including bench placement.
+model.scene.position.set(.307788,1.039,-1.029812);
+scene.updateMatrixWorld(true);
+const body = model.scene.getObjectByName('FLEX_BODY_MESH');
+const probes = {
+  chamber:{origin:[.55,1.327,-1.292],box:[[.105,1.032,-1.56],[.965,1.678,-.948]]},
+  glass:{origin:[.55,1.415,-.815],box:[[-2.8,0,-2.15],[2.8,2.95,2.15]]}
+};
+bindInstrumentProbes(body,chamber,room,probes)();
+const world = a => body.localToWorld(new T.Vector3(...a));
+for (const [position,strength] of [[[.35,1.24,.75],2.0],[[-.75,.94,-1.10],1.75]]) {
+  const light = new T.DirectionalLight(0xfffaf4,strength);
+  light.position.copy(world(position));
+  light.target.position.copy(world([.23,.24,-.26]));
+  scene.add(light,light.target);
+}
+const camera = new T.PerspectiveCamera(40,innerWidth/innerHeight,.001,8);
+const parts = body.children.filter(o => o.isMesh);
+const materials = parts.map(o => o.material);
+window.draw = ({test,eye,look,fov}) => {
+  parts.forEach((o,i) => {o.material=materials[i];o.visible=true;});
+  if (test==='match') parts[0].material=parts[11].material;
+  if (test==='hide-ink') parts[15].visible=false;
+  model.scene.traverse(o => {
+    if (o.userData.flexSideCover) o.visible = !(test==='open' && o.name.endsWith('LEFT_FRONT'));
+  });
+  camera.position.copy(world(eye));
+  camera.lookAt(world(look));
+  camera.fov=fov;
+  camera.updateProjectionMatrix();
+  renderer.render(scene,camera);
+  return parts.map((o,i) => ({primitive:i,material:o.material.name,environmentIntensity:o.material.envMapIntensity,
+                                 chamberProbe:o.material.customProgramCacheKey().includes('bpcem-chamber')}));
+};
+</script>

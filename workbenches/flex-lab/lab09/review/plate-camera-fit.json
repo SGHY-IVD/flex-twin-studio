@@ -1,0 +1,112 @@
+{
+  "nest_96_wellplate_200ul_flat": {
+    "anchors": [
+      "A1",
+      "A12",
+      "H12",
+      "H1"
+    ],
+    "sourceImageAt640px": [
+      [
+        147,
+        51
+      ],
+      [
+        572,
+        115
+      ],
+      [
+        536,
+        373
+      ],
+      [
+        76,
+        292
+      ]
+    ],
+    "fitRmsPixels": 0.72,
+    "pose": {
+      "eye": [
+        0.09763229585827733,
+        0.29999963110769085,
+        0.10446900286065622
+      ],
+      "target": [
+        0.06247043680358669,
+        0.01189797578183971,
+        -0.037496062353796655
+      ],
+      "up": [
+        -0.1614955610133515,
+        0.45199790340730384,
+        -0.8772782221669386
+      ],
+      "fov": 17.54188286088968
+    },
+    "reference": "assets/labware-images/nest_96_wellplate_200ul_flat.jpg",
+    "studio": {
+      "toneMapping": "Linear",
+      "exposure": 1,
+      "environment": "neutral softboxes and black flags",
+      "floorHeightM": -3e-05,
+      "keyIntensity": 2.8,
+      "approximateShadowStrength": 0.32
+    },
+    "opticalLimit": "WebGL transmission samples the opaque tabletop, excluding other transmissive well walls."
+  },
+  "corning_384_wellplate_112ul_flat": {
+    "anchors": [
+      "A1",
+      "A24",
+      "P24",
+      "P1"
+    ],
+    "sourceImageAt640px": [
+      [
+        129,
+        26
+      ],
+      [
+        589,
+        84
+      ],
+      [
+        573,
+        329
+      ],
+      [
+        61,
+        264
+      ]
+    ],
+    "fitRmsPixels": 0.91,
+    "pose": {
+      "eye": [
+        0.08599006707655707,
+        0.3160458163704436,
+        0.21155377823220528
+      ],
+      "target": [
+        0.0613916785055752,
+        0.008605012295429426,
+        -0.035495662828570695
+      ],
+      "up": [
+        -0.12639354470605219,
+        0.6274909877596752,
+        -0.768296643320161
+      ],
+      "fov": 12.85885109394585
+    },
+    "reference": "assets/labware-images/corning_384_wellplate_112ul_flat.jpg",
+    "studio": {
+      "toneMapping": "Linear",
+      "exposure": 1,
+      "environment": "neutral softboxes and black flags",
+      "floorHeightM": -3e-05,
+      "keyIntensity": 2.8,
+      "approximateShadowStrength": 0.32
+    },
+    "opticalLimit": "WebGL transmission samples the opaque tabletop, excluding other transmissive well walls."
+  }
+}

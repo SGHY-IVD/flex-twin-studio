@@ -1,0 +1,22 @@
+{
+  "runtime": "187",
+  "catalog": 128,
+  "installed": 8,
+  "lightmap": {
+    "count": 98,
+    "expected": 98,
+    "missing": [],
+    "channel": 2,
+    "scale": 2.375
+  },
+  "benchContact": true,
+  "walk": true,
+  "photo": true,
+  "persist": true,
+  "mountAndRemove": true,
+  "engineeredOutlines": true,
+  "animation": true,
+  "exportFilename": "R03_modules_flex_thermocycler_module_v2_R08.glb",
+  "network": [],
+  "errors": []
+}

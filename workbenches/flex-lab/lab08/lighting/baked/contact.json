@@ -1,0 +1,20 @@
+{
+  "root": "FLEX_LAB_DEVICE",
+  "occluder": "FLEX_BODY_MESH",
+  "receiver": "RESIN_SLAB",
+  "xzBounds": [
+    -0.37558996093273167,
+    -0.7777119369506836,
+    0.8400137515068055,
+    0.25767743003368376
+  ],
+  "baseY": -0.13899987936019897,
+  "radius": 0.16,
+  "samplesPerTexel": 96,
+  "size": [
+    240,
+    206
+  ],
+  "triangles": 5006,
+  "encoding": "linear grayscale visibility, white = unoccluded"
+}

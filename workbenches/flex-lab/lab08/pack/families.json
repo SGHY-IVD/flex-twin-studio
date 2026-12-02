@@ -1,0 +1,18 @@
+{
+  "chute": "废弃物通道",
+  "hepa": "空气过滤",
+  "modules": "甲板模块",
+  "plates": "甲板与扩展板",
+  "robot": "主机与工具",
+  "stacker": "堆栈系统",
+  "vacuum": "负压系统",
+  "windows": "侧窗与盖板",
+  "core": "孔板",
+  "other": "其他适配器与耗材",
+  "pipette": "96 通道移液器",
+  "shaker": "热振荡适配器",
+  "temperature": "温控适配器",
+  "tips": "枪头系统",
+  "device": "整机装配",
+  "room": "实验室设施"
+}

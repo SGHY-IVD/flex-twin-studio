@@ -1,0 +1,2355 @@
+{
+ "cutouts": {
+  "D1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "D2": [
+   164.0,
+   0.0,
+   0.0
+  ],
+  "D3": [
+   328.0,
+   0.0,
+   0.0
+  ],
+  "C1": [
+   0.0,
+   107,
+   0.0
+  ],
+  "C2": [
+   164.0,
+   107,
+   0.0
+  ],
+  "C3": [
+   328.0,
+   107,
+   0.0
+  ],
+  "B1": [
+   0.0,
+   214.0,
+   0.0
+  ],
+  "B2": [
+   164.0,
+   214.0,
+   0.0
+  ],
+  "B3": [
+   328.0,
+   214.0,
+   0.0
+  ],
+  "A1": [
+   0.0,
+   321.0,
+   0.0
+  ],
+  "A2": [
+   164.0,
+   321.0,
+   0.0
+  ],
+  "A3": [
+   328.0,
+   321.0,
+   0.0
+  ]
+ },
+ "fixtures": {
+  "R03/modules/temperature_module_v2_left": {
+   "at": [
+    "D1",
+    "C1",
+    "B1",
+    "A1"
+   ],
+   "replace": true
+  },
+  "R03/modules/temperature_module_v2_right": {
+   "at": [
+    "D3",
+    "C3",
+    "B3",
+    "A3"
+   ],
+   "replace": true
+  },
+  "R03/modules/flex_heater_shaker_module_v1_left": {
+   "at": [
+    "D1",
+    "C1",
+    "B1",
+    "A1"
+   ],
+   "replace": true
+  },
+  "R03/modules/flex_heater_shaker_module_v1_right": {
+   "at": [
+    "D3",
+    "C3",
+    "B3",
+    "A3"
+   ],
+   "replace": true
+  },
+  "R03/modules/flex_thermocycler_module_v2": {
+   "at": [
+    "B1"
+   ],
+   "replace": true,
+   "extraSlots": [
+    "A1"
+   ],
+   "hideExtraTiles": [
+    "A1"
+   ]
+  },
+  "R03/modules/flex_magnetic_block_v1": {
+   "at": [
+    "D1",
+    "C1",
+    "B1",
+    "A1",
+    "D2",
+    "C2",
+    "B2",
+    "A2",
+    "D3",
+    "C3",
+    "B3",
+    "A3"
+   ]
+  },
+  "R03/modules/absorbance_reader_v1": {
+   "at": [
+    "D3",
+    "C3",
+    "B3",
+    "A3"
+   ],
+   "replace": true
+  },
+  "R03/vacuum/QC/vacuum_module_v1": {
+   "at": [
+    "A3"
+   ],
+   "replace": true,
+   "extraSlots": [
+    "B3"
+   ]
+  },
+  "R03/vacuum/v10.1.0/vacuum_module_v1": {
+   "at": [
+    "A3"
+   ],
+   "replace": true,
+   "extraSlots": [
+    "B3"
+   ]
+  },
+  "R03/plates/flex_staging_area_right_slot": {
+   "at": [
+    "D3",
+    "C3",
+    "B3",
+    "A3"
+   ],
+   "replace": true
+  },
+  "R03/stacker/flex_stacker_gen1": {
+   "at": [
+    "D3",
+    "C3",
+    "B3",
+    "A3"
+   ],
+   "replace": true,
+   "helpers": [
+    "R03/plates/flex_stacker_deck_plate"
+   ],
+   "sideWindow": true
+  },
+  "R03/plates/flex_stacker_deck_plate": {
+   "at": [
+    "D3",
+    "C3",
+    "B3",
+    "A3"
+   ],
+   "replace": true
+  },
+  "R03/chute/flex_waste_chute": {
+   "at": [
+    "D3"
+   ],
+   "replace": true,
+   "helpers": [
+    "R03/plates/flex_waste_chute_deck_plate"
+   ],
+   "frontHalf": true
+  },
+  "R03/plates/flex_waste_chute_deck_plate": {
+   "at": [
+    "D3"
+   ],
+   "replace": true
+  },
+  "R03/plates/flex_waste_chute_staging_deck_plate": {
+   "at": [
+    "D3"
+   ],
+   "replace": true
+  },
+  "R03/plates/flex_stacker_waste_chute_deck_plate": {
+   "at": [
+    "D3"
+   ],
+   "replace": true
+  },
+  "R03/hepa/flex_hepa_uv_module": {
+   "at": [
+    "TOP"
+   ],
+   "absolute": [
+    232.21,
+    276.31,
+    701.0
+   ],
+   "topWindow": true
+  },
+  "R03/plates/flex_deck_tile_col_1": {
+   "at": [
+    "D1",
+    "C1",
+    "B1",
+    "A1"
+   ],
+   "replace": true
+  },
+  "R03/plates/flex_deck_tile_col_2": {
+   "at": [
+    "D2",
+    "C2",
+    "B2",
+    "A2"
+   ],
+   "replace": true
+  },
+  "R03/plates/flex_deck_tile_col_3": {
+   "at": [
+    "D3",
+    "C3",
+    "B3",
+    "A3"
+   ],
+   "replace": true
+  },
+  "R04/core/nest_96_wellplate_200ul_flat": {
+   "at": [
+    "D1",
+    "D2",
+    "D3",
+    "C1",
+    "C2",
+    "C3",
+    "B1",
+    "B2",
+    "B3",
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ]
+  },
+  "R04/core/corning_384_wellplate_112ul_flat": {
+   "at": [
+    "D1",
+    "D2",
+    "D3",
+    "C1",
+    "C2",
+    "C3",
+    "B1",
+    "B2",
+    "B3",
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ]
+  },
+  "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": {
+   "at": [
+    "D1",
+    "D2",
+    "D3",
+    "C1",
+    "C2",
+    "C3",
+    "B1",
+    "B2",
+    "B3",
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ]
+  },
+  "R04/core/nest_96_wellplate_2ml_deep": {
+   "at": [
+    "D1",
+    "D2",
+    "D3",
+    "C1",
+    "C2",
+    "C3",
+    "B1",
+    "B2",
+    "B3",
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ]
+  },
+  "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": {
+   "at": [
+    "D1",
+    "D2",
+    "D3",
+    "C1",
+    "C2",
+    "C3",
+    "B1",
+    "B2",
+    "B3",
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ]
+  },
+  "R04/tips/opentrons_flex_96_tiprack_adapter": {
+   "at": [
+    "D1",
+    "D2",
+    "D3",
+    "C1",
+    "C2",
+    "C3",
+    "B1",
+    "B2",
+    "B3",
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "offset": [
+    -14.25,
+    -3.5,
+    0
+   ]
+  },
+  "R04/other/opentrons_flex_deck_riser": {
+   "at": [
+    "D1",
+    "D2",
+    "D3",
+    "C1",
+    "C2",
+    "C3",
+    "B1",
+    "B2",
+    "B3",
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "offset": [
+    -6.125,
+    -6.125,
+    0
+   ]
+  },
+  "R04/other/ev_resin_tips_flex_short_adapter": {
+   "at": [
+    "D1",
+    "D2",
+    "D3",
+    "C1",
+    "C2",
+    "C3",
+    "B1",
+    "B2",
+    "B3",
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "offset": [
+    -0.19,
+    -0.19,
+    0
+   ]
+  },
+  "R04/other/ev_resin_tips_flex_tall_adapter": {
+   "at": [
+    "D1",
+    "D2",
+    "D3",
+    "C1",
+    "C2",
+    "C3",
+    "B1",
+    "B2",
+    "B3",
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "offset": [
+    -0.19,
+    -0.19,
+    0
+   ]
+  },
+  "R04/other/nest_1_reservoir_195ml": {
+   "at": [
+    "D1",
+    "D2",
+    "D3",
+    "C1",
+    "C2",
+    "C3",
+    "B1",
+    "B2",
+    "B3",
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ]
+  },
+  "R04/pipette/flex_96channel_200": {
+   "at": [
+    "HEAD"
+   ],
+   "absolute": [
+    463.70003,
+    433.30002,
+    509.15003
+   ]
+  },
+  "R04/pipette/flex_96channel_1000": {
+   "at": [
+    "HEAD"
+   ],
+   "absolute": [
+    463.70003,
+    433.30002,
+    509.15003
+   ]
+  }
+ },
+ "links": {
+  "R03/modules/absorbance_reader_v1": {
+   "R03/modules/opentrons_flex_lid_absorbance_plate_reader_module": [
+    {
+     "offset": [
+      163.075,
+      0,
+      0.65
+     ],
+     "port": "dock",
+     "label": "外侧盖停靠位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_200ul_flat": [
+    {
+     "offset": [
+      2,
+      0,
+      0.65
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R03/vacuum/QC/vacuum_module_v1": {
+   "R03/vacuum/QC/vacuum_collar_short": [
+    {
+     "offset": [
+      162,
+      0,
+      20
+     ],
+     "port": "dock",
+     "label": "A4 停靠位"
+    }
+   ],
+   "R03/vacuum/QC/vacuum_collar_tall": [
+    {
+     "offset": [
+      162,
+      0,
+      20
+     ],
+     "port": "dock",
+     "label": "A4 停靠位"
+    }
+   ],
+   "R03/vacuum/common/vacuum_control_box": [
+    {
+     "offset": [
+      -676.0,
+      -258.0,
+      -139.0
+     ],
+     "port": "pump",
+     "label": "台面 · 控制箱"
+    }
+   ],
+   "R03/vacuum/common/vacuum_carboy_holder": [
+    {
+     "offset": [
+      -668.0,
+      -20.0,
+      -139.0
+     ],
+     "port": "holder",
+     "label": "台面 · 废液瓶底座"
+    }
+   ]
+  },
+  "R03/vacuum/v10.1.0/vacuum_module_v1": {
+   "R03/vacuum/v10.1.0/vacuum_collar_short": [
+    {
+     "offset": [
+      159.5,
+      0,
+      20
+     ],
+     "port": "dock",
+     "label": "A4 停靠位"
+    }
+   ],
+   "R03/vacuum/v10.1.0/vacuum_collar_tall": [
+    {
+     "offset": [
+      159.5,
+      0,
+      20
+     ],
+     "port": "dock",
+     "label": "A4 停靠位"
+    }
+   ],
+   "R03/vacuum/common/vacuum_control_box": [
+    {
+     "offset": [
+      -676.0,
+      -258.0,
+      -139.0
+     ],
+     "port": "pump",
+     "label": "台面 · 控制箱"
+    }
+   ],
+   "R03/vacuum/common/vacuum_carboy_holder": [
+    {
+     "offset": [
+      -668.0,
+      -20.0,
+      -139.0
+     ],
+     "port": "holder",
+     "label": "台面 · 废液瓶底座"
+    }
+   ]
+  },
+  "R03/plates/flex_stacker_deck_plate": {
+   "R03/stacker/flex_stacker_gen1": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "tower",
+     "sideWindow": true,
+     "label": "外侧塔座"
+    }
+   ],
+   "R04/core/nest_96_wellplate_200ul_flat": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/corning_384_wellplate_112ul_flat": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_2ml_deep": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_tiprack_adapter": [
+    {
+     "offset": [
+      -14.25,
+      -3.5,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/opentrons_flex_deck_riser": [
+    {
+     "offset": [
+      -6.125,
+      -6.125,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_short_adapter": [
+    {
+     "offset": [
+      -0.19,
+      -0.19,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_tall_adapter": [
+    {
+     "offset": [
+      -0.19,
+      -0.19,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/nest_1_reservoir_195ml": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ]
+  },
+  "R03/plates/flex_waste_chute_deck_plate": {
+   "R03/chute/flex_waste_chute": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "chute",
+     "frontHalf": true,
+     "label": "D3 滑槽座"
+    }
+   ]
+  },
+  "R03/plates/flex_waste_chute_staging_deck_plate": {
+   "R03/chute/flex_waste_chute": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "chute",
+     "frontHalf": true,
+     "label": "D3 滑槽座"
+    }
+   ],
+   "R04/core/nest_96_wellplate_200ul_flat": [
+    {
+     "offset": [
+      164,
+      0,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/core/corning_384_wellplate_112ul_flat": [
+    {
+     "offset": [
+      164,
+      0,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": [
+    {
+     "offset": [
+      164,
+      0,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_2ml_deep": [
+    {
+     "offset": [
+      164,
+      0,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": [
+    {
+     "offset": [
+      164,
+      0,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_tiprack_adapter": [
+    {
+     "offset": [
+      149.75,
+      -3.5,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/other/opentrons_flex_deck_riser": [
+    {
+     "offset": [
+      157.875,
+      -6.125,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_short_adapter": [
+    {
+     "offset": [
+      163.81,
+      -0.19,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_tall_adapter": [
+    {
+     "offset": [
+      163.81,
+      -0.19,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/other/nest_1_reservoir_195ml": [
+    {
+     "offset": [
+      164,
+      0,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ]
+  },
+  "R03/plates/flex_stacker_waste_chute_deck_plate": {
+   "R03/chute/flex_waste_chute": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "chute",
+     "frontHalf": true,
+     "label": "D3 滑槽座"
+    }
+   ],
+   "R03/stacker/flex_stacker_gen1": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "tower",
+     "sideWindow": true,
+     "label": "D4 塔座"
+    }
+   ]
+  },
+  "R03/chute/flex_waste_chute": {
+   "R03/chute/flex_waste_chute_cover": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "cover",
+     "label": "滑槽上盖"
+    }
+   ]
+  },
+  "R04/tips/opentrons_flex_96_tiprack_adapter": {
+   "R04/tips/opentrons_flex_96_tiprack_20ul": [
+    {
+     "offset": [
+      14.25,
+      3.5,
+      11
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_filtertiprack_20ul": [
+    {
+     "offset": [
+      14.25,
+      3.5,
+      11
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_tiprack_50ul": [
+    {
+     "offset": [
+      14.25,
+      3.5,
+      11
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_filtertiprack_50ul": [
+    {
+     "offset": [
+      14.25,
+      3.5,
+      11
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_tiprack_200ul": [
+    {
+     "offset": [
+      14.25,
+      3.5,
+      11
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_filtertiprack_200ul": [
+    {
+     "offset": [
+      14.25,
+      3.5,
+      11
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_tiprack_1000ul": [
+    {
+     "offset": [
+      14.25,
+      3.5,
+      11
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_filtertiprack_1000ul": [
+    {
+     "offset": [
+      14.25,
+      3.5,
+      11
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_tall_adapter": [
+    {
+     "offset": [
+      14.06,
+      3.31,
+      11.22
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/tips/flex_empty_tiprack_20ul": [
+    {
+     "offset": [
+      14.25,
+      3.5,
+      11
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/tips/flex_empty_tiprack_50ul": [
+    {
+     "offset": [
+      14.25,
+      3.5,
+      11
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/tips/flex_empty_tiprack_200ul": [
+    {
+     "offset": [
+      14.25,
+      3.5,
+      11
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/tips/flex_empty_tiprack_1000ul": [
+    {
+     "offset": [
+      14.25,
+      3.5,
+      11
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/tips/opentrons_flex_96_tiprack_200ul": {
+   "R04/tips/opentrons_flex_tiprack_lid": [
+    {
+     "offset": [
+      0,
+      0,
+      84.75
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R03/modules/temperature_module_v2_left": {
+   "R04/temperature/temperature_24_tube_block": [
+    {
+     "offset": [
+      0,
+      0,
+      9
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/temperature/opentrons_96_well_aluminum_block": [
+    {
+     "offset": [
+      0,
+      0,
+      9
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/temperature/opentrons_96_deep_well_temp_mod_adapter": [
+    {
+     "offset": [
+      0.125,
+      0.25,
+      9
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/temperature/opentrons_aluminum_flat_bottom_plate": [
+    {
+     "offset": [
+      -3,
+      -3,
+      9
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/other/opentrons_calibration_adapter_temperature_module": [
+    {
+     "offset": [
+      0.13,
+      0.25,
+      9
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R03/modules/temperature_module_v2_right": {
+   "R04/temperature/temperature_24_tube_block": [
+    {
+     "offset": [
+      0,
+      0,
+      9
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/temperature/opentrons_96_well_aluminum_block": [
+    {
+     "offset": [
+      0,
+      0,
+      9
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/temperature/opentrons_96_deep_well_temp_mod_adapter": [
+    {
+     "offset": [
+      0.125,
+      0.25,
+      9
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/temperature/opentrons_aluminum_flat_bottom_plate": [
+    {
+     "offset": [
+      -3,
+      -3,
+      9
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/other/opentrons_calibration_adapter_temperature_module": [
+    {
+     "offset": [
+      0.13,
+      0.25,
+      9
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/temperature/temperature_24_tube_block": {
+   "R04/temperature/nest_1p5ml_snapcap_tube_reference": [
+    {
+     "offset": [
+      20.75,
+      68.62,
+      5.35
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/temperature/opentrons_96_well_aluminum_block": {
+   "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      6.25
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/temperature/opentrons_96_deep_well_temp_mod_adapter": {
+   "R04/core/nest_96_wellplate_2ml_deep": [
+    {
+     "offset": [
+      -0.125,
+      -0.25,
+      5.3
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/temperature/opentrons_aluminum_flat_bottom_plate": {
+   "R04/core/nest_96_wellplate_200ul_flat": [
+    {
+     "offset": [
+      3,
+      3,
+      5.65
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R03/modules/flex_heater_shaker_module_v1_left": {
+   "R04/shaker/opentrons_96_pcr_adapter": [
+    {
+     "offset": [
+      8.5,
+      5.5,
+      18.95
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/shaker/opentrons_96_deep_well_adapter": [
+    {
+     "offset": [
+      6.9,
+      3.9,
+      18.95
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/shaker/opentrons_96_flat_bottom_adapter": [
+    {
+     "offset": [
+      8.5,
+      5.5,
+      18.95
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/shaker/opentrons_universal_flat_adapter": [
+    {
+     "offset": [
+      8.5,
+      5.5,
+      18.95
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/shaker/opentrons_universal_flat_adapter_type_b": [
+    {
+     "offset": [
+      8.5,
+      5.5,
+      18.95
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/other/opentrons_calibration_adapter_heatershaker_module": [
+    {
+     "offset": [
+      8.5,
+      5.5,
+      18.95
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R03/modules/flex_heater_shaker_module_v1_right": {
+   "R04/shaker/opentrons_96_pcr_adapter": [
+    {
+     "offset": [
+      8.5,
+      5.5,
+      18.95
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/shaker/opentrons_96_deep_well_adapter": [
+    {
+     "offset": [
+      6.9,
+      3.9,
+      18.95
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/shaker/opentrons_96_flat_bottom_adapter": [
+    {
+     "offset": [
+      8.5,
+      5.5,
+      18.95
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/shaker/opentrons_universal_flat_adapter": [
+    {
+     "offset": [
+      8.5,
+      5.5,
+      18.95
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/shaker/opentrons_universal_flat_adapter_type_b": [
+    {
+     "offset": [
+      8.5,
+      5.5,
+      18.95
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/other/opentrons_calibration_adapter_heatershaker_module": [
+    {
+     "offset": [
+      8.5,
+      5.5,
+      18.95
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/shaker/opentrons_96_pcr_adapter": {
+   "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": [
+    {
+     "offset": [
+      -8.5,
+      -5.5,
+      2.9
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": [
+    {
+     "offset": [
+      -8.5,
+      -5.5,
+      3.65
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/shaker/opentrons_96_deep_well_adapter": {
+   "R04/core/nest_96_wellplate_2ml_deep": [
+    {
+     "offset": [
+      -6.9,
+      -3.9,
+      1.25
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/shaker/opentrons_96_flat_bottom_adapter": {
+   "R04/core/nest_96_wellplate_200ul_flat": [
+    {
+     "offset": [
+      -8.5,
+      -5.5,
+      1.2
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/shaker/opentrons_universal_flat_adapter": {
+   "R04/core/corning_384_wellplate_112ul_flat": [
+    {
+     "offset": [
+      -8.5,
+      -5.5,
+      3.68
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R03/modules/flex_thermocycler_module_v2": {
+   "R04/other/opentrons_calibration_adapter_thermocycler_module": [
+    {
+     "offset": [
+      -14.13,
+      70.71,
+      -0.04
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": [
+    {
+     "offset": [
+      -20.005,
+      67.96,
+      0.16
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": [
+    {
+     "offset": [
+      -20.005,
+      67.96,
+      0.26
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/other/opentrons_flex_deck_riser": {
+   "R04/other/opentrons_tough_pcr_auto_sealing_lid": [
+    {
+     "offset": [
+      6.125,
+      6.125,
+      21.0
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/other/ev_resin_tips_flex_short_adapter": {
+   "R04/other/nest_1_reservoir_195ml": [
+    {
+     "offset": [
+      0.19,
+      0.19,
+      24.1
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/other/nest_1_reservoir_195ml": {
+   "R04/other/ev_resin_tips_flex_96_labware": [
+    {
+     "offset": [
+      0,
+      0,
+      8.9
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/other/ev_resin_tips_flex_tall_adapter": {
+   "R04/other/nest_1_reservoir_195ml": [
+    {
+     "offset": [
+      0.19,
+      0.19,
+      40.1
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/other/opentrons_tough_pcr_auto_sealing_lid": {
+   "R04/other/opentrons_tough_pcr_auto_sealing_lid": [
+    {
+     "offset": [
+      0,
+      0,
+      6.308
+     ],
+     "port": "work",
+     "maxStack": 5
+    }
+   ]
+  },
+  "R03/plates/flex_deck_tile_col_1": {
+   "R04/core/nest_96_wellplate_200ul_flat": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/corning_384_wellplate_112ul_flat": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_2ml_deep": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_tiprack_adapter": [
+    {
+     "offset": [
+      -14.25,
+      -3.5,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/opentrons_flex_deck_riser": [
+    {
+     "offset": [
+      -6.125,
+      -6.125,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_short_adapter": [
+    {
+     "offset": [
+      -0.19,
+      -0.19,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_tall_adapter": [
+    {
+     "offset": [
+      -0.19,
+      -0.19,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/nest_1_reservoir_195ml": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ]
+  },
+  "R03/plates/flex_deck_tile_col_2": {
+   "R04/core/nest_96_wellplate_200ul_flat": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/corning_384_wellplate_112ul_flat": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_2ml_deep": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_tiprack_adapter": [
+    {
+     "offset": [
+      -14.25,
+      -3.5,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/opentrons_flex_deck_riser": [
+    {
+     "offset": [
+      -6.125,
+      -6.125,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_short_adapter": [
+    {
+     "offset": [
+      -0.19,
+      -0.19,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_tall_adapter": [
+    {
+     "offset": [
+      -0.19,
+      -0.19,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/nest_1_reservoir_195ml": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ]
+  },
+  "R03/plates/flex_deck_tile_col_3": {
+   "R04/core/nest_96_wellplate_200ul_flat": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/corning_384_wellplate_112ul_flat": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_2ml_deep": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_tiprack_adapter": [
+    {
+     "offset": [
+      -14.25,
+      -3.5,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/opentrons_flex_deck_riser": [
+    {
+     "offset": [
+      -6.125,
+      -6.125,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_short_adapter": [
+    {
+     "offset": [
+      -0.19,
+      -0.19,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_tall_adapter": [
+    {
+     "offset": [
+      -0.19,
+      -0.19,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/nest_1_reservoir_195ml": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ]
+  },
+  "R03/plates/flex_staging_area_right_slot": {
+   "R04/core/nest_96_wellplate_200ul_flat": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    },
+    {
+     "offset": [
+      164,
+      0,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/core/corning_384_wellplate_112ul_flat": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    },
+    {
+     "offset": [
+      164,
+      0,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    },
+    {
+     "offset": [
+      164,
+      0,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_2ml_deep": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    },
+    {
+     "offset": [
+      164,
+      0,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    },
+    {
+     "offset": [
+      164,
+      0,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_tiprack_adapter": [
+    {
+     "offset": [
+      -14.25,
+      -3.5,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    },
+    {
+     "offset": [
+      149.75,
+      -3.5,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/other/opentrons_flex_deck_riser": [
+    {
+     "offset": [
+      -6.125,
+      -6.125,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    },
+    {
+     "offset": [
+      157.875,
+      -6.125,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_short_adapter": [
+    {
+     "offset": [
+      -0.19,
+      -0.19,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    },
+    {
+     "offset": [
+      163.81,
+      -0.19,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_tall_adapter": [
+    {
+     "offset": [
+      -0.19,
+      -0.19,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    },
+    {
+     "offset": [
+      163.81,
+      -0.19,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ],
+   "R04/other/nest_1_reservoir_195ml": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    },
+    {
+     "offset": [
+      164,
+      0,
+      14.5
+     ],
+     "port": "staging",
+     "label": "外侧扩展位"
+    }
+   ]
+  },
+  "R03/stacker/flex_stacker_gen1": {
+   "R04/core/nest_96_wellplate_200ul_flat": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/corning_384_wellplate_112ul_flat": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/nest_96_wellplate_2ml_deep": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/tips/opentrons_flex_96_tiprack_adapter": [
+    {
+     "offset": [
+      -14.25,
+      -3.5,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/opentrons_flex_deck_riser": [
+    {
+     "offset": [
+      -6.125,
+      -6.125,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_short_adapter": [
+    {
+     "offset": [
+      -0.19,
+      -0.19,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/ev_resin_tips_flex_tall_adapter": [
+    {
+     "offset": [
+      -0.19,
+      -0.19,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ],
+   "R04/other/nest_1_reservoir_195ml": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "label": "主槽位"
+    }
+   ]
+  },
+  "R03/modules/flex_magnetic_block_v1": {
+   "R04/core/nest_96_wellplate_2ml_deep": [
+    {
+     "offset": [
+      0.0,
+      0.0,
+      35.34
+     ],
+     "port": "work"
+    }
+   ],
+   "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": [
+    {
+     "offset": [
+      0.0,
+      0.0,
+      34.46
+     ],
+     "port": "work"
+    }
+   ]
+  },
+  "R04/tips/flex_empty_tiprack_20ul": {
+   "R04/tips/flex_tip_20ul": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "wellAnchors": true
+    }
+   ],
+   "R04/tips/flex_filter_tip_20ul": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "wellAnchors": true
+    }
+   ]
+  },
+  "R04/tips/flex_empty_tiprack_50ul": {
+   "R04/tips/flex_tip_50ul": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "wellAnchors": true
+    }
+   ],
+   "R04/tips/flex_filter_tip_50ul": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "wellAnchors": true
+    }
+   ]
+  },
+  "R04/tips/flex_empty_tiprack_200ul": {
+   "R04/tips/flex_tip_200ul": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "wellAnchors": true
+    }
+   ],
+   "R04/tips/flex_filter_tip_200ul": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "wellAnchors": true
+    }
+   ]
+  },
+  "R04/tips/flex_empty_tiprack_1000ul": {
+   "R04/tips/flex_tip_1000ul": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "wellAnchors": true
+    }
+   ],
+   "R04/tips/flex_filter_tip_1000ul": [
+    {
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "port": "work",
+     "wellAnchors": true
+    }
+   ]
+  },
+  "R03/vacuum/common/vacuum_carboy_holder": {
+   "R03/vacuum/common/vacuum_waste_carboy": [
+    {
+     "offset": [
+      0,
+      0,
+      15.02
+     ],
+     "port": "work",
+     "label": "瓶座"
+    }
+   ]
+  }
+ },
+ "labels": {
+  "R03/modules/temperature_module_v2_left": "温控模块 · 左装",
+  "R03/modules/temperature_module_v2_right": "温控模块 · 右装",
+  "R03/modules/flex_heater_shaker_module_v1_left": "热振模块 · 左装",
+  "R03/modules/flex_heater_shaker_module_v1_right": "热振模块 · 右装",
+  "R03/modules/flex_thermocycler_module_v2": "热循环模块",
+  "R03/modules/flex_magnetic_block_v1": "磁力架",
+  "R03/modules/absorbance_reader_v1": "吸光度读板器",
+  "R03/vacuum/QC/vacuum_module_v1": "负压模块 · QC",
+  "R03/vacuum/v10.1.0/vacuum_module_v1": "负压模块 · v10.1.0",
+  "R03/plates/flex_staging_area_right_slot": "右列扩展托板",
+  "R03/stacker/flex_stacker_gen1": "堆栈模块",
+  "R03/plates/flex_stacker_deck_plate": "堆栈专用托板",
+  "R03/chute/flex_waste_chute": "外置废料滑槽",
+  "R03/hepa/flex_hepa_uv_module": "HEPA/UV 顶置模块",
+  "R03/plates/flex_deck_tile_col_1": "标准甲板托板 · 第 1 列",
+  "R03/plates/flex_deck_tile_col_2": "标准甲板托板 · 第 2 列",
+  "R03/plates/flex_deck_tile_col_3": "标准甲板托板 · 第 3 列",
+  "R04/core/corning_384_wellplate_112ul_flat": "Corning 384 孔平底板 · 112 µL",
+  "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": "NEST 全裙边 PCR 板 · 100 µL",
+  "R04/core/nest_96_wellplate_200ul_flat": "NEST 96 孔平底板 · 200 µL",
+  "R04/core/nest_96_wellplate_2ml_deep": "NEST 96 孔深孔板 · 2 mL",
+  "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": "Opentrons Tough 全裙边 PCR 板 · 200 µL",
+  "R04/tips/opentrons_flex_96_tiprack_adapter": "Flex 96 通道枪头盒适配架",
+  "R04/tips/opentrons_flex_tiprack_lid": "Flex 枪头盒透明盖",
+  "R04/tips/flex_empty_tiprack_20ul": "20 µL 空枪头盒",
+  "R04/tips/opentrons_flex_96_tiprack_20ul": "20 µL 无滤芯枪头盒",
+  "R04/tips/flex_tip_20ul": "20 µL 无滤芯枪头",
+  "R04/tips/opentrons_flex_96_filtertiprack_20ul": "20 µL 带滤芯枪头盒",
+  "R04/tips/flex_filter_tip_20ul": "20 µL 滤芯枪头",
+  "R04/tips/flex_empty_tiprack_50ul": "50 µL 空枪头盒",
+  "R04/tips/opentrons_flex_96_tiprack_50ul": "50 µL 无滤芯枪头盒",
+  "R04/tips/flex_tip_50ul": "50 µL 无滤芯枪头",
+  "R04/tips/opentrons_flex_96_filtertiprack_50ul": "50 µL 带滤芯枪头盒",
+  "R04/tips/flex_filter_tip_50ul": "50 µL 滤芯枪头",
+  "R04/tips/flex_empty_tiprack_200ul": "200 µL 空枪头盒",
+  "R04/tips/opentrons_flex_96_tiprack_200ul": "200 µL 无滤芯枪头盒",
+  "R04/tips/flex_tip_200ul": "200 µL 无滤芯枪头",
+  "R04/tips/opentrons_flex_96_filtertiprack_200ul": "200 µL 带滤芯枪头盒",
+  "R04/tips/flex_filter_tip_200ul": "200 µL 滤芯枪头",
+  "R04/tips/flex_empty_tiprack_1000ul": "1000 µL 空枪头盒",
+  "R04/tips/opentrons_flex_96_tiprack_1000ul": "1000 µL 无滤芯枪头盒",
+  "R04/tips/flex_tip_1000ul": "1000 µL 无滤芯枪头",
+  "R04/tips/opentrons_flex_96_filtertiprack_1000ul": "1000 µL 带滤芯枪头盒",
+  "R04/tips/flex_filter_tip_1000ul": "1000 µL 滤芯枪头",
+  "R04/temperature/temperature_24_tube_block": "温控 · 24 孔微量管铝块",
+  "R04/temperature/opentrons_96_well_aluminum_block": "温控 · 96 孔 PCR 铝块",
+  "R04/temperature/opentrons_96_deep_well_temp_mod_adapter": "温控 · 96 深孔板铝座",
+  "R04/temperature/opentrons_aluminum_flat_bottom_plate": "温控 · Flex 平底板铝座",
+  "R04/temperature/nest_1p5ml_snapcap_tube_reference": "NEST · 1.5 mL 开盖微量管",
+  "R04/shaker/opentrons_96_pcr_adapter": "96 孔 PCR 热适配器",
+  "R04/shaker/opentrons_96_deep_well_adapter": "96 孔深孔板热适配器",
+  "R04/shaker/opentrons_96_flat_bottom_adapter": "96 孔平底板热适配器",
+  "R04/shaker/opentrons_universal_flat_adapter": "通用平底热适配器",
+  "R04/shaker/opentrons_universal_flat_adapter_type_b": "通用平底热适配器 Type B",
+  "R04/other/opentrons_calibration_adapter_heatershaker_module": "热振模块校准块",
+  "R04/other/opentrons_calibration_adapter_temperature_module": "温控模块校准块",
+  "R04/other/opentrons_calibration_adapter_thermocycler_module": "热循环模块校准块",
+  "R04/other/opentrons_flex_deck_riser": "Flex 叠盖增高架",
+  "R04/other/opentrons_tough_pcr_auto_sealing_lid": "Tough PCR 自密封盖",
+  "R04/other/nest_1_reservoir_195ml": "NEST 195 mL 单槽储液槽",
+  "R04/other/ev_resin_tips_flex_short_adapter": "EV 树脂吸头矮底架",
+  "R04/other/ev_resin_tips_flex_tall_adapter": "EV 树脂吸头高底架",
+  "R04/other/ev_resin_tips_flex_96_labware": "EV 上适配器与 96 支 Evotip",
+  "R04/pipette/flex_96channel_200": "Flex 96 通道移液器 · 200 µL",
+  "R04/pipette/flex_96channel_1000": "Flex 96 通道移液器 · 1000 µL",
+  "R04/pipette/flex_96channel_mounting_plate": "Flex 96 通道机头双座安装板"
+ },
+ "source": "Opentrons deck definition v10.1.0; native R03 layout, R04 recipes, R05 device fit.",
+ "sideOrigin": [
+  667.21,
+  -20.01,
+  -23.72
+ ],
+ "frontOrigin": [
+  142.212,
+  -89.455,
+  410.755
+ ],
+ "coverOrigins": {
+  "D": [
+   668.57,
+   43,
+   72.28
+  ],
+  "C": [
+   668.57,
+   150,
+   72.28
+  ],
+  "B": [
+   668.57,
+   257,
+   72.28
+  ],
+  "A": [
+   668.57,
+   364,
+   72.28
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "root": "FLEX_LAB_DEVICE",
+  "occluders": [
+    "FLEX_BODY_MESH",
+    "R12_SIDE_COVER_LEFT_FRONT",
+    "R12_SIDE_COVER_LEFT_REAR",
+    "R12_SIDE_COVER_RIGHT_FRONT",
+    "R12_SIDE_COVER_RIGHT_REAR",
+    "R12_FLEX_FOOT_FL",
+    "R12_FLEX_FOOT_FR",
+    "R12_FLEX_FOOT_RL",
+    "R12_FLEX_FOOT_RR"
+  ],
+  "receiver": "RESIN_SLAB",
+  "xzBounds": [
+    -0.37558996093273167,
+    -0.7777119369506836,
+    0.8400137515068055,
+    0.25767743003368376
+  ],
+  "baseY": -0.153,
+  "radius": 0.16,
+  "samplesPerTexel": 96,
+  "size": [
+    240,
+    206
+  ],
+  "triangles": 10511,
+  "encoding": "linear grayscale visibility, white = unoccluded"
+}

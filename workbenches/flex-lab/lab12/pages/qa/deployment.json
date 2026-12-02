@@ -1,0 +1,19 @@
+{
+  "scope": "Release stream with independent joystick and secondary-touch buttons, staged and compared to the offline archive. The HTTPS first-frame and network-behavior run used an earlier R12.3 integration candidate.",
+  "release": "R12.3",
+  "route": "/flex-twin-studio/flex-lab/",
+  "htmlBytes": 6106477,
+  "sourceAndDeployedHTMLsha256": "60bec464533a44f8fc1cef861d292984f640b8a75c8f3cda9f721235a9af86f4",
+  "joystickControl": [
+    "div",
+    "group",
+    "移动摇杆，按住并向任意方向拖动"
+  ],
+  "modelCount": 129,
+  "manifestSHA256": "cb9d6a9bcb3af8b207b79af39bc99e7eb292923cb1d4cfdd2b59ab53d9fac733",
+  "studioHDRSHA256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+  "thirdPartyNoticesSHA256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+  "rootIndexSHA256": "c61186ee81a4f09bfd7e4b6cacd08d6cfb499baa600fdb9977667b69ed6836d2",
+  "deployedFileBytes": 524908758,
+  "matchesStreamInOfflineArchive": true
+}

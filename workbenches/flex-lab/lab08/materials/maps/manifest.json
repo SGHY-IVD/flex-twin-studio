@@ -1,0 +1,131 @@
+{
+  "blender": "4.3.2",
+  "tile_mm": 32,
+  "maps": {
+    "coat_graphite_orm.png": {
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "3cf00869a2ab7bd83ad462e44f42447ae5505ff4909df28e0db1310446db3d8e",
+      "bake": "Cycles ROUGHNESS",
+      "roughness_p5_p50_p95": [
+        0.347,
+        0.39,
+        0.434
+      ],
+      "metallic": 0
+    },
+    "coat_graphite_normal.png": {
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "647d5a7fee5b788f10f0b454f4cfd507ac2fe3ce72a43421e84f3bbc629bdacd",
+      "bake": "Cycles NORMAL, tangent +Y",
+      "height_range_um": 36,
+      "tilt_p50_p95_deg": [
+        1.811,
+        3.874
+      ]
+    },
+    "coat_light_orm.png": {
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "e2bbce311acd92a9aa9dcccfee29176a54bea809de4bc4dc75888a09a91d7e9d",
+      "bake": "Cycles ROUGHNESS",
+      "roughness_p5_p50_p95": [
+        0.312,
+        0.3499,
+        0.3891
+      ],
+      "metallic": 0
+    },
+    "deck_machined_orm.png": {
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "68e363968f4eb696e0a1a9946e64b644a842cd257ed2131794367aeea2adc72a",
+      "bake": "Cycles ROUGHNESS",
+      "roughness_p5_p50_p95": [
+        0.2242,
+        0.2941,
+        0.3669
+      ],
+      "metallic": 0.98
+    },
+    "deck_machined_normal.png": {
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "61b6172cc0c0e2b46325d83db34651ebc485c1ac2618183a8df190444309b39e",
+      "bake": "Cycles NORMAL, tangent +Y",
+      "height_range_um": 22,
+      "tilt_p50_p95_deg": [
+        1.128,
+        2.186
+      ]
+    },
+    "aluminum_brushed_orm.png": {
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "ef636d2ca72af2ea10365e9b200e3b7a6797aa1e3fe4dd93dca358ba0ff567d2",
+      "bake": "Cycles ROUGHNESS",
+      "roughness_p5_p50_p95": [
+        0.214,
+        0.2694,
+        0.3268
+      ],
+      "metallic": 0.99
+    },
+    "bench_resin_orm.png": {
+      "size": [
+        768,
+        768
+      ],
+      "sha256": "1079814cccd8166679c9c20da267652353b9ab975f4fbbc7a31063e9c8f108a8",
+      "bake": "Cycles ROUGHNESS",
+      "roughness_p5_p50_p95": [
+        0.2998,
+        0.3448,
+        0.3915
+      ],
+      "metallic": 0,
+      "tile_within_96mm_uv": 3
+    },
+    "bench_resin_normal.png": {
+      "size": [
+        768,
+        768
+      ],
+      "sha256": "2e7ea66dbec2985ffef364cac4f5af2f50aab689f69b53d4201e34e37e74960f",
+      "bake": "Cycles NORMAL, tangent +Y",
+      "height_range_um": 31,
+      "tilt_p50_p95_deg": [
+        0.87,
+        1.84
+      ],
+      "tile_within_96mm_uv": 3
+    },
+    "tip_pp_orm.png": {
+      "size": [
+        16,
+        256
+      ],
+      "sha256": "41125a14638fa03a38fcf8b115825467dc98a93cadb1262d578db2e174b5bbee",
+      "bake": "Cycles ROUGHNESS",
+      "roughness_p5_p50_p95": [
+        0.2399,
+        0.2567,
+        0.3361
+      ],
+      "metallic": 0
+    }
+  }
+}

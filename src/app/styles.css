@@ -167,6 +167,13 @@ button {
   box-shadow: 0 0 22px rgba(91, 216, 255, 0.14);
 }
 
+.lab-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+
 .right-hud {
   position: absolute;
   top: 100px;

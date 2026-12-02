@@ -1,0 +1,914 @@
+{
+ "catalogCount": 128,
+ "loadedModels": 129,
+ "inputGlbBytes": 283469628,
+ "embeddedPayloadBytes": 42221322,
+ "pages": 351,
+ "distinctBinarySpans": 5291,
+ "environmentHash": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+ "assets": {
+  "room": {
+   "sha256": "ed80bdc9df04b29b80e6268b037f56ed463fe8149343c09c9fc56f68db377b79",
+   "binarySha256": "56d8b02b5ba3007936d9f30918c99a6aa791234d735d76150be4940836ca5248",
+   "nodes": 2614,
+   "animations": 0,
+   "images": 83
+  },
+  "R03/chute/flex_waste_chute": {
+   "sha256": "57dd20809a28245d7b003a2308a8f22184663c365975fa8137ddd47629e888e2",
+   "binarySha256": "ad1ef63ac60a03d2983176178433ae0aefa3c0c27b2cd70d61c37d1f68e8918d",
+   "nodes": 54,
+   "animations": 0,
+   "images": 12
+  },
+  "R03/chute/flex_waste_chute_cover": {
+   "sha256": "d348801ae14ba8fbf84ad8ce0fb4dfbcf3218705c090361bd1954b610d8c1226",
+   "binarySha256": "1ee05810de79fa9a1eed77e2e33346df67c032c1637adf4ed803d4482a68df32",
+   "nodes": 20,
+   "animations": 0,
+   "images": 3
+  },
+  "R03/chute/flex_waste_chute_front_half_panel": {
+   "sha256": "2fc374a28f064abdd45a60c6dc27808c3dba3417d7ce2a23aa0bf5d2733ba9b0",
+   "binarySha256": "a1cff9f2509ce0df564c4f994903d5bb92d34fdc60233355debcb8b92982d7a4",
+   "nodes": 30,
+   "animations": 0,
+   "images": 8
+  },
+  "R03/hepa/flex_hepa_uv_module": {
+   "sha256": "116edb681dfd6c93a97305bb20039716354e8e489ba70acf81fe9005492641ff",
+   "binarySha256": "9772e4bf7b6c59b8bef1db794f940149b311c39dc3657d967d063cd84e56895b",
+   "nodes": 149,
+   "animations": 3,
+   "images": 16
+  },
+  "R03/modules/absorbance_reader_v1": {
+   "sha256": "68de1a8c850e8b005a433d736293458017a63052c48facead579098a7f87969f",
+   "binarySha256": "b55441d286c2793c4dc595e5fe23fd9da71d85c4a42a05bdf52c53c6d1e66287",
+   "nodes": 63,
+   "animations": 0,
+   "images": 16
+  },
+  "R03/modules/flex_heater_shaker_module_v1_left": {
+   "sha256": "8f4185547503a3aae6f9973d6bfd5f43b97dadacf0d1079bb71532fa46d1a2e7",
+   "binarySha256": "5b147fcba0471368b9d51cde45e81a75729e69e2e9d78627f63bae41111f0ccc",
+   "nodes": 103,
+   "animations": 0,
+   "images": 16
+  },
+  "R03/modules/flex_heater_shaker_module_v1_right": {
+   "sha256": "fa18cdf95ff5c204ee56ac7406a4efc692ba5534a5ef7bad2f2604a1466ae11d",
+   "binarySha256": "5b147fcba0471368b9d51cde45e81a75729e69e2e9d78627f63bae41111f0ccc",
+   "nodes": 103,
+   "animations": 0,
+   "images": 16
+  },
+  "R03/modules/flex_magnetic_block_v1": {
+   "sha256": "e0d0e55bdb0910820333662a148652c149c89ee0546a1424a1bc6be003bd5fab",
+   "binarySha256": "4b4daa94ceb02e71e69dc8e0a2400856b9db54306893f12d8d8e35317e1d29a5",
+   "nodes": 239,
+   "animations": 1,
+   "images": 16
+  },
+  "R03/modules/flex_thermocycler_module_v2": {
+   "sha256": "aa5f4dbd098bc1a764542162f612847f182cba7e006c9ad0fe4f2401aa391776",
+   "binarySha256": "ea4f28e7a09698010180046272c135621454a655d9ebe06798bba748d53fdb6f",
+   "nodes": 108,
+   "animations": 0,
+   "images": 13
+  },
+  "R03/modules/opentrons_flex_lid_absorbance_plate_reader_module": {
+   "sha256": "7cfe87017f5650cdf7e41363b5b0f7f5e9c1fc7e732226eda6e705f3985ed417",
+   "binarySha256": "92aec9954a013a387cac0f37d4a179f45981fe4efd61aae769425325c11ff2d4",
+   "nodes": 29,
+   "animations": 0,
+   "images": 14
+  },
+  "R03/modules/temperature_module_v2_left": {
+   "sha256": "2de930cc69a5e840eb17e377b2b7de1abd8c04270fee2b268bc0069805dce7a1",
+   "binarySha256": "f5b4d959e9fd88a59cabe925722351ab084cfe1c94406bd94af10fc12a441171",
+   "nodes": 109,
+   "animations": 0,
+   "images": 13
+  },
+  "R03/modules/temperature_module_v2_right": {
+   "sha256": "260cf1a6ef61b5816c45d265dfc1f6282ce2c6c3c731007403783cb6c5dfe9fb",
+   "binarySha256": "b7a22ffb3b95e5c178c0e4aeaef884bffc18c41aae571541d4bc1de2f4ce32a8",
+   "nodes": 109,
+   "animations": 0,
+   "images": 13
+  },
+  "R03/plates/flex_deck_tile_col_1": {
+   "sha256": "d5e35a3a0f9cba7aeef9cf848bc65b7bf4f9ba733863564ec3e3842fdabffc92",
+   "binarySha256": "b118cd62a6aa199a6e6817488935c052387d4da54fe57682a64b670da4724770",
+   "nodes": 27,
+   "animations": 0,
+   "images": 9
+  },
+  "R03/plates/flex_deck_tile_col_2": {
+   "sha256": "98a68ab9c97584b31220f09e189610b4cd3c2ce942119753cb021e894cdd3bf8",
+   "binarySha256": "3458f11dd54f2e199c2405ab8c0d4c4bebdbfbb2c84a50a3fc3db80cfc06a72a",
+   "nodes": 27,
+   "animations": 0,
+   "images": 9
+  },
+  "R03/plates/flex_deck_tile_col_3": {
+   "sha256": "d4967739d4505c2231956736e5d75f4e3fa436ec68132cfcfbe9fcc1eae7e28a",
+   "binarySha256": "751a36a1a43a5e30862cfa45d43b90b2357c5b8b2005b3b240ae6f0643d04ab0",
+   "nodes": 27,
+   "animations": 0,
+   "images": 9
+  },
+  "R03/plates/flex_stacker_deck_plate": {
+   "sha256": "c7f85b989a60eb5deb0c4fb74a4b59b9055a3bc6b43d95841bd183e0a8c6a443",
+   "binarySha256": "cb29dcfceeecd8d21470d73e69b81b4854a2d88b5d38e3dec4230605f3d3546c",
+   "nodes": 40,
+   "animations": 0,
+   "images": 12
+  },
+  "R03/plates/flex_stacker_waste_chute_deck_plate": {
+   "sha256": "022d7cdb1d6ffeb31a2bd6db1834529ec32b142b9de239a40b731d62afea040b",
+   "binarySha256": "c019fe26da29d2fb4586fa7c84b6bd12249466ea0d376d9dad3d9343d057b261",
+   "nodes": 42,
+   "animations": 0,
+   "images": 6
+  },
+  "R03/plates/flex_staging_area_right_slot": {
+   "sha256": "b89cf11d9fb06b2024729ffa2560aeb9dbd055ece28e22b28254eba4fafc26b4",
+   "binarySha256": "beb756e3a227bd02d40a0080f54e01fbcfef63fb129665b35385bd51e80e1d70",
+   "nodes": 39,
+   "animations": 0,
+   "images": 12
+  },
+  "R03/plates/flex_waste_chute_deck_plate": {
+   "sha256": "0c60f552fcb87ea655b92e5228a68ec2dae4c98ac30443b0c6380bcd40a39976",
+   "binarySha256": "24288b97af39784dbf19bb606b916d1adf134b6b674433116647450ab3b602e1",
+   "nodes": 29,
+   "animations": 0,
+   "images": 6
+  },
+  "R03/plates/flex_waste_chute_staging_deck_plate": {
+   "sha256": "ab0e6a8568121aab04c2b5391d4f8367f0ab86dd14406ceb336e80f75045e736",
+   "binarySha256": "071928a475919302401920715b3a00345558e44baa1d7bb51787e7d6bbde6d11",
+   "nodes": 41,
+   "animations": 0,
+   "images": 12
+  },
+  "R03/robot/flex_gripper": {
+   "sha256": "60e31fd787f27a166478265c8b6d06c7c391f1efd62b5fece08f89bd37760c77",
+   "binarySha256": "f768509b05845e7b1cd1d23b88889fe57541551e4b06ebf0e2a886ad9a69a4f1",
+   "nodes": 15,
+   "animations": 0,
+   "images": 11
+  },
+  "R03/robot/flex_pipette_8ch": {
+   "sha256": "24a6cc9c521d10ae6a2e254584b47f865694e0c5ba518ddf064a7257c56a0159",
+   "binarySha256": "a27ff1e148cd91fa5b029a65aea0fe74ae3f9d175e2b8fbfb094f7385b05b331",
+   "nodes": 16,
+   "animations": 0,
+   "images": 11
+  },
+  "R03/robot/flex_pipette_single": {
+   "sha256": "eb27cb8a65b5bc98ca59a48bdd935bd24f38e8debb19597288e098adcf36dd4f",
+   "binarySha256": "fd48d5afdfdfffc67dd016cc87585333b3777d5cb29b9f9bcb70df57685c1e8f",
+   "nodes": 9,
+   "animations": 0,
+   "images": 11
+  },
+  "R03/robot/flex_robot_base_deck_rim_r02": {
+   "sha256": "1ee8a02d020da7ce8b41e0a7e750f2aa6b3fe161f9d6fd4e4e4e357412014bde",
+   "binarySha256": "640ad8d1972c6495a24cd8385794fba70e8be14226713513f3ece6981781ae1e",
+   "nodes": 30,
+   "animations": 0,
+   "images": 12
+  },
+  "R03/stacker/flex_stacker_gen1": {
+   "sha256": "e289c3417d98497f50300e3a6dd5720fec9241c04b8f27377094a1d43acdef85",
+   "binarySha256": "eb96452cb6086b391e2db0f5f5ccb0c7869311f487d4b1c1310a30deee4482a1",
+   "nodes": 142,
+   "animations": 2,
+   "images": 11
+  },
+  "R03/stacker/flex_stacker_labware_shuttle": {
+   "sha256": "256e6224f94dd8b3dc21451296cfc8c523db378051a8609a63fb9e15f5672546",
+   "binarySha256": "435ba904baf26874bbe0718a484e90d264dc6b7eef7429fbcf4e7e78c6ad185b",
+   "nodes": 24,
+   "animations": 0,
+   "images": 5
+  },
+  "R03/stacker/flex_stacker_power_data_hub": {
+   "sha256": "c2e2a86c0b2d67bb6f1ea846713fb94c863eea0cb3791475964a4b9f44639043",
+   "binarySha256": "9f82d0807e43bad240e7e6c1d039751b51e57fc7eddad6d31cbd40410cd7b6b3",
+   "nodes": 47,
+   "animations": 0,
+   "images": 8
+  },
+  "R03/vacuum/QC/vacuum_collar_short": {
+   "sha256": "c8f479b1122f80a637c49fbc45450617c7477066edbacb2a0a02396a387dfc44",
+   "binarySha256": "c835af69cf0bc38c12915e88663e738109edb3ac075e90bdc62c81493c498008",
+   "nodes": 23,
+   "animations": 0,
+   "images": 11
+  },
+  "R03/vacuum/QC/vacuum_collar_tall": {
+   "sha256": "6367e329e440ee3b697f5fe38974a9aa6913c3adbbdd78e262853ea999936f47",
+   "binarySha256": "0045f7103c488bca2c6ec3d39f429874bdb5fb86b9db00f080ba2a143661b38e",
+   "nodes": 23,
+   "animations": 0,
+   "images": 11
+  },
+  "R03/vacuum/QC/vacuum_hose_routing_example": {
+   "sha256": "707241e1087a0513bc6ebe2d907a15fecb52fe502abb32c7e1ad1d7523a3c823",
+   "binarySha256": "658c565d68b08e441a0090f9145aec54b5de1adccb5b574dbda4fd9d295c7b3f",
+   "nodes": 19,
+   "animations": 0,
+   "images": 3
+  },
+  "R03/vacuum/QC/vacuum_module_v1": {
+   "sha256": "2569d63dcaee2c5ea8495fc9c0d3d7f94d8e26266446ecfb7116b64193d16578",
+   "binarySha256": "58241add80bbd9ed4b2bca2566d697d593cdac6ddfb267fd422e6d22129419d8",
+   "nodes": 80,
+   "animations": 0,
+   "images": 12
+  },
+  "R03/vacuum/QC/vacuum_spacer_12_8mm": {
+   "sha256": "3c798f7f44b368d402c13d2158c8342690c89c45600c71d65721520dcf4a5a55",
+   "binarySha256": "cf2c3a2c598418bbe560fa9763c8ded109707ca807fe6948992f2344f862c8e3",
+   "nodes": 18,
+   "animations": 0,
+   "images": 3
+  },
+  "R03/vacuum/QC/vacuum_spacer_3_2mm": {
+   "sha256": "07ac65a28c2c755ba54fd7be51c9ac7e11a03eb2be413b83943ebed74a066852",
+   "binarySha256": "b11bc5246707674a49c98806f840da02931d176d5706d1e4e5b5321f5919e62f",
+   "nodes": 12,
+   "animations": 0,
+   "images": 3
+  },
+  "R03/vacuum/QC/vacuum_spacer_5_2mm": {
+   "sha256": "41e9f03d15893c7f0d6ad1a7b4db78aa02ae2292e6cbe8aff09b612b178f1b8a",
+   "binarySha256": "2794f8ce4f6709f20b5d8162c6152762679656c3f85dc94a65628a68bf1feedd",
+   "nodes": 12,
+   "animations": 0,
+   "images": 3
+  },
+  "R03/vacuum/QC/vacuum_spacer_7_25mm": {
+   "sha256": "77c263b747048be149da6ff21f63b6abfeec760a0469c6af4e42b2dcddb698bd",
+   "binarySha256": "5b62d44a775ab1166813e29ed347fc305407274717835bc605065180a34360f7",
+   "nodes": 12,
+   "animations": 0,
+   "images": 3
+  },
+  "R03/vacuum/common/vacuum_carboy_holder": {
+   "sha256": "a42983c7ddf2a5b9c048e27c02aba2ec33d77c7da14e3f0024385cf871249d01",
+   "binarySha256": "398e9cf2a5a080313153f3e1ed0bb0a4196030ca9339ac73ff78cdd59f82514d",
+   "nodes": 23,
+   "animations": 0,
+   "images": 8
+  },
+  "R03/vacuum/common/vacuum_control_box": {
+   "sha256": "bfb700fb83cfddbfded72c7e2a3c42d145bb01f2d1aafd81c9e5449da48b36d2",
+   "binarySha256": "90de9fb95ddd3dc3587cc544a08c74d4fed41e3366f021b9a5284ebf7a6005fb",
+   "nodes": 43,
+   "animations": 0,
+   "images": 10
+  },
+  "R03/vacuum/common/vacuum_support_grid_384": {
+   "sha256": "fa9618b3be5667bbf80d35a48592bf40710d0d50a362628469f3118ac6b90050",
+   "binarySha256": "62dd1f2c421d9a5cc66491362cf463f2bec9fd53fdfe42254277805af6aeadc5",
+   "nodes": 11,
+   "animations": 0,
+   "images": 3
+  },
+  "R03/vacuum/common/vacuum_support_grid_96": {
+   "sha256": "82e899efbd67b3c1a15032a2455a2081b229f64d2f6f43d628e85ff58e9d68b0",
+   "binarySha256": "b8b9c1eadc260a3693e5f3fd9270b2070dd0821655bb9243062966cb4a85110c",
+   "nodes": 11,
+   "animations": 0,
+   "images": 3
+  },
+  "R03/vacuum/common/vacuum_waste_carboy": {
+   "sha256": "37dca668c1e275d6106c988efcc9f836ff42da003fec4afe724b3fbad329b6cf",
+   "binarySha256": "7253f1ab5dc3b739030db90a98c21aa9a1f74cb26abdca435c14dc0f5c933e0f",
+   "nodes": 28,
+   "animations": 0,
+   "images": 10
+  },
+  "R03/vacuum/v10.1.0/vacuum_collar_short": {
+   "sha256": "56adb7f4bb32c7d6ee38ef12901802b41351ba76feb215d4027e989b5d849389",
+   "binarySha256": "f06e5a219c0b3e519608471285a8f5ea4674f6b38a07dc68cac3c5a778df51a4",
+   "nodes": 23,
+   "animations": 0,
+   "images": 11
+  },
+  "R03/vacuum/v10.1.0/vacuum_collar_tall": {
+   "sha256": "a7dfbd32a17cefdd11b379b94ccf8f13303e697eef5e406d51049dcce1b2a656",
+   "binarySha256": "02a4e307f2eba11e383e36371009382045302aa13b5a39d74824da8bfa6af09f",
+   "nodes": 23,
+   "animations": 0,
+   "images": 11
+  },
+  "R03/vacuum/v10.1.0/vacuum_legacy_spacer_short": {
+   "sha256": "cb305347af5a18619c1f9e9bc63a1ed41aca8d328aa1e31d27abb4dbb61aed5d",
+   "binarySha256": "0467a9675f926d9e512b856efa1fcc2d62a7ddf3e1727a84de48c5c639c289a4",
+   "nodes": 22,
+   "animations": 0,
+   "images": 6
+  },
+  "R03/vacuum/v10.1.0/vacuum_legacy_spacer_tall": {
+   "sha256": "25b31324f44b0bef7512e2c978fd77678b04d860509cf7352306027858fef424",
+   "binarySha256": "f9730bbe7ff4f2a5f60fd019aa4fdb0db05687600c81df6b90805079742e0494",
+   "nodes": 22,
+   "animations": 0,
+   "images": 6
+  },
+  "R03/vacuum/v10.1.0/vacuum_module_v1": {
+   "sha256": "41f7cf8ff8bbfdf74d6ebf87d1d5455fa3081d058adeec93e10b55d96b1d60a2",
+   "binarySha256": "b41f5fb1cce76f606adc9d1344d7f98dc242307f65afc2c436e72449e173dce7",
+   "nodes": 80,
+   "animations": 0,
+   "images": 12
+  },
+  "R03/windows/flex_stacker_right_lower_window": {
+   "sha256": "b84f67ef6849c01566efcc342c4d3cc48a72f5d7a91ce4926b8ad188ccf6a8e3",
+   "binarySha256": "d859f26a332a905d628f71dd4f2f25ed720c8971129749ea6eef21ef0ccd7cac",
+   "nodes": 34,
+   "animations": 0,
+   "images": 9
+  },
+  "R03/windows/flex_stacker_window_access_cover": {
+   "sha256": "ffc39b7102b1cefff95f8a56e3c3cdb8b00a9a43a0a86c2e3f58fd7576fb1af6",
+   "binarySha256": "98fb3a6fde54201723b5e286d299357055d4703db7c60465827c058613602181",
+   "nodes": 19,
+   "animations": 0,
+   "images": 11
+  },
+  "R04/core/corning_384_wellplate_112ul_flat": {
+   "sha256": "656eb1a25cd64d651000214d583e7e5b717ee3ccf4df7884fb01ebd823578717",
+   "binarySha256": "f6fb7395aa1a21ec3a03a402636c2b6cd98a885b37614a4639de0bcda43b0292",
+   "nodes": 1179,
+   "animations": 0,
+   "images": 5
+  },
+  "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": {
+   "sha256": "a0304124400a031e43a9a1af76bba17604f9231d4c813496dec15fdeec69d7c7",
+   "binarySha256": "9003c7866bc49d9e1158f12cf29aeaa3ef88d3590d4fbeef5db61c2a69df3721",
+   "nodes": 315,
+   "animations": 0,
+   "images": 5
+  },
+  "R04/core/nest_96_wellplate_200ul_flat": {
+   "sha256": "6dad1d3e0eba5d2b6338791a8ade8744b4d7594ba4d6ac85ed78f7e7a0cae3f7",
+   "binarySha256": "3729f929d5bd814261fee1b54d6ea2a6d871552f3d09a8b9be81e42d9293137b",
+   "nodes": 315,
+   "animations": 0,
+   "images": 5
+  },
+  "R04/core/nest_96_wellplate_2ml_deep": {
+   "sha256": "88d2956ac44fddafa704ebcb1f40ea83e078f9c2bea8ca512a111ae6a9439a66",
+   "binarySha256": "64d7f758434f2e2da3bd6d496f581fb3ae1493f063e326be2d78b692aebf1b5f",
+   "nodes": 315,
+   "animations": 0,
+   "images": 5
+  },
+  "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": {
+   "sha256": "1cbdd816be8358545af539b6b62776f8b976e5fc9c1ee0a409c3b15ba3e02002",
+   "binarySha256": "e346e0a4aa52658fbcc250a2a89434d88a98db2d85f50cc667683ffb797a8280",
+   "nodes": 315,
+   "animations": 0,
+   "images": 5
+  },
+  "R04/other/ev_resin_tips_flex_96_labware": {
+   "sha256": "cd4587d0eb974eb3161274d56f9233e1d89a7032bc424f3aef226e456591c54e",
+   "binarySha256": "e93badf4a87f1db6c74a45ec77b7e8104fc3e1a71f11b51c61d2be4f700ab63d",
+   "nodes": 898,
+   "animations": 0,
+   "images": 7
+  },
+  "R04/other/ev_resin_tips_flex_short_adapter": {
+   "sha256": "520f1359a722533f35d84c64930574eeba15b9af3f0732d3c42e3cc24a06e9b5",
+   "binarySha256": "545f5b6af546c36c7401ee98813fa47d53cdc1feff5c127faeaf126fb10f4d8a",
+   "nodes": 31,
+   "animations": 0,
+   "images": 6
+  },
+  "R04/other/ev_resin_tips_flex_tall_adapter": {
+   "sha256": "eae914cfd412a4751ddede57755f15171d530cfd9c9f95fb5b7057d0733d1687",
+   "binarySha256": "db82dad28c586b5242dfc0b908745e6f60eb8e261e7058fc0f88c53002005002",
+   "nodes": 31,
+   "animations": 0,
+   "images": 6
+  },
+  "R04/other/nest_1_reservoir_195ml": {
+   "sha256": "4190514254272995638ef55373770a9665ea3ae65ad7be9b38d7d72e299795e0",
+   "binarySha256": "3617bb3d3a6035394e7976d10e695eff07767d813e1305d81f27fedf8fccf6e0",
+   "nodes": 29,
+   "animations": 0,
+   "images": 3
+  },
+  "R04/other/opentrons_calibration_adapter_heatershaker_module": {
+   "sha256": "ca259e2f32766231aaf4db559d608f3feaf583d6026615344efdd4aec96f84c1",
+   "binarySha256": "ce2b765862b77af483c37c5e9d42e56864604123d12b680cb87c1a4fe1ff710d",
+   "nodes": 38,
+   "animations": 0,
+   "images": 9
+  },
+  "R04/other/opentrons_calibration_adapter_temperature_module": {
+   "sha256": "ccb344127d8ee0f87d013e142f3ec8ff995d28812d5cdec01291563a19c0129c",
+   "binarySha256": "23d8bbd0342e2f35633ad199b6507d6593f32f91d8b6b73ed60454e228b6ddb4",
+   "nodes": 37,
+   "animations": 0,
+   "images": 9
+  },
+  "R04/other/opentrons_calibration_adapter_thermocycler_module": {
+   "sha256": "6892e54999705c8eaeabf7c657ed204d6f31eb0ad82ace9971de1f2b3e00627c",
+   "binarySha256": "75d35652378d30064bdeb902463da1182e6eefa318b5162c082d6c6c9715087a",
+   "nodes": 38,
+   "animations": 0,
+   "images": 9
+  },
+  "R04/other/opentrons_flex_deck_riser": {
+   "sha256": "a7c83bd1eb281aa2729385dc2c540e7699088df72e157a0e66f643b9fe9e931d",
+   "binarySha256": "166f036db989623d456a6571d9ed0ede85bd0696e5bd3318446e8a460327cee2",
+   "nodes": 34,
+   "animations": 0,
+   "images": 6
+  },
+  "R04/other/opentrons_tough_pcr_auto_sealing_lid": {
+   "sha256": "28903fd2fcabc0341b18f263179d5ec3997e053b5da15f492b71881c9eb6ccba",
+   "binarySha256": "91b57870a6b5a39c0d0585bce67a0131f9983a8de8eb9e17df1c5c3662e95f39",
+   "nodes": 35,
+   "animations": 0,
+   "images": 5
+  },
+  "R04/pipette/flex_96channel_1000": {
+   "sha256": "335bee81ddf04c3df2a0645f53dfd94381645ff0a6f2aa213ddd7445c8616891",
+   "binarySha256": "d0c8682152397a4f41ae4eb94ce437b8740a1460afeefc83fb99bc85a9f503f7",
+   "nodes": 148,
+   "animations": 1,
+   "images": 19
+  },
+  "R04/pipette/flex_96channel_200": {
+   "sha256": "647322db57989a0a9db1baf83f9234e4880e1fdca75b7802ba9fd76721ff6709",
+   "binarySha256": "3db5b2771c9429e301e1f98d95998f80bf2e9ff137449a5d8907a8c9fe3773b0",
+   "nodes": 148,
+   "animations": 1,
+   "images": 19
+  },
+  "R04/pipette/flex_96channel_mounting_plate": {
+   "sha256": "d8ba8d7309445acce49915bc4b92c3ac8e8369a3f6d0a1a87bd17b8093c285f7",
+   "binarySha256": "0219819b7f0bca8f6ddac52a9fb61693f503c9f29a5a5683e38d27971f464b79",
+   "nodes": 18,
+   "animations": 0,
+   "images": 6
+  },
+  "R04/tips/flex_empty_tiprack_1000ul": {
+   "sha256": "6322f17846759810978ac54015cf339323d8c4b5cff6d694e922440df972a10e",
+   "binarySha256": "72cfcb9597283e16803d1778841f4e45f845e77fc2f8c1eb78500db5c26c1f29",
+   "nodes": 317,
+   "animations": 0,
+   "images": 9
+  },
+  "R04/tips/flex_empty_tiprack_200ul": {
+   "sha256": "dc88e681bb2bb541c8d70d93ba69030238b553e922713ece37248a08679625a6",
+   "binarySha256": "7d8683d6ad441a61ba7f77be643178440f2559bceeb8192e5247a51cad39c7e1",
+   "nodes": 317,
+   "animations": 0,
+   "images": 9
+  },
+  "R04/tips/flex_empty_tiprack_20ul": {
+   "sha256": "9d81da489f6e43c5454ca44f2ded800cc586f797735218d9bd43c13e4508d767",
+   "binarySha256": "45bab46b8c0198fdda7c1d6a2ab22cebf6121e2d7fbf08d26a2df82d715c686c",
+   "nodes": 317,
+   "animations": 0,
+   "images": 9
+  },
+  "R04/tips/flex_empty_tiprack_50ul": {
+   "sha256": "11f5bd156b8e06d2f3a10ac19c09b019ab7751fc075a7bc15aecfb6505f2b5a6",
+   "binarySha256": "59b3be39feaee61caa412780eef66b9d253ac6eaf239488c96e8588e8f977501",
+   "nodes": 317,
+   "animations": 0,
+   "images": 9
+  },
+  "R04/tips/flex_filter_tip_1000ul": {
+   "sha256": "954ed1c9cff1c0345a115fbbf492e5d151642868cdf6c3a3dad9f422b2f3461e",
+   "binarySha256": "5a388527288b5264c4ca0a8dea3a389ccebc3da519e63703aa65b2ee6146f6d0",
+   "nodes": 9,
+   "animations": 0,
+   "images": 5
+  },
+  "R04/tips/flex_filter_tip_200ul": {
+   "sha256": "6ed4a48e1a7305eac5edaef3e829a3541aeb9770a9f6a0c9bbdd1586da927ad0",
+   "binarySha256": "d171d6ca38c8c9f241ff6b31244ff4de6a13da6c43cc4937504c7fb590413acf",
+   "nodes": 9,
+   "animations": 0,
+   "images": 5
+  },
+  "R04/tips/flex_filter_tip_20ul": {
+   "sha256": "5406eb04142a111dfc1cf67dede346d7a02c3569df3b2be77f95a1714959e17a",
+   "binarySha256": "eb6d10f4d262adb634580df9b728958aeeb81dcc2f9d4a3bf163fa213c9ef8c9",
+   "nodes": 9,
+   "animations": 0,
+   "images": 5
+  },
+  "R04/tips/flex_filter_tip_50ul": {
+   "sha256": "2456c319ef9efc0b2c8d40e31525524aa594068cc1f197cfccbf50ffd1eded71",
+   "binarySha256": "285ff3056ee20968f7b6503860068712cd9c9e45382e311bb956212c566d4d99",
+   "nodes": 9,
+   "animations": 0,
+   "images": 5
+  },
+  "R04/tips/flex_tip_1000ul": {
+   "sha256": "4e7006806d040248aba3836b6c35ed7d6b91146966ebc972b10798e8eab01a4e",
+   "binarySha256": "8a9da3d0d1fd2fcc8fae976382dc7737db2ad5f552fd78108f92f11da20844d1",
+   "nodes": 8,
+   "animations": 0,
+   "images": 2
+  },
+  "R04/tips/flex_tip_200ul": {
+   "sha256": "e95f7bc674376a328ec261bf1f577697dcae215aafa98c87f3ab0b91ef923505",
+   "binarySha256": "8046cfaaaed0beb39bb2f42609acf7852dd5c554569b02ed41d4ddf6bc79acba",
+   "nodes": 8,
+   "animations": 0,
+   "images": 2
+  },
+  "R04/tips/flex_tip_20ul": {
+   "sha256": "6da514a139c6ddd541fef4090e0dd3e690935fc2841bdc566d6ee40bb38fffb1",
+   "binarySha256": "be5c2ec0a01e1231d15caeceb13cd8f34368c8ffbf84696ecb840457b46b44ee",
+   "nodes": 8,
+   "animations": 0,
+   "images": 2
+  },
+  "R04/tips/flex_tip_50ul": {
+   "sha256": "9eefa3734418ebb6a5990425e89a03e7c12df717eae6d619a78bb98916d536ef",
+   "binarySha256": "fe9bca6020f0efae4f4700d996e720a897b30fc9b9b93da8eee7eb8ef49a15b9",
+   "nodes": 8,
+   "animations": 0,
+   "images": 2
+  },
+  "R04/tips/opentrons_flex_96_filtertiprack_1000ul": {
+   "sha256": "d9f0851fcd6cb9391b3c0e067e9302b0c51e65fa613cd78a81939fb023799166",
+   "binarySha256": "d9214af65d39dbd08d0fe45a3c5b3521b3d35b10508643b7ae23eb85f011a282",
+   "nodes": 798,
+   "animations": 0,
+   "images": 11
+  },
+  "R04/tips/opentrons_flex_96_filtertiprack_200ul": {
+   "sha256": "3cab3bae3006ddcdf9f7606f3c5d5d562ddd72047bbc6938ac316f47c7d711a2",
+   "binarySha256": "43ddf448205ebb20b4db5f97abf8b590924dc9267844604a1fc2d9b0cd91508f",
+   "nodes": 798,
+   "animations": 0,
+   "images": 11
+  },
+  "R04/tips/opentrons_flex_96_filtertiprack_20ul": {
+   "sha256": "e68ed0da1739a3486e084ba9384f1591e96a7f7e993b20659e13568d3c1e5168",
+   "binarySha256": "d87c81cebd18153734608ebf2916d5b661331b9ba05a4b1595c177eaf440c7c0",
+   "nodes": 798,
+   "animations": 0,
+   "images": 11
+  },
+  "R04/tips/opentrons_flex_96_filtertiprack_50ul": {
+   "sha256": "2a40d7fccb412dd6bf4f86b13f7c59b8f74cb9f8f6816d3fbea495025b81b243",
+   "binarySha256": "2ad374e1457cfc4fd0c6988f23491af7ff21ee0b09705273d946eeb426ebe53f",
+   "nodes": 798,
+   "animations": 0,
+   "images": 11
+  },
+  "R04/tips/opentrons_flex_96_tiprack_1000ul": {
+   "sha256": "ed7a945c6b4e9871eb5f7773f17f795f4d97e0bfcbbb9debf7ea28022de29144",
+   "binarySha256": "bb10bf862299589d33a57dc9e7d781a0243db223e9db63a87b8266979c611ebd",
+   "nodes": 702,
+   "animations": 0,
+   "images": 11
+  },
+  "R04/tips/opentrons_flex_96_tiprack_200ul": {
+   "sha256": "934a50de22f74b594ff703589ed3dbd248023c2393db0e4f2eb9f003449d6d67",
+   "binarySha256": "3edd2df203a444f093edc160bbf9b5e0c09f4cfe749efbcd2f25b27ae616d6ad",
+   "nodes": 702,
+   "animations": 0,
+   "images": 11
+  },
+  "R04/tips/opentrons_flex_96_tiprack_20ul": {
+   "sha256": "68ae392406519dbabe881a0f9f15d81677100e8af9deec424c1707174f272ce2",
+   "binarySha256": "d18a2dfdbda1a5b82f8c1746c73994ee300394feac637cbd299c2d0a917967c4",
+   "nodes": 702,
+   "animations": 0,
+   "images": 11
+  },
+  "R04/tips/opentrons_flex_96_tiprack_50ul": {
+   "sha256": "63aae70f0c4b9f8aa2fdb3419b0963592c7fe2491970a1a67354a0f7327ccd83",
+   "binarySha256": "63c86b1a39ad45e967701fff6107fa62f079145ea5323f0aa3068f0bb3cd59e8",
+   "nodes": 702,
+   "animations": 0,
+   "images": 11
+  },
+  "R04/tips/opentrons_flex_96_tiprack_adapter": {
+   "sha256": "82df4e6980080f0db59eb12dd1fedec8ea764509093805e018c8c28767187224",
+   "binarySha256": "92dafa34983613ea4aceab54211d248cd636810455b42ca0fa339594232f6a5e",
+   "nodes": 56,
+   "animations": 0,
+   "images": 9
+  },
+  "R04/tips/opentrons_flex_tiprack_lid": {
+   "sha256": "7f274f9c16131263ac733b5fd5b8c458c5fbf669ff73ec0100351f68d97929a4",
+   "binarySha256": "8c1e916d680348ce0bfaf781afee7b19e7f3c166e1fadae3a46350e93b12dc6e",
+   "nodes": 16,
+   "animations": 0,
+   "images": 0
+  },
+  "R04/shaker/opentrons_96_deep_well_adapter": {
+   "sha256": "ddc300096340e3bfddf52c0a6d8db8ad1d5eed72b26e6fb7c8895ddd8860a66e",
+   "binarySha256": "af4ecc4cc8561b10102597820f5f62e8f9dc55bebf68b279f9c069c8da312b5d",
+   "nodes": 62,
+   "animations": 0,
+   "images": 3
+  },
+  "R04/shaker/opentrons_96_flat_bottom_adapter": {
+   "sha256": "4c290810b76ecfbf4635545a11612c0a22665161c95b45e529ec9242024f32f3",
+   "binarySha256": "975aeb8e8c26cdce76dc70274a20301392cb762f1ddf5fafcee500eed8ba6ecd",
+   "nodes": 61,
+   "animations": 0,
+   "images": 3
+  },
+  "R04/shaker/opentrons_96_pcr_adapter": {
+   "sha256": "6fab714d330027c856d9ffdee17bdccde6424a380e584c954e7db74197671c29",
+   "binarySha256": "8df46b90f5578ce89b3f78469726c5d8efdb0916bda61da1d12bfc2a2ed8976d",
+   "nodes": 214,
+   "animations": 0,
+   "images": 3
+  },
+  "R04/shaker/opentrons_universal_flat_adapter": {
+   "sha256": "fd1676b1212d22b4f20bbb92dadb62eca664e0e6afe3376e77dca6703aa616c8",
+   "binarySha256": "2f530caef08f3404447ef98f28efc0aca4b6c81f9d05755a9bbb63431b9db859",
+   "nodes": 19,
+   "animations": 0,
+   "images": 3
+  },
+  "R04/shaker/opentrons_universal_flat_adapter_type_b": {
+   "sha256": "7098d9735c8ad68aacb51a695961582df4a688ad84f46fcaa1c9c62b8c1a38a3",
+   "binarySha256": "5876d93f1b4d69fbfa17239ffe4d73834b4ac19e7b9f8ad2d84bb354681f1ed0",
+   "nodes": 20,
+   "animations": 0,
+   "images": 3
+  },
+  "R04/temperature/nest_1p5ml_snapcap_tube_reference": {
+   "sha256": "be395d0537065476e7ff27b4c0a88a2155dcfa4a9223cc0e5cbcb3e4008d203e",
+   "binarySha256": "24c52886096f24ecec7de48fd516a6f0187a66549f792321e91376fbc18b9040",
+   "nodes": 16,
+   "animations": 1,
+   "images": 3
+  },
+  "R04/temperature/opentrons_96_deep_well_temp_mod_adapter": {
+   "sha256": "5a734ea38ad39bb0fba428022a77d7759b5baffbb6039c22c9bcdc2dfb43c129",
+   "binarySha256": "da5c5406a805e3755d73762b3c8cbb492ed2e63d68b8b3f3a63ded9075eb87f1",
+   "nodes": 147,
+   "animations": 0,
+   "images": 3
+  },
+  "R04/temperature/opentrons_96_well_aluminum_block": {
+   "sha256": "00591ce6d5269b1521a783e386848de500c193dcfb1e67574f433102621591d5",
+   "binarySha256": "39a6e92fd500c968852ffaf9ef3fadb2c5a90c8b3603fae5fcc4092e59e5c49f",
+   "nodes": 205,
+   "animations": 0,
+   "images": 5
+  },
+  "R04/temperature/opentrons_aluminum_flat_bottom_plate": {
+   "sha256": "b00104fc7a1ab479d46e3ba8659b0b25d5f9338151d1ceb0bbd22b359fdd0c7a",
+   "binarySha256": "d0f056ee120407a70337e9048be42ed6674b4588c5d4c1285797fb57a547f699",
+   "nodes": 11,
+   "animations": 0,
+   "images": 3
+  },
+  "R04/temperature/temperature_24_tube_block": {
+   "sha256": "b5a8e6b3b9ca030ddab1aad8cf42dae6fcbfcf5cd7a104bfe62803ff77705061",
+   "binarySha256": "f0a571237e2c9d4a678fa47dd53582f6e0874a94c35e034723889b2fa0f56825",
+   "nodes": 59,
+   "animations": 0,
+   "images": 5
+  },
+  "R05/room/ceiling": {
+   "sha256": "334880cd1b5ba0039b6c0b44c44476649d5d6e5f3f973fb873f44361d0f3cc5b",
+   "binarySha256": "c08ac71711f56c36dec56460e38814c5f2019c8f73d1eaab47bab615cfc0c09a",
+   "nodes": 71,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/daylight_window": {
+   "sha256": "d32534933e347a9332a8b6356da93c4c392b858e53649df67f5c71b173e99bed",
+   "binarySha256": "1243617983eea2b128610803aa7e2422861a397f457eb667b75de7c7c1ecf5b3",
+   "nodes": 18,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/door": {
+   "sha256": "6a14a6a9cc6cc79f2a49eddf07fd66ba377c15970e049fde95f1ac4a82e8b0fe",
+   "binarySha256": "7e8c1b4aa9759910b9347221bc7225b7fd7ac784b71cd9297786eacc6958978a",
+   "nodes": 20,
+   "animations": 0,
+   "images": 8
+  },
+  "R05/room/floor": {
+   "sha256": "64d59703da02148333ca88d18fc77deceae1635527fa37e3a91bc88ec0d8307a",
+   "binarySha256": "a54a525fdc1c505d4fffb9068fcc02ffd751ea17c2ee7be5937f9291ea124615",
+   "nodes": 5,
+   "animations": 0,
+   "images": 3
+  },
+  "R05/room/instrument_bench_frame": {
+   "sha256": "4e9bd5705282c32f9c79b5b38c3460010c8c8915ade745ca0dee6ffb7dce0cf1",
+   "binarySha256": "7fd912db62beb58c90f32f35667bc6ecf5e0c3432bd6eab782dd8c8901cb96b0",
+   "nodes": 19,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/instrument_drawers": {
+   "sha256": "7dd318e5a742ee298c23b7705f60ff87e72eaabdee91d717aeda14e83bf918bc",
+   "binarySha256": "491d54b5e5d2081f1371c8b660f037fd195d62091a27a3fc2da17e483263f9ae",
+   "nodes": 28,
+   "animations": 0,
+   "images": 11
+  },
+  "R05/room/instrument_worktop": {
+   "sha256": "88ab8c107c0d5019aeb8b850199674bac4f77edc9c686cdbc009764ff4417888",
+   "binarySha256": "a2b0e8d467926a157a9b70ef754d4e0d64d830f65469b8beefcbea1ab037d22a",
+   "nodes": 10,
+   "animations": 0,
+   "images": 3
+  },
+  "R05/room/pipette_stand": {
+   "sha256": "559fecf79ca6f29b11304cfd58e3f5ac4ce4e6eec0c4084759c78e8a1211b13d",
+   "binarySha256": "7f4c5b1ee0a29c7ec5051a56536bcf9d2b0fe1eecbee1b914f1c40f52ce0adc4",
+   "nodes": 22,
+   "animations": 0,
+   "images": 20
+  },
+  "R05/room/room_back": {
+   "sha256": "d1c6a95bf77dc3baf982870a9d01d601a9856debcbef82cfd6ec2c6c5f1e7a5d",
+   "binarySha256": "7aefae8bfa59e3512e493d733754a37f3ad8a7abfcfea0f187350f637806ae65",
+   "nodes": 6,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/room_front": {
+   "sha256": "a3be15d3b092578890bdf3a776be133b1116cb061872e0bfadb6db910e13e785",
+   "binarySha256": "7aefae8bfa59e3512e493d733754a37f3ad8a7abfcfea0f187350f637806ae65",
+   "nodes": 6,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/room_left": {
+   "sha256": "0700eabe379cf76cd689ae956838422ae8f5de4ee75c6acb9544d498f0865897",
+   "binarySha256": "4685f82825211eb38e245d96408616778bdec884afa0ca3b17888f406f152c5b",
+   "nodes": 9,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/room_right": {
+   "sha256": "e3ea8dddfcc80abc83b434618b15bde1e11214a1a4da762864a1d9eedd6b8692",
+   "binarySha256": "66c703087fc8b113f219012ed25fc154c5a92211b538e2d775ba60ca05d53324",
+   "nodes": 9,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/service_raceway": {
+   "sha256": "8a5d8dcfd9b1170390f71969c5c97a98983b38419906470a6fb58214f319e7bc",
+   "binarySha256": "20c9c4172104fa14fbe84e3ea17460d1c092c2363e5b3e079460cb4c7082c2be",
+   "nodes": 21,
+   "animations": 0,
+   "images": 9
+  },
+  "R05/room/shelf": {
+   "sha256": "ac81087bf98d58742dc378d53778ce2419f30d516ac8d411fe951989ad079b5e",
+   "binarySha256": "fa3209200411d3bf007260287d95ac60e8205bfc1bfac9b4730f6ed05b235d01",
+   "nodes": 9,
+   "animations": 0,
+   "images": 3
+  },
+  "R05/room/shelf_bottle_0": {
+   "sha256": "3103686ad9b73ac2380e7ba417588f2a180b1de6f06a8f6e5b8a51b181139b70",
+   "binarySha256": "c63bf18154038d52d24c227d116a02bdacb6fc1c350b6516f65d00a9ce81dd6e",
+   "nodes": 26,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/shelf_bottle_1": {
+   "sha256": "fd077e619d92488e32ebac558e59dbe8178a6488330262380bb204f403d56917",
+   "binarySha256": "c63bf18154038d52d24c227d116a02bdacb6fc1c350b6516f65d00a9ce81dd6e",
+   "nodes": 26,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/shelf_bottle_2": {
+   "sha256": "a0d9a3106b2ce2b9701dd5bf5a2a82c8268423cb70e50b4fe561a8ad735e38a7",
+   "binarySha256": "6097f9761fb47b7882d7c5109aae30bccf33f0f25139d9113bb815ea0da971fd",
+   "nodes": 26,
+   "animations": 0,
+   "images": 9
+  },
+  "R05/room/shelf_bottle_3": {
+   "sha256": "d0329063ab8ceb377fe0e4eda908467a0bec880043cde80fa7743ce67596953f",
+   "binarySha256": "d7dda669f1b8ac52d4994800cc45b58a0a824b89341dd5fa91fa276ee679a765",
+   "nodes": 26,
+   "animations": 0,
+   "images": 9
+  },
+  "R05/room/shelf_bottle_4": {
+   "sha256": "7bfe0bdcc6ba29c288b5620d2ba9dad8f63b2d0b0b88e177274dd27add281ebb",
+   "binarySha256": "74aec4a4f25364f60bfa607c9bcf4da984909b458a8005fbcca6787b994aaffa",
+   "nodes": 26,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/shelf_bottle_5": {
+   "sha256": "8efa5637babcf13a9906f478b550a1eb165d462c40ed47ee273d9b59f38d556f",
+   "binarySha256": "91893a43906dae774f8a3d3e1646215dc64466599cffac5b3de1936fdebe60af",
+   "nodes": 26,
+   "animations": 0,
+   "images": 9
+  },
+  "R05/room/sink_basin": {
+   "sha256": "8fc3238a24af9743c4bafd621378c4d7bcf37dc1492b6776d4edaaf9fed9c87c",
+   "binarySha256": "68670725db1c3981d93cfc70e4253e90a7f704248b2c7f390840a914f508044c",
+   "nodes": 24,
+   "animations": 0,
+   "images": 11
+  },
+  "R05/room/sink_cabinet": {
+   "sha256": "4b6fd4440d008c1ff5dfd4ff612add79f0a9ec263da24eaf77784d19c8aec262",
+   "binarySha256": "ace4ee79ca71e751f4bc7ded82db5a460e830d9d18d8c5d20ab468206d1e534c",
+   "nodes": 19,
+   "animations": 0,
+   "images": 11
+  },
+  "R05/room/stool": {
+   "sha256": "b8a3dfbd6ee63cde5612f77b358caf2ec2dc47b8629f32c0488c156f57eaa00a",
+   "binarySha256": "3ec699564a7dcd1e9ce96c010311af004dcb33d4c709eaf385e39fd63225a86b",
+   "nodes": 28,
+   "animations": 0,
+   "images": 12
+  },
+  "R05/room/stop_pendant": {
+   "sha256": "a163a32bf3bc401a8feac37b48d8f0f76be3aed4762b5fe674632fbb30f730df",
+   "binarySha256": "46a3546498bb166af08ff499048ecdb242ea87a7c0a52bf907bd89615a6444fb",
+   "nodes": 11,
+   "animations": 0,
+   "images": 10
+  },
+  "R05/room/tall_cabinet": {
+   "sha256": "005fda234354a67da7991ed5aa68a06bb90b4814e1e062394d63c4328ec3eaea",
+   "binarySha256": "5c69ed2bf271b7a8eb10940c522b2a94b1246367c88bdc31eedb19db66e9915b",
+   "nodes": 20,
+   "animations": 0,
+   "images": 9
+  },
+  "R05/room/upper_cabinet": {
+   "sha256": "b125fdc8dcc58f4a79ef713c381940619e774a0bb4647990ae2a8b676165349e",
+   "binarySha256": "07d3651e0201859518b4402a07d903e0ec3232fd7a8df29cfc678f3c660957be",
+   "nodes": 13,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/wash_backsplash": {
+   "sha256": "690be4b26769a33c3dfd7d59f18b8bcf24e0d5ccaa3b7ffee0afcfb9381a8cbd",
+   "binarySha256": "05074ec2e0cf18fc4657be506ea044f7cbfb61e8fabe86c9bf45599f889cbbb6",
+   "nodes": 33,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/wash_bench_frame": {
+   "sha256": "b4e7c7b6784536a16e00f181b83e4401baf2c528b82506770010f7d829b2cc39",
+   "binarySha256": "fa8f1a42cbd5d97ba2a37faa42eb5d4fc284c41891d0928ec68b230c7e9c3842",
+   "nodes": 19,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/wash_bottle": {
+   "sha256": "363bb7b56fcb6d9f1b0d44b92f32dd1e15b2c3a3260febd782578aaf00288073",
+   "binarySha256": "f5f932a3f1cf397830cd57fd0fced32f938466ad33008c7c539f08be4a4f76cd",
+   "nodes": 8,
+   "animations": 0,
+   "images": 6
+  },
+  "R05/room/wash_drawers": {
+   "sha256": "1afceb016e001fc04d571aa3a95a3d9e00f40ba10eae74c34489b1c6cd2c2a05",
+   "binarySha256": "491d54b5e5d2081f1371c8b660f037fd195d62091a27a3fc2da17e483263f9ae",
+   "nodes": 28,
+   "animations": 0,
+   "images": 11
+  },
+  "R05/room/wash_worktop": {
+   "sha256": "3d974dc6882602dea0937857ae28704c320423b3544adebf1491718d659da2d3",
+   "binarySha256": "ae962bad52e9c961143b35e09ed9bd9fc715c4544a8576a464cb1e29f101ab33",
+   "nodes": 6,
+   "animations": 0,
+   "images": 3
+  },
+  "R05/device/flex": {
+   "sha256": "17c8582fea9b5fbfc9ea5150ea71dceb42b7aa8391faca39f50aedfe2fa06866",
+   "binarySha256": "6d44c01228bc1994b0875938196f6d3eb523f6047f2ba7811a3ebbf2689c4f0f",
+   "nodes": 1962,
+   "animations": 1,
+   "images": 44
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+  "sameSessionFinalRelease": {
+    "page": "Flex_Lab_R10.html",
+    "sha256": "d89bee5377f43a81f2a04a894c97c5217c79bd63832ab67a09adfec7d7514072",
+    "browser": "158.0.8127.0",
+    "renderer": "SwiftShader WebGL 2",
+    "cssViewport": [
+      820,
+      520
+    ],
+    "deviceScaleFactor": 0.45,
+    "offline": true,
+    "singleBrowserContext": true,
+    "passed": true,
+    "checks": [
+      {
+        "operation": "Select HEPA from the catalog, install at TOP, run fanOn and uvOn",
+        "observed": "Mounted instance exists at TOP; both normal UI commands executed."
+      },
+      {
+        "operation": "Power off and power on using the same instance action panel",
+        "observed": "Both commands executed; fanOn and uvOn could be run again in the same panel."
+      },
+      {
+        "operation": "Enter native Pointer Lock, aim at Flex front door and press E, then Escape",
+        "observed": "Pointer captured, door opened, Escape returned to orbit without capture."
+      },
+      {
+        "operation": "Select the mounted HEPA again and remove it",
+        "observed": "The light registry no longer resolved its former instance ID."
+      },
+      {
+        "operation": "Reselect the same HEPA from the catalog, inspect and choose UV on",
+        "observed": "All four light actions appeared. The ordinary action selector executed UV on. Preview UV state was blocked; UV 演示需要先将 HEPA/UV 模块装在机顶"
+      }
+    ],
+    "observedLightOptionValues": [
+      "light/uvOn",
+      "light/uvOff",
+      "light/fanOn",
+      "light/fanOff"
+    ],
+    "computedSelectorWidthCssPx": 211.640625,
+    "selectedInstanceInPreview": null,
+    "interlockMessage": "UV 演示需要先将 HEPA/UV 模块装在机顶",
+    "timing": {
+      "clock": "DOMContentLoaded session performance.now(), rounded milliseconds",
+      "singleAssetModeAtMs": 79517,
+      "lightOptionsAndLoaderHiddenAtMs": 80539,
+      "msToPopulate": 1022,
+      "selectorOperationSecondsAfterRendererResponded": 0.09,
+      "executeSecondsAfterRendererResponded": 0.09,
+      "interlockAssertionSeconds": 0.02,
+      "observation": "The released page installed the light options and hid its loader together. A normal DevTools state/layout read queued immediately after preview registration then waited roughly three minutes while the software-rendered first inspection view was being prepared. The selector itself responded promptly afterward. This run did not isolate shader compilation from other first-frame or GPU-process work."
+    },
+    "gpuContextEvents": [],
+    "pageErrors": [],
+    "externalNetwork": []
+  },
+  "mountedCandidate": {
+    "page": "Flex_Lab_R10.html",
+    "sha256": "a3f3fe0f0e2225a11d55f0dc338d901972e15812d11a00d3a5801a597f20efd4",
+    "browser": "Chromium 158, SwiftShader",
+    "checks": [
+      "normal mount on TOP, front-panel fan and UV commands independently on",
+      "mechanism power-off removes UV and fan emission",
+      "native first-person front-door operation trips UV only",
+      "removal discards the circuit state"
+    ],
+    "note": "Four mounted-path checks passed in the initial session. Its later action-selector wait on the loose model timed out."
+  },
+  "freshReleaseSession": {
+    "page": "Flex_Lab_R10.html",
+    "sha256": "d89bee5377f43a81f2a04a894c97c5217c79bd63832ab67a09adfec7d7514072",
+    "browser": "158.0.8127.0",
+    "checks": [
+      "loose HEPA preview denies activation via normal action selector"
+    ]
+  },
+  "shortSequenceFinalRelease": {
+    "sha256": "d89bee5377f43a81f2a04a894c97c5217c79bd63832ab67a09adfec7d7514072",
+    "deviceScaleFactor": 0.22,
+    "sequence": "Install HEPA on TOP, select installed instance, remove, reselect from catalog, inspect, select and execute UV on.",
+    "passed": true,
+    "timingMs": {
+      "enterInspect": 56724,
+      "lightOptionsPresentAndLoaderHidden": 57365,
+      "optionsPopulatedIn": 641,
+      "firstViewLongTaskStart": 57380,
+      "firstViewLongTaskDuration": 37361,
+      "matchingAnimationFrameGap": 37364,
+      "selectorAfterFirstFrame": 20
+    },
+    "interpretation": "The action menu already contained all four lamp states 15 ms before the 37.361 s main-thread long task. The requestAnimationFrame gap was 37.364 s. WebGL calls sampled in isolation do not account for the full stall, so the exact work inside the first render is undetermined.",
+    "pageErrors": [],
+    "externalNetwork": [],
+    "gpuContextEvents": []
+  }
+}

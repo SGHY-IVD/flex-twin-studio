@@ -1,0 +1,59 @@
+{
+  "html": "Flex_Lab_R09.html",
+  "sha256": "57010d9131d9710f879741394b739ddaea426f3de9d4243da8cab5f345299360",
+  "fileURI": true,
+  "offline": true,
+  "persistence": "two Chromium processes; same fresh persistent profile and file URI",
+  "externalRequests": [],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "chromium": "158.0.8127.0",
+  "initial": {
+    "threeRevision": "187",
+    "catalog": 128,
+    "installed": 8,
+    "calls": 2464,
+    "lightmap": {
+      "count": 98,
+      "expected": 98,
+      "missing": [],
+      "channel": 2,
+      "scale": 2.375
+    },
+    "benchContact": true
+  },
+  "photoWidth": 1440,
+  "walkDisplaced": true,
+  "mounted": [
+    {
+      "id": "placed-4",
+      "assetId": "R03/modules/flex_magnetic_block_v1",
+      "slot": "A2",
+      "parentId": null
+    }
+  ],
+  "restored": [
+    {
+      "id": "placed-4",
+      "assetId": "R03/modules/flex_magnetic_block_v1",
+      "slot": "A2",
+      "parentId": null
+    }
+  ],
+  "afterRemoval": [],
+  "thermalLid": {
+    "clip": "thermalLid",
+    "playing": true,
+    "changedCanvasPixels": 21209,
+    "samplePixels": 56870,
+    "channelThreshold": 8
+  },
+  "export": {
+    "filename": "R03_modules_flex_thermocycler_module_v2_R09.glb",
+    "bytes": 5584224,
+    "sha256": "06a85ecdf92cda9d29c14d5d66561a2e8e9be1d646c0a31b52b275415fd286ed",
+    "nodes": 108,
+    "engineeringNodes": 1,
+    "embeddedBuffersAndImages": true
+  }
+}

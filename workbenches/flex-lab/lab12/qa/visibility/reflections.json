@@ -1,0 +1,82 @@
+{
+  "before": "R12.1",
+  "after": "R12.2",
+  "workingDeck": "12 installed items, closed windows, 560 x 350. Counts exclude areas overlapping the other tested items. Each counted pixel shifts by at least 12/255 when removing the labware.",
+  "views": {
+    "front": {
+      "existing-deep96": [
+        2848,
+        2848
+      ],
+      "existing-flat96": [
+        468,
+        460
+      ],
+      "placed-4": [
+        510,
+        510
+      ],
+      "placed-7": [
+        26,
+        26
+      ]
+    },
+    "left": {
+      "existing-deep96": [
+        284,
+        278
+      ],
+      "existing-flat96": [
+        998,
+        984
+      ],
+      "placed-4": [
+        2348,
+        2343
+      ],
+      "placed-7": [
+        8,
+        8
+      ]
+    },
+    "oblique": {
+      "existing-deep96": [
+        1822,
+        1818
+      ],
+      "existing-flat96": [
+        0,
+        0
+      ],
+      "placed-4": [
+        160,
+        159
+      ],
+      "placed-7": [
+        24,
+        24
+      ]
+    }
+  },
+  "workingDeckAddedInstances": {
+    "placed-4": "B1 deep-well plate",
+    "placed-7": "B2 rack, H1 tip"
+  },
+  "studio": {
+    "size": [
+      564,
+      356
+    ],
+    "incidenceDegrees": 63.4,
+    "probe": "Same R05 full robot, studio HDR, camera and exposure. Disable only indirect specular on window faces and count changed pixels with max RGB difference > 8/255.",
+    "beforeAndAfter": [
+      51,
+      106998
+    ],
+    "hiddenFaceDifferencePixels": 0,
+    "drawCallsBeforeAndAfter": [
+      539,
+      539
+    ]
+  }
+}

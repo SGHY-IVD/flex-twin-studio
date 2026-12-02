@@ -1,0 +1,48 @@
+[
+  {
+    "asset": "R04/pipette/flex_96channel_200",
+    "preservedNodeCount": 244,
+    "preservedAnimationCount": 3,
+    "rearGuideFloorZmm": 16.5,
+    "rearPositionSignature": "0b1316f08dafc99bcd8f24faced8cf83749aa2ece02c51de5bc722c75d7bae01",
+    "preservedRackReceiverCount": 4
+  },
+  {
+    "asset": "R04/pipette/flex_96channel_1000",
+    "preservedNodeCount": 244,
+    "preservedAnimationCount": 3,
+    "rearGuideFloorZmm": 16.5,
+    "rearPositionSignature": "0b1316f08dafc99bcd8f24faced8cf83749aa2ece02c51de5bc722c75d7bae01",
+    "preservedRackReceiverCount": 4
+  },
+  {
+    "asset": "R04/pipette/flex_96channel_mounting_plate",
+    "preservedNodeCount": 18,
+    "preservedAnimationCount": 0,
+    "forwardPinEndZmm": 15.25,
+    "guideFloorClearanceMM": 1.25,
+    "bridgePositionSignature": "4c5b8275f440475eb185857b583c4c69a7d58bb76bed3062717eceef7b9a96ab"
+  },
+  {
+    "asset": "room",
+    "preservedNodeCount": 2710,
+    "preservedAnimationCount": 4,
+    "rearGuideFloorZmm": 16.5,
+    "rearPositionSignature": "0b1316f08dafc99bcd8f24faced8cf83749aa2ece02c51de5bc722c75d7bae01",
+    "preservedRackReceiverCount": 4,
+    "forwardPinEndZmm": 15.25,
+    "guideFloorClearanceMM": 1.25,
+    "bridgePositionSignature": "4c5b8275f440475eb185857b583c4c69a7d58bb76bed3062717eceef7b9a96ab"
+  },
+  {
+    "asset": "R05/device/flex",
+    "preservedNodeCount": 2058,
+    "preservedAnimationCount": 5,
+    "rearGuideFloorZmm": 16.5,
+    "rearPositionSignature": "0b1316f08dafc99bcd8f24faced8cf83749aa2ece02c51de5bc722c75d7bae01",
+    "preservedRackReceiverCount": 4,
+    "forwardPinEndZmm": 15.25,
+    "guideFloorClearanceMM": 1.25,
+    "bridgePositionSignature": "4c5b8275f440475eb185857b583c4c69a7d58bb76bed3062717eceef7b9a96ab"
+  }
+]

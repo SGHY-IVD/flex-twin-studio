@@ -1,0 +1,1358 @@
+{
+ "R03/chute/flex_waste_chute": {
+  "productGroup": "Flex Waste Chute",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v5"
+  ],
+  "reviewObservation": "侧视是薄壁折弯通道，转接处留出一道结构线；R08 外壳大片银灰，窄边在高曝光下容易丢失。",
+  "nextVisualCheck": "用滑槽入口、折角与出口近景核对板厚和拉丝方向。",
+  "revisionObservation": "钢面和出口处蓝片的表面已分开处理。两个方向仍可读出通道折线，浅色大片接近原有明度。"
+ },
+ "R03/chute/flex_waste_chute_cover": {
+  "productGroup": "Flex Waste Chute",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v5"
+  ],
+  "reviewObservation": "独立盖板有手指孔和折边；总成图未给蓝盖产品正反面，不能按其余蓝夹片定色。",
+  "nextVisualCheck": "补盖板拆下后的顶、底面照片及同批次颜色。",
+  "revisionObservation": "蓝盖的手指孔与折边仍清晰。对照中整体色相变化很小；实物盖的正反面色差仍无直接资料。"
+ },
+ "R03/chute/flex_waste_chute_front_half_panel": {
+  "productGroup": "Flex Waste Chute",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v5",
+   "v0"
+  ],
+  "reviewObservation": "半高面板的阶梯缺口与通道对应。正反两面在缩略图都近黑，内框与可视区的透光层次弱。",
+  "nextVisualCheck": "比对带挡板与拆挡板视角，检查窗体是否应透出后方轮廓。",
+  "revisionObservation": "阶梯形轮廓没有变化。黑色面板在无背景物体的单件图内仍缺乏层次，宜在主机上检验透视区。"
+ },
+ "R03/hepa/flex_hepa_uv_module": {
+  "productGroup": "Flex HEPA/UV",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v50"
+  ],
+  "reviewObservation": "服务盖在 R08 顶视接近浅灰；官方斜视是深灰顶盖、浅金属侧围。开盖边缘和两枚前按钮可分别核对。",
+  "nextVisualCheck": "复验开盖全行程、侧围与顶盖色差，避免直接压暗滤芯与立面。",
+  "revisionObservation": "顶面检修盖已从大块浅灰调整为石墨色；两枚前部按钮、外框和顶盖在同一斜视中可以分辨。"
+ },
+ "R03/modules/absorbance_reader_v1": {
+  "productGroup": "Absorbance Plate Reader GEN1",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v37"
+  ],
+  "reviewObservation": "R08 独立底座扁长，容板位及停盖区明暗接近；官方开盖图可见黑色读数腔和浅色围框。",
+  "nextVisualCheck": "对准卸盖状态比较两个槽位，独立检查深色腔不会被照亮成台面。",
+  "revisionObservation": "细长停盖区与深色读数腔可分辨。无盖底座和独立灯盖的颜色需分开对照同一张官方开盖图。"
+ },
+ "R03/modules/flex_heater_shaker_module_v1_left": {
+  "productGroup": "Heater-Shaker GEN1 + Flex caddy",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v45",
+   "v38",
+   "v48",
+   "v73"
+  ],
+  "reviewObservation": "左置安装板的开口应保留。模块黑色顶板和卡锁与银色机身形成分区，caddy 的亮边与机身板应有不同反射宽度。",
+  "nextVisualCheck": "左右分别检查锁扣活动缝、导轨端面及未装适配器时的顶板。",
+  "revisionObservation": "银色机身、深色夹持件与安装座已有独立表面。顶盘槽口及装入适配器后的对照需结合模块特写。"
+ },
+ "R03/modules/flex_heater_shaker_module_v1_right": {
+  "productGroup": "Heater-Shaker GEN1 + Flex caddy",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v45",
+   "v38",
+   "v48",
+   "v73"
+  ],
+  "reviewObservation": "右置安装板的开口应保留。模块黑色顶板和卡锁与银色机身形成分区，caddy 的亮边与机身板应有不同反射宽度。",
+  "nextVisualCheck": "左右分别检查锁扣活动缝、导轨端面及未装适配器时的顶板。",
+  "revisionObservation": "银色机身、深色夹持件与安装座已有独立表面。顶盘槽口及装入适配器后的对照需结合模块特写。"
+ },
+ "R03/modules/flex_magnetic_block_v1": {
+  "productGroup": "Flex Magnetic Block GEN1",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v51"
+  ],
+  "reviewObservation": "官方图中浅色磁性阵列明显亮于深色上托框，R08 阵列偏冷暗；外围角柱与基座轮廓已清楚。",
+  "nextVisualCheck": "逐行确认磁头和底床的亮暗，在侧光下保留磁头圆边。",
+  "revisionObservation": "点阵由冷暗变为浅色，在俯斜角与四角黑色导向柱形成清楚的亮度关系。"
+ },
+ "R03/modules/flex_thermocycler_module_v2": {
+  "productGroup": "Thermocycler GEN2",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v58",
+   "v40"
+  ],
+  "reviewObservation": "白亮外框、深色底盘和活动上盖为三个层次。闭合独立 GLB 无法验证内盖的红色接触面。",
+  "nextVisualCheck": "与官方开盖图配对检查内盖压板和铰链，不把红色密封片烘到固定壳体。",
+  "revisionObservation": "外壳和盖均有新的局部材质。双视角展示闭合机身，红色内盖仍需沿真实铰链开盖检查。"
+ },
+ "R03/modules/opentrons_flex_lid_absorbance_plate_reader_module": {
+  "productGroup": "Absorbance Plate Reader GEN1",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v37"
+  ],
+  "reviewObservation": "独立盖上层在 R08 为浅灰，而官方脱盖图上盖深灰、下壳偏浅；底部光源面与盖顶使用不同功能面。",
+  "nextVisualCheck": "从侧面看盖肩处接缝，从底面检查光源窗口，避免整盖一起着深色。",
+  "revisionObservation": "外盖上层现在呈石墨灰，外缘和底面光源需分别查看。B 机位朝上专门观察可卸盖底面。"
+ },
+ "R03/modules/temperature_module_v2_left": {
+  "productGroup": "Temperature Module GEN2 + Flex caddy",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v53",
+   "v39"
+  ],
+  "reviewObservation": "左置总成的浅色 caddy 框架与模块深色工作面在照片可分辨，数字窗与前端散热区比侧围更暗。",
+  "nextVisualCheck": "卸除铝块再看板面、显示窗及 caddy 拉手；保留左右定位差异。",
+  "revisionObservation": "模块与侧向安装托架的表面已分开。机身局部明暗可见，正面数字窗仍以本体纹理呈现。"
+ },
+ "R03/modules/temperature_module_v2_right": {
+  "productGroup": "Temperature Module GEN2 + Flex caddy",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v53",
+   "v39"
+  ],
+  "reviewObservation": "右置总成的浅色 caddy 框架与模块深色工作面在照片可分辨，数字窗与前端散热区比侧围更暗。",
+  "nextVisualCheck": "卸除铝块再看板面、显示窗及 caddy 拉手；保留左右定位差异。",
+  "revisionObservation": "模块与侧向安装托架的表面已分开。机身局部明暗可见，正面数字窗仍以本体纹理呈现。"
+ },
+ "R03/plates/flex_deck_tile_col_1": {
+  "productGroup": "Flex removable deck slots",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v0",
+   "v1",
+   "v6",
+   "flex"
+  ],
+  "reviewObservation": "第 1 列保有蓝色夹片和定位角，侧视能看到板厚；运行灯光应将铝面与黑色切边区分。",
+  "nextVisualCheck": "用该列实际安装照片复查夹片方向及螺孔；扩展板产品图只支持饰面类别。",
+  "revisionObservation": "保留原有蓝色定位件和银色甲板表面的搭配，新增局部反射细节没有盖过短边和紧固位。"
+ },
+ "R03/plates/flex_deck_tile_col_2": {
+  "productGroup": "Flex removable deck slots",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v0",
+   "v1",
+   "v6",
+   "flex"
+  ],
+  "reviewObservation": "第 2 列保有蓝色夹片和定位角，侧视能看到板厚；运行灯光应将铝面与黑色切边区分。",
+  "nextVisualCheck": "用该列实际安装照片复查夹片方向及螺孔；扩展板产品图只支持饰面类别。",
+  "revisionObservation": "保留原有蓝色定位件和银色甲板表面的搭配，新增局部反射细节没有盖过短边和紧固位。"
+ },
+ "R03/plates/flex_deck_tile_col_3": {
+  "productGroup": "Flex removable deck slots",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v0",
+   "v1",
+   "v6",
+   "flex"
+  ],
+  "reviewObservation": "第 3 列保有蓝色夹片和定位角，侧视能看到板厚；运行灯光应将铝面与黑色切边区分。",
+  "nextVisualCheck": "用该列实际安装照片复查夹片方向及螺孔；扩展板产品图只支持饰面类别。",
+  "revisionObservation": "保留原有蓝色定位件和银色甲板表面的搭配，新增局部反射细节没有盖过短边和紧固位。"
+ },
+ "R03/plates/flex_stacker_deck_plate": {
+  "productGroup": "Flex Stacker deck plates",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v66",
+   "v67"
+  ],
+  "reviewObservation": "独立版能看到外伸区域和方形开口，示意图确认方孔和螺钉的相对安排。",
+  "nextVisualCheck": "补单板实物正反面，确认外缘倒角和涂层。",
+  "revisionObservation": "蓝夹片和金属件使用局部纹理，板面的定位开口仍可辨。分件与孔位应比颜色更先用于识别此安装板。"
+ },
+ "R03/plates/flex_stacker_waste_chute_deck_plate": {
+  "productGroup": "Flex Stacker and waste chute combined plates",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v5",
+   "v66"
+  ],
+  "reviewObservation": "可辨两片上立边和堆栈开孔；目前依据分别来自滑槽和堆栈，组合型号的接面仍需照片。",
+  "nextVisualCheck": "对照组合板实物看两个接口相接处。",
+  "revisionObservation": "R09 原样保留。上翻边和通道开口清楚；现有证据足以核对安装关系，饰面缺少同件近照。"
+ },
+ "R03/plates/flex_staging_area_right_slot": {
+  "productGroup": "Flex staging area slot",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v6",
+   "v2"
+  ],
+  "reviewObservation": "双列板及两处蓝夹片与官方扩展位图可对照，光滑板边和加工面的高光强度应分开。",
+  "nextVisualCheck": "用俯拍检查两处夹片，低角检查外伸板侧边。",
+  "revisionObservation": "蓝夹片和金属件使用局部纹理，板面的定位开口仍可辨。分件与孔位应比颜色更先用于识别此安装板。"
+ },
+ "R03/plates/flex_waste_chute_deck_plate": {
+  "productGroup": "Flex Waste Chute",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v5"
+  ],
+  "reviewObservation": "独立滑槽托板有两立边，图中转接板与滑槽组件分别可见。",
+  "nextVisualCheck": "检查竖边脚与板体的短缝，拆下管道后确认孔边无漏光。",
+  "revisionObservation": "R09 原样保留。上翻边和通道开口清楚；现有证据足以核对安装关系，饰面缺少同件近照。"
+ },
+ "R03/plates/flex_waste_chute_staging_deck_plate": {
+  "productGroup": "Flex Waste Chute with staging area",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v5",
+   "v6"
+  ],
+  "reviewObservation": "组合板一侧夹持、一侧导流，两个功能区不可套同一层重的底色。",
+  "nextVisualCheck": "看导流口与扩展槽的过渡和支撑面。",
+  "revisionObservation": "蓝夹片和金属件使用局部纹理，板面的定位开口仍可辨。分件与孔位应比颜色更先用于识别此安装板。"
+ },
+ "R03/robot/flex_gripper": {
+  "productGroup": "Flex Gripper",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v63"
+  ],
+  "reviewObservation": "两夹爪与长方机壳轮廓已分开，当前渲染中安装螺钉、夹爪末端垫片与校准针处轮廓简化。",
+  "nextVisualCheck": "补近距正侧视，优先刻画可见垫片和爪尖轮廓。",
+  "revisionObservation": "夹爪与外壳有独立表面修订。标准全身视图下夹爪末端仍很小，螺钉和校准针不能靠材质恢复轮廓。"
+ },
+ "R03/robot/flex_pipette_8ch": {
+  "productGroup": "Flex 8-channel pipette",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v62",
+   "pip"
+  ],
+  "reviewObservation": "8 通道机身集成在单 mesh 节点，浅灰正面和深色背面对比明显，但伸出枪嘴在两视角占很少像素。",
+  "nextVisualCheck": "按容量与通道确认实物，补接头近拍及装到机头后的背侧。",
+  "revisionObservation": "机身深色侧与浅色侧均保留，表面变化较轻。全身机位中八个枪嘴的间距和轮廓仍难逐一分辨。"
+ },
+ "R03/robot/flex_pipette_single": {
+  "productGroup": "Flex 1-channel pipette",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v62",
+   "pip"
+  ],
+  "reviewObservation": "1 通道机身集成在单 mesh 节点，浅灰正面和深色背面对比明显，但伸出枪嘴在两视角占很少像素。",
+  "nextVisualCheck": "按容量与通道确认实物，补接头近拍及装到机头后的背侧。",
+  "revisionObservation": "黑色背面与机身保持明显反差。独立模型底部细长，枪嘴边缘的真实厚度在这一颗粒度不能定量判断。"
+ },
+ "R03/robot/flex_robot_base_deck_rim_r02": {
+  "productGroup": "Flex frame / deck rim",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v0",
+   "v3",
+   "v4",
+   "flex"
+  ],
+  "reviewObservation": "总成前框和黑色内侧钣金应分开读形；舱内真实相机图可以查 LED 和反射的大致方向。",
+  "nextVisualCheck": "锁定同一门位，切换高光与法线诊断，查用户指出的白印。",
+  "revisionObservation": "黑色内衬已独立于前门框的涂层。在两张外部机位可核对整体分区；舱内白色反射线的复查由整机内景承担。"
+ },
+ "R03/stacker/flex_stacker_gen1": {
+  "productGroup": "Flex Stacker GEN1",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v19",
+   "v52",
+   "v69"
+  ],
+  "reviewObservation": "长侧板和槽口门为主要识别面。R08 两视角呈长方柱，门缝、黑色执手和底部零件在全身图偏弱。",
+  "nextVisualCheck": "用侧面低角对检门扇、竖边倒角和顶盖接缝，再播放门动画。",
+  "revisionObservation": "侧壳和轨道分属不同表面，长侧缝窄、占像素少；原厂整机近照中的执手轮廓仍比本全身图显眼。"
+ },
+ "R03/stacker/flex_stacker_labware_shuttle": {
+  "productGroup": "Flex Stacker shuttle",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v19",
+   "v69",
+   "v70"
+  ],
+  "reviewObservation": "托盘底部加工纹与上表面平板分区，四角挡块可辨；总成图仅能确认托盘伸出关系。",
+  "nextVisualCheck": "获取托盘抽出时的上视与底面小轮近照。",
+  "revisionObservation": "R09 原样保留。上表面定位件与下侧托盘结构分别从 A、B 检查；尚缺托盘底面实拍。"
+ },
+ "R03/stacker/flex_stacker_power_data_hub": {
+  "productGroup": "Flex Stacker power/data hub",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v69",
+   "v71"
+  ],
+  "reviewObservation": "集线器的黑顶、浅壳和背面接口板分区可见，现有视角里接线口仍是简化形；手册部件图标出接口位置。",
+  "nextVisualCheck": "再拍背面和侧面，核对面板缝宽与连接器盖色。",
+  "revisionObservation": "R09 原样保留。深色顶盖和浅色侧壳可分，后接口的内部轮廓仍是简化表现。"
+ },
+ "R03/vacuum/QC/vacuum_collar_short": {
+  "productGroup": "Vacuum GEN1 manifold collars",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v79",
+   "v20",
+   "vac"
+  ],
+  "reviewObservation": "矮围框内侧有蓝色密封线，轮廓图可核对肩部和围框高度。此 GLB 的项目来源版本与在售批次的饰面尚未对应。",
+  "nextVisualCheck": "检查立框转角、密封圈截面和与底座接合处；棋盘缩略图已排除。",
+  "revisionObservation": "围框与密封件已有独立表面；内沿仍有蓝色线条。当前总成渲染没有给此项目版本的实物批次颜色。"
+ },
+ "R03/vacuum/QC/vacuum_collar_tall": {
+  "productGroup": "Vacuum GEN1 manifold collars",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v80",
+   "v20",
+   "vac"
+  ],
+  "reviewObservation": "高围框内侧有蓝色密封线，轮廓图可核对肩部和围框高度。此 GLB 的项目来源版本与在售批次的饰面尚未对应。",
+  "nextVisualCheck": "检查立框转角、密封圈截面和与底座接合处；棋盘缩略图已排除。",
+  "revisionObservation": "围框与密封件已有独立表面；内沿仍有蓝色线条。当前总成渲染没有给此项目版本的实物批次颜色。"
+ },
+ "R03/vacuum/v10.1.0/vacuum_collar_short": {
+  "productGroup": "Vacuum GEN1 manifold collars",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v79",
+   "v20",
+   "vac"
+  ],
+  "reviewObservation": "矮围框内侧有蓝色密封线，轮廓图可核对肩部和围框高度。此 GLB 的项目来源版本与在售批次的饰面尚未对应。",
+  "nextVisualCheck": "检查立框转角、密封圈截面和与底座接合处；棋盘缩略图已排除。",
+  "revisionObservation": "围框与密封件已有独立表面；内沿仍有蓝色线条。当前总成渲染没有给此项目版本的实物批次颜色。"
+ },
+ "R03/vacuum/v10.1.0/vacuum_collar_tall": {
+  "productGroup": "Vacuum GEN1 manifold collars",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v80",
+   "v20",
+   "vac"
+  ],
+  "reviewObservation": "高围框内侧有蓝色密封线，轮廓图可核对肩部和围框高度。此 GLB 的项目来源版本与在售批次的饰面尚未对应。",
+  "nextVisualCheck": "检查立框转角、密封圈截面和与底座接合处；棋盘缩略图已排除。",
+  "revisionObservation": "围框与密封件已有独立表面；内沿仍有蓝色线条。当前总成渲染没有给此项目版本的实物批次颜色。"
+ },
+ "R03/vacuum/QC/vacuum_hose_routing_example": {
+  "productGroup": "Vacuum tubing layout example",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v20",
+   "vac"
+  ],
+  "reviewObservation": "独立软管只有路线几何，R08 两视角管段容易融入底色；套件图支持软管连通和弯曲外形。",
+  "nextVisualCheck": "使用真实内外径和透明软管的边缘高光检查弯头；走线路径是示例。",
+  "revisionObservation": "管路赋予透光材质。在灰底中细管仍很淡，白底套件图支持它的弯曲形状，不能直接定量比较透过率。"
+ },
+ "R03/vacuum/QC/vacuum_module_v1": {
+  "productGroup": "Vacuum GEN1 manifold base",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v20",
+   "v78",
+   "vac"
+  ],
+  "reviewObservation": "金属底座与深色密封区域可从套件图对比，两个项目来源分支不能据此认定为两种在售型号。",
+  "nextVisualCheck": "安装对应围框后看密封面和卡扣，保留各自原点及版本。",
+  "revisionObservation": "托盘面、密封黑部和小接头分开处理，黑色窄边没有扩张成整片暗面。两个来源版本分别保留原有资产 ID。"
+ },
+ "R03/vacuum/v10.1.0/vacuum_module_v1": {
+  "productGroup": "Vacuum GEN1 manifold base",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v20",
+   "v78",
+   "vac"
+  ],
+  "reviewObservation": "金属底座与深色密封区域可从套件图对比，两个项目来源分支不能据此认定为两种在售型号。",
+  "nextVisualCheck": "安装对应围框后看密封面和卡扣，保留各自原点及版本。",
+  "revisionObservation": "托盘面、密封黑部和小接头分开处理，黑色窄边没有扩张成整片暗面。两个来源版本分别保留原有资产 ID。"
+ },
+ "R03/vacuum/QC/vacuum_spacer_12_8mm": {
+  "productGroup": "Vacuum GEN1 manifold spacers",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v86",
+   "vac"
+  ],
+  "reviewObservation": "12.8 mm 垫片的主要特征是侧壁高度、定位缺口与上口边；线图可区分规格，不能判断批次明度。",
+  "nextVisualCheck": "用带刻度侧视确认厚度和侧面真实颜色。",
+  "revisionObservation": "R09 原样保留。斜视可读出框高和开口，线图能核对其规格，缺少能确定光泽及树脂的同件近照。"
+ },
+ "R03/vacuum/QC/vacuum_spacer_3_2mm": {
+  "productGroup": "Vacuum GEN1 manifold spacers",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v83",
+   "vac"
+  ],
+  "reviewObservation": "3.2 mm 垫片的主要特征是侧壁高度、定位缺口与上口边；线图可区分规格，不能判断批次明度。",
+  "nextVisualCheck": "用带刻度侧视确认厚度和侧面真实颜色。",
+  "revisionObservation": "R09 原样保留。斜视可读出框高和开口，线图能核对其规格，缺少能确定光泽及树脂的同件近照。"
+ },
+ "R03/vacuum/QC/vacuum_spacer_5_2mm": {
+  "productGroup": "Vacuum GEN1 manifold spacers",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v84",
+   "vac"
+  ],
+  "reviewObservation": "5.2 mm 垫片的主要特征是侧壁高度、定位缺口与上口边；线图可区分规格，不能判断批次明度。",
+  "nextVisualCheck": "用带刻度侧视确认厚度和侧面真实颜色。",
+  "revisionObservation": "R09 原样保留。斜视可读出框高和开口，线图能核对其规格，缺少能确定光泽及树脂的同件近照。"
+ },
+ "R03/vacuum/QC/vacuum_spacer_7_25mm": {
+  "productGroup": "Vacuum GEN1 manifold spacers",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v85",
+   "vac"
+  ],
+  "reviewObservation": "7.25 mm 垫片的主要特征是侧壁高度、定位缺口与上口边；线图可区分规格，不能判断批次明度。",
+  "nextVisualCheck": "用带刻度侧视确认厚度和侧面真实颜色。",
+  "revisionObservation": "R09 原样保留。斜视可读出框高和开口，线图能核对其规格，缺少能确定光泽及树脂的同件近照。"
+ },
+ "R03/vacuum/common/vacuum_carboy_holder": {
+  "productGroup": "Vacuum GEN1 waste handling",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v20",
+   "v75",
+   "vac"
+  ],
+  "reviewObservation": "支架有开孔上环、支承台和底座，外缘线条在灰背景容易和金属平台合并。",
+  "nextVisualCheck": "补空支架前后侧、瓶底垫及与玻璃桶的接触照片。",
+  "revisionObservation": "下方深色承托面比 R08 更集中，上部开孔和细环仍清楚；该材料判断只能对照套件视图。"
+ },
+ "R03/vacuum/common/vacuum_control_box": {
+  "productGroup": "Vacuum GEN1 control box",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v20",
+   "vac"
+  ],
+  "reviewObservation": "现有浅色立方机身，官方套件图的控制盒有明显深顶与前后接线区；可优先区分盖面和侧板。",
+  "nextVisualCheck": "比对实体顶板和背面配管处，检测压线边缘。",
+  "revisionObservation": "控制接口和金属部位的反射已分开，机壳仍偏浅。厂方套件画面给出轮廓，不能锁定每个小端子的表面颜色。"
+ },
+ "R03/vacuum/common/vacuum_support_grid_384": {
+  "productGroup": "Vacuum GEN1 support grids",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v82",
+   "vac"
+  ],
+  "reviewObservation": "384 孔支撑网的斜视可区分粗细格距；手册线图区分两套格栅，不能据此校准反射率。",
+  "nextVisualCheck": "用侧光确认金属丝/梁截面及交叉处连接方式。",
+  "revisionObservation": "R09 原样保留。格栅节距可区分，交错细条与方向关系正常；缺少直接实拍确定其镀层外观。"
+ },
+ "R03/vacuum/common/vacuum_support_grid_96": {
+  "productGroup": "Vacuum GEN1 support grids",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v81",
+   "vac"
+  ],
+  "reviewObservation": "96 孔支撑网的斜视可区分粗细格距；手册线图区分两套格栅，不能据此校准反射率。",
+  "nextVisualCheck": "用侧光确认金属丝/梁截面及交叉处连接方式。",
+  "revisionObservation": "R09 原样保留。格栅节距可区分，交错细条与方向关系正常；缺少直接实拍确定其镀层外观。"
+ },
+ "R03/vacuum/common/vacuum_waste_carboy": {
+  "productGroup": "Vacuum GEN1 waste handling",
+  "evidenceScope": "direct-product",
+  "references": [
+   "v20",
+   "v75",
+   "vac"
+  ],
+  "reviewObservation": "R08 的 TWO_LITRE_GLASS_BOTTLE_MESH 和瓶盖共用浅色涂层，瓶身呈不透明；官方套件显示透明玻璃瓶和蓝色螺盖。",
+  "nextVisualCheck": "孤立瓶体与盖分别检验透射和颜色，保留接头及浮子。",
+  "revisionObservation": "瓶盖改为蓝色，瓶身改用透光玻璃，两个局部材质与套件图可对应。灰背景下瓶内空间仍要靠瓶肩与边缘显形。"
+ },
+ "R03/vacuum/v10.1.0/vacuum_legacy_spacer_short": {
+  "productGroup": "Vacuum legacy spacers",
+  "evidenceScope": "unmatched",
+  "references": [],
+  "reviewObservation": "旧版矮围件的深色上沿和侧壁缺口在模型内可辨。上游棋盘占位不能判断材质、颜色或 v10.1.0 版实物身份。",
+  "nextVisualCheck": "先核实旧版货号和实拍，再对比对应侧壁和顶环。",
+  "revisionObservation": "R09 原样保留。深色上沿与侧板缺口保持清楚；这版旧垫片缺乏真实颜色和密封边材料依据。"
+ },
+ "R03/vacuum/v10.1.0/vacuum_legacy_spacer_tall": {
+  "productGroup": "Vacuum legacy spacers",
+  "evidenceScope": "unmatched",
+  "references": [],
+  "reviewObservation": "旧版高围件的深色上沿和侧壁缺口在模型内可辨。上游棋盘占位不能判断材质、颜色或 v10.1.0 版实物身份。",
+  "nextVisualCheck": "先核实旧版货号和实拍，再对比对应侧壁和顶环。",
+  "revisionObservation": "R09 原样保留。深色上沿与侧板缺口保持清楚；这版旧垫片缺乏真实颜色和密封边材料依据。"
+ },
+ "R03/windows/flex_stacker_right_lower_window": {
+  "productGroup": "Flex Stacker window set",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v64",
+   "v65",
+   "v71"
+  ],
+  "reviewObservation": "黑框划分出多个窗口，透明部位需在有物体在后方时查看；指示图支持安装位置和开口。",
+  "nextVisualCheck": "取同侧有/无小盖的透视图并复查密封条、窗板边厚。",
+  "revisionObservation": "黑框和橡胶边仍可分区，孤立展示时透明窗后只有灰底。装回 Stacker 后才能检验窗内斜向反射。"
+ },
+ "R03/windows/flex_stacker_window_access_cover": {
+  "productGroup": "Flex Stacker window set",
+  "evidenceScope": "drawing-only",
+  "references": [
+   "v65"
+  ],
+  "reviewObservation": "小盖独立时前后两面明度差别突出，按装配图可核对小盖四角及边框位置。",
+  "nextVisualCheck": "补拆下后侧面厚度及紧固件特写。",
+  "revisionObservation": "局部橡胶件使用修订表面，薄板轮廓和小孔仍可见。缺少独立盖片的实际背面照片。"
+ },
+ "R04/core/corning_384_wellplate_112ul_flat": {
+  "productGroup": "Corning clear 384-well 112 µL (e.g. 3640)",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-corning_384_wellplate_112ul_flat",
+   "corning"
+  ],
+  "reviewObservation": "实体为清透 PS、密集方孔；R08 侧边接近实心乳白，原材料槽名沿用了 PP，不能据槽名判断树脂。",
+  "nextVisualCheck": "通过侧壁观察后方黑白分区，保留孔边缘，品牌定义涵盖多个表面处理货号。",
+  "revisionObservation": "清透板边和密集方孔已经分配不同表面。孔唇在浅背景与黑底厂家图的对比度不同，宜放大观察角部和长侧缘。"
+ },
+ "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": {
+  "productGroup": "NEST 0.1 mL full-skirt PCR plate · 402501",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-nest_96_wellplate_100ul",
+   "v21",
+   "v22",
+   "v23",
+   "v24"
+  ],
+  "reviewObservation": "厂图低侧角可见薄裙边、顶部孔唇及外围小缺口。R08 孔底与厚裙边的明暗接近，缺少薄壁透光。 402501 在厂方表中标为透明、H1 切角。",
+  "nextVisualCheck": "用黑底斜拍对照裙边下沿和孔口，其余颜色选项不作为本款默认。",
+  "revisionObservation": "薄裙与顶孔现呈较暖的半透明层次。厂图中的薄边和 H1 切角仍是重要识别点，绝对色值需要带标尺的实拍。"
+ },
+ "R04/core/nest_96_wellplate_200ul_flat": {
+  "productGroup": "NEST flat-bottom plate · 701011",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-nest_96_wellplate_200ul_flat",
+   "v29",
+   "v30",
+   "v31",
+   "v32"
+  ],
+  "reviewObservation": "原厂实物在黑底能透出底面和远侧孔壁，R08 白侧壁明显遮挡；96 孔圆口、裙边与独立盖都应分开核实。",
+  "nextVisualCheck": "重拍侧向透光和俯视孔底，与深孔板分开调整。",
+  "revisionObservation": "平底圆孔的孔壁与外侧裙边现可单独调节。在黑底原厂图中远侧孔壁明显；灰底渲染的孔口/远壁边缘要分开读。"
+ },
+ "R04/core/nest_96_wellplate_2ml_deep": {
+  "productGroup": "NEST 2 mL deep-well plate · 503001 / 503501",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-nest_96_wellplate_2ml_deep",
+   "v25",
+   "v26",
+   "v27",
+   "v28"
+  ],
+  "reviewObservation": "原厂图是方孔深板，乳白长侧壁仍透出一排腔壁。R08 大侧面均匀、没有这组渐层，与透明培养板外观应不同。",
+  "nextVisualCheck": "斜侧光比较孔壁和外围裙边。",
+  "revisionObservation": "深板保持浅乳色，外侧长面更柔和。厂图上沿侧壁透出的整排腔壁仍比本图容易辨认。"
+ },
+ "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": {
+  "productGroup": "Opentrons Tough 200 µL full-skirt PCR plate",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_96_wellplate_200ul_pcr_full_skirt"
+  ],
+  "reviewObservation": "库图能辨开孔边缘与全裙；R08 的孔口在灰背景易塌成灰点，侧面偏实。",
+  "nextVisualCheck": "加上同款橙盖检查配合边，量取薄壁区域透光。",
+  "revisionObservation": "全裙边与较薄孔壁分别使用 PC 框与 PP 孔的表面设置。孔口在浅灰环境中较淡，外裙与孔阵的差别可从反侧再看。"
+ },
+ "R04/other/ev_resin_tips_flex_96_labware": {
+  "productGroup": "Flex Resin Tip Adapter Set · 999-00254",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-ev_resin_tips_flex_96_labware",
+   "resin"
+  ],
+  "reviewObservation": "官方图上方是黄色的耗材承载板、下部银色适配件和垂下的吸头；R08 整体识别色接近，但锥尖在灰背景较弱。",
+  "nextVisualCheck": "分别检查黄色上板、立柱与吸头内部填料，不把适配器铝材套到吸头。",
+  "revisionObservation": "上承载件仍呈黄色、针束呈浅色，主体识别色没有明显改变。下方细尖在灰底下仍对比偏低。"
+ },
+ "R04/other/ev_resin_tips_flex_short_adapter": {
+  "productGroup": "Flex Resin Tip Adapter Set · 999-00254",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-ev_resin_tips_flex_short_adapter",
+   "resin"
+  ],
+  "reviewObservation": "矮适配件在官方单件图中侧板和四角外表为银灰；R08 基部与立柱大面积发黑，背面能见亮银。",
+  "nextVisualCheck": "查立柱的正反法线和分配槽，补底角特写以辨别脚垫。",
+  "revisionObservation": "适配器下侧裙改为银色宽反射，正面黑色大平面减小。立柱仍较暗，需在侧光与原厂单件近照中比较。"
+ },
+ "R04/other/ev_resin_tips_flex_tall_adapter": {
+  "productGroup": "Flex Resin Tip Adapter Set · 999-00254",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-ev_resin_tips_flex_tall_adapter",
+   "resin"
+  ],
+  "reviewObservation": "高适配件在官方单件图中侧板和四角外表为银灰；R08 基部与立柱大面积发黑，背面能见亮银。",
+  "nextVisualCheck": "查立柱的正反法线和分配槽，补底角特写以辨别脚垫。",
+  "revisionObservation": "适配器下侧裙改为银色宽反射，正面黑色大平面减小。立柱仍较暗，需在侧光与原厂单件近照中比较。"
+ },
+ "R04/other/nest_1_reservoir_195ml": {
+  "productGroup": "NEST single-well reservoir · 360103",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-nest_1_reservoir_195ml_three_quarters",
+   "v9",
+   "v33",
+   "v34",
+   "v35",
+   "v36"
+  ],
+  "reviewObservation": "195 mL 型号 360103 的厂图显出半透明 PP 侧壁与槽底格状轮廓，R08 侧壁与槽内亮度接近。",
+  "nextVisualCheck": "按 360103 的外廓和槽底核对，勿把 96 通道的沟槽读成 96 个独立孔。",
+  "revisionObservation": "槽壁保持浅乳白，内外大面差别细微。本体只有一层修订材质，厂图的槽底格纹在标准图中仍难辨。"
+ },
+ "R04/other/opentrons_calibration_adapter_heatershaker_module": {
+  "productGroup": "Heater-Shaker calibration adapter",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_calibration_adapter_heatershaker_module",
+   "v42"
+  ],
+  "reviewObservation": "Heater-Shaker 校准块的槽口位置由本款专用图确认。模型在第二视角有暗色侧带，应分辨涂层、打印标记与机加工边。",
+  "nextVisualCheck": "补标记正视与孔底放大，保持校准位置不随显示材质偏移。",
+  "revisionObservation": "小槽口和边缘形状保留。表面调整落在校准块本体及周边分件，印字、孔边和金属宽高光应分别观察。"
+ },
+ "R04/other/opentrons_calibration_adapter_temperature_module": {
+  "productGroup": "Temperature calibration adapter",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_calibration_adapter_temperature_module",
+   "v43"
+  ],
+  "reviewObservation": "Temperature 校准块的槽口位置由本款专用图确认。模型在第二视角有暗色侧带，应分辨涂层、打印标记与机加工边。",
+  "nextVisualCheck": "补标记正视与孔底放大，保持校准位置不随显示材质偏移。",
+  "revisionObservation": "小槽口和边缘形状保留。表面调整落在校准块本体及周边分件，印字、孔边和金属宽高光应分别观察。"
+ },
+ "R04/other/opentrons_calibration_adapter_thermocycler_module": {
+  "productGroup": "Thermocycler calibration adapter",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_calibration_adapter_thermocycler_module",
+   "v44"
+  ],
+  "reviewObservation": "Thermocycler 校准块的槽口位置由本款专用图确认。模型在第二视角有暗色侧带，应分辨涂层、打印标记与机加工边。",
+  "nextVisualCheck": "补标记正视与孔底放大，保持校准位置不随显示材质偏移。",
+  "revisionObservation": "小槽口和边缘形状保留。表面调整落在校准块本体及周边分件，印字、孔边和金属宽高光应分别观察。"
+ },
+ "R04/other/opentrons_flex_deck_riser": {
+  "productGroup": "Flex Deck Riser",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_flex_deck_riser"
+  ],
+  "reviewObservation": "四角向上支撑折边在模型可辨，R08 一侧表面发黑，库图外部为较连续银灰。",
+  "nextVisualCheck": "在中性光下核对立边两面、接触部位与弹片边缘。",
+  "revisionObservation": "黑色托架仍有清楚的上定位角，标准独立图中局部磨砂很轻；缺少近距离同角实拍确定纹理尺度。"
+ },
+ "R04/other/opentrons_tough_pcr_auto_sealing_lid": {
+  "productGroup": "Tough PCR Auto-Sealing Lid",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_tough_pcr_auto_sealing_lid",
+   "v59"
+  ],
+  "reviewObservation": "上层橙色和手指卡扣明显，官方成对图显示背面是浅灰内衬。R08 从上方很难区分双材质。",
+  "nextVisualCheck": "补底视，检查包边留橙、密封内衬独立。",
+  "revisionObservation": "保持暖色盖顶和下方定位脚。B 机位显示盖底与扣位，单件金属局部的修订没有改动盖体总体色相。"
+ },
+ "R04/pipette/flex_96channel_1000": {
+  "productGroup": "Flex 96-channel 1000 µL",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v62",
+   "pip"
+  ],
+  "reviewObservation": "R08 中 1000 µL 头的黑色背板和浅壳可见，当前上方双视角无法充分检验 96 根枪嘴、O 形密封和字体。",
+  "nextVisualCheck": "追加底面近景，核对对应量程的壳体标识与枪嘴长度。",
+  "revisionObservation": "机身金属与弹性件分别修订，B 机位补看锥嘴阵列和退枪头端面。全身机位下细长触点仍需放大。"
+ },
+ "R04/pipette/flex_96channel_200": {
+  "productGroup": "Flex 96-channel 200 µL",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v62",
+   "pip"
+  ],
+  "reviewObservation": "R08 中 200 µL 头的黑色背板和浅壳可见，当前上方双视角无法充分检验 96 根枪嘴、O 形密封和字体。",
+  "nextVisualCheck": "追加底面近景，核对对应量程的壳体标识与枪嘴长度。",
+  "revisionObservation": "机身金属与弹性件分别修订，B 机位补看锥嘴阵列和退枪头端面。全身机位下细长触点仍需放大。"
+ },
+ "R04/pipette/flex_96channel_mounting_plate": {
+  "productGroup": "Flex 96-channel mounting plate",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v62",
+   "pip"
+  ],
+  "reviewObservation": "独立框具有开口、安装孔及深灰表面，手册整头图没有拆出这块安装板。",
+  "nextVisualCheck": "补拆下的两侧和螺孔近照，确认氧化膜或涂层。",
+  "revisionObservation": "安装框保留深色薄边、定位孔与少量钢件。当前资料仅能定位相机可见的安装面。"
+ },
+ "R04/shaker/opentrons_96_deep_well_adapter": {
+  "productGroup": "Heater-Shaker thermal adapter / opentrons_96_deep_well_adapter",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_96_deep_well_adapter",
+   "v48",
+   "v72"
+  ],
+  "reviewObservation": "深孔型为围列立齿与凹腔。官方图表面为铝色，高光足以表现加工轮廓；R08 某些朝向的竖边几近黑色。",
+  "nextVisualCheck": "对比上下表面、实际齿根与螺孔周边，核对磨砂而非镜面感。",
+  "revisionObservation": "齿列的竖边由近黑转为连续银灰，深孔腔口仍清楚。窄齿顶比大平面亮，符合零件的金属层次。"
+ },
+ "R04/shaker/opentrons_96_flat_bottom_adapter": {
+  "productGroup": "Heater-Shaker thermal adapter / opentrons_96_flat_bottom_adapter",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_96_flat_bottom_adapter",
+   "v49",
+   "v72"
+  ],
+  "reviewObservation": "平底型为低矮围边及侧向突出部。官方图表面为铝色，高光足以表现加工轮廓；R08 某些朝向的竖边几近黑色。",
+  "nextVisualCheck": "对比上下表面、实际齿根与螺孔周边，核对磨砂而非镜面感。",
+  "revisionObservation": "扁平金属板的暗侧缘明显减轻，定位角与中心紧固位仍可见；机位变化时注意板边不要消失。"
+ },
+ "R04/shaker/opentrons_96_pcr_adapter": {
+  "productGroup": "Heater-Shaker thermal adapter / opentrons_96_pcr_adapter",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_96_pcr_adapter",
+   "v47",
+   "v72"
+  ],
+  "reviewObservation": "PCR 型为 96 个圆孔柱。官方图表面为铝色，高光足以表现加工轮廓；R08 某些朝向的竖边几近黑色。",
+  "nextVisualCheck": "对比上下表面、实际齿根与螺孔周边，核对磨砂而非镜面感。",
+  "revisionObservation": "银色取代 R08 孔座大片黑影。锥孔顶部和外围形成靠近实物图的连续金属层次。"
+ },
+ "R04/shaker/opentrons_universal_flat_adapter": {
+  "productGroup": "Heater-Shaker thermal adapter / opentrons_universal_flat_adapter",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_universal_flat_adapter",
+   "v46",
+   "v72"
+  ],
+  "reviewObservation": "通用平板以中央螺孔与短定位钩为主。官方图表面为铝色，高光足以表现加工轮廓；R08 某些朝向的竖边几近黑色。",
+  "nextVisualCheck": "对比上下表面、实际齿根与螺孔周边，核对磨砂而非镜面感。",
+  "revisionObservation": "平板大面与短折边由黑灰对比变成较连续的铝色。两种版本仍可凭边角和紧固孔归位。"
+ },
+ "R04/shaker/opentrons_universal_flat_adapter_type_b": {
+  "productGroup": "Heater-Shaker thermal adapter / opentrons_universal_flat_adapter_type_b",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_universal_flat_adapter_type_b"
+  ],
+  "reviewObservation": "Type B 与普通型的定位角、缺口分布应分别核对。官方图表面为铝色，高光足以表现加工轮廓；R08 某些朝向的竖边几近黑色。",
+  "nextVisualCheck": "对比上下表面、实际齿根与螺孔周边，核对磨砂而非镜面感。",
+  "revisionObservation": "平板大面与短折边由黑灰对比变成较连续的铝色。两种版本仍可凭边角和紧固孔归位。"
+ },
+ "R04/temperature/nest_1p5ml_snapcap_tube_reference": {
+  "productGroup": "NEST open 1.5 mL microtube",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "lib-nest_1.5ml_snapcap"
+  ],
+  "reviewObservation": "库图与模型均为开盖锥形管。半透明锥底、盖口环与折铰链的厚薄是最重要的可见差异。",
+  "nextVisualCheck": "需货号和侧逆光实拍确定当前管的透明度与铰链。",
+  "revisionObservation": "R09 原样保留。开盖锥形管可见折铰链与盖口，但细唇和管壁的厚度仍缺宏观侧光参照。"
+ },
+ "R04/temperature/opentrons_96_deep_well_temp_mod_adapter": {
+  "productGroup": "Deep Well Temp Module Adapter",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_96_deep_well_temp_mod_adapter",
+   "v56"
+  ],
+  "reviewObservation": "深孔型有围列立齿，需看底部平台与热振型的几何差别。",
+  "nextVisualCheck": "优先补实际在用批次的侧面及孔内照片，两种表面版本分别登记。",
+  "revisionObservation": "外围齿和中部底座从反差很高的黑白转为银色。齿根细节要结合斜上方产品图查看。"
+ },
+ "R04/temperature/opentrons_96_well_aluminum_block": {
+  "productGroup": "96 Well Aluminum Block",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_96_well_aluminum_block",
+   "v55"
+  ],
+  "reviewObservation": "深侧壁、银色孔面在现行模块手册可见，但同步库图侧壁也偏亮。",
+  "nextVisualCheck": "优先补实际在用批次的侧面及孔内照片，两种表面版本分别登记。",
+  "revisionObservation": "工作面和孔阵均显示金属高光；对照不同代次厂图，长侧壁与顶面的亮度分区仍应记录批次。"
+ },
+ "R04/temperature/opentrons_aluminum_flat_bottom_plate": {
+  "productGroup": "Aluminum Flat Bottom Plate",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_aluminum_flat_bottom_plate",
+   "v57"
+  ],
+  "reviewObservation": "平板有圆角与短定位边，侧向折边在 R08 反差较强。",
+  "nextVisualCheck": "优先补实际在用批次的侧面及孔内照片，两种表面版本分别登记。",
+  "revisionObservation": "平板侧缘变得更柔和，短边轮廓仍然可见，适合检查是否在室内亮色甲板上失去轮廓。"
+ },
+ "R04/temperature/temperature_24_tube_block": {
+  "productGroup": "24 Tube Aluminum Block",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_24_aluminumblock",
+   "v54"
+  ],
+  "reviewObservation": "深色竖壁与银色孔面对应现行模块手册，旧图的浅侧壁不能直接取色。",
+  "nextVisualCheck": "优先补实际在用批次的侧面及孔内照片，两种表面版本分别登记。",
+  "revisionObservation": "24 孔阵和沉孔口保持清楚。原厂模块手册与同步图库的侧壁深浅不一致，色差需按供应版本核对。"
+ },
+ "R04/tips/flex_empty_tiprack_1000ul": {
+  "productGroup": "Flex 1000 µL tip system",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v13",
+   "tips"
+  ],
+  "reviewObservation": "空盒的中板确有 96 个空孔，蓝中板和黑底在模型以颜色区分，两层之间的细缝较弱。整盒群图不含拆空后的特写。",
+  "nextVisualCheck": "侧擦光查看卡接缝，低角复核空孔和中板外缘。",
+  "revisionObservation": "空盒正面可看到彩色中板与深底的分界，顶部仍能读出空孔。细缝宽度与圆角适合放大后在掠射光下复核。"
+ },
+ "R04/tips/flex_empty_tiprack_200ul": {
+  "productGroup": "Flex 200 µL tip system",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v13",
+   "tips"
+  ],
+  "reviewObservation": "空盒的中板确有 96 个空孔，黄中板和黑底在模型以颜色区分，两层之间的细缝较弱。整盒群图不含拆空后的特写。",
+  "nextVisualCheck": "侧擦光查看卡接缝，低角复核空孔和中板外缘。",
+  "revisionObservation": "空盒正面可看到彩色中板与深底的分界，顶部仍能读出空孔。细缝宽度与圆角适合放大后在掠射光下复核。"
+ },
+ "R04/tips/flex_empty_tiprack_20ul": {
+  "productGroup": "Flex 20 µL tip system",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v13",
+   "tips"
+  ],
+  "reviewObservation": "空盒的中板确有 96 个空孔，绿中板和黑底在模型以颜色区分，两层之间的细缝较弱。整盒群图不含拆空后的特写。",
+  "nextVisualCheck": "侧擦光查看卡接缝，低角复核空孔和中板外缘。",
+  "revisionObservation": "空盒正面可看到彩色中板与深底的分界，顶部仍能读出空孔。细缝宽度与圆角适合放大后在掠射光下复核。"
+ },
+ "R04/tips/flex_empty_tiprack_50ul": {
+  "productGroup": "Flex 50 µL tip system",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v13",
+   "tips"
+  ],
+  "reviewObservation": "空盒的中板确有 96 个空孔，品红中板和黑底在模型以颜色区分，两层之间的细缝较弱。整盒群图不含拆空后的特写。",
+  "nextVisualCheck": "侧擦光查看卡接缝，低角复核空孔和中板外缘。",
+  "revisionObservation": "空盒正面可看到彩色中板与深底的分界，顶部仍能读出空孔。细缝宽度与圆角适合放大后在掠射光下复核。"
+ },
+ "R04/tips/flex_filter_tip_1000ul": {
+  "productGroup": "Flex 1000 µL filtered tips",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "tips",
+   "v13"
+  ],
+  "reviewObservation": "带滤芯应能在近照中分辨白滤芯和半透明管壁。R08 独立细杆在标准缩略图中对比很低，整盒资料仅能确认材料族和装配方向。",
+  "nextVisualCheck": "加拍单支侧逆光、口部和尖端；滤芯密度须按实物。",
+  "revisionObservation": "滤芯和枪头管壁各自用独立材质。独立单支的管口略易识别，白芯在灰底小尺寸图里仍然偏淡。"
+ },
+ "R04/tips/flex_filter_tip_200ul": {
+  "productGroup": "Flex 200 µL filtered tips",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "tips",
+   "v13"
+  ],
+  "reviewObservation": "带滤芯应能在近照中分辨白滤芯和半透明管壁。R08 独立细杆在标准缩略图中对比很低，整盒资料仅能确认材料族和装配方向。",
+  "nextVisualCheck": "加拍单支侧逆光、口部和尖端；滤芯密度须按实物。",
+  "revisionObservation": "滤芯和枪头管壁各自用独立材质。独立单支的管口略易识别，白芯在灰底小尺寸图里仍然偏淡。"
+ },
+ "R04/tips/flex_filter_tip_20ul": {
+  "productGroup": "Flex 20 µL filtered tips",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "tips",
+   "v13"
+  ],
+  "reviewObservation": "带滤芯应能在近照中分辨白滤芯和半透明管壁。R08 独立细杆在标准缩略图中对比很低，整盒资料仅能确认材料族和装配方向。",
+  "nextVisualCheck": "加拍单支侧逆光、口部和尖端；滤芯密度须按实物。",
+  "revisionObservation": "滤芯和枪头管壁各自用独立材质。独立单支的管口略易识别，白芯在灰底小尺寸图里仍然偏淡。"
+ },
+ "R04/tips/flex_filter_tip_50ul": {
+  "productGroup": "Flex 50 µL filtered tips",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "tips",
+   "v13"
+  ],
+  "reviewObservation": "带滤芯应能在近照中分辨白滤芯和半透明管壁。R08 独立细杆在标准缩略图中对比很低，整盒资料仅能确认材料族和装配方向。",
+  "nextVisualCheck": "加拍单支侧逆光、口部和尖端；滤芯密度须按实物。",
+  "revisionObservation": "滤芯和枪头管壁各自用独立材质。独立单支的管口略易识别，白芯在灰底小尺寸图里仍然偏淡。"
+ },
+ "R04/tips/flex_tip_1000ul": {
+  "productGroup": "Flex 1000 µL tip system",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "tips",
+   "v13"
+  ],
+  "reviewObservation": "无滤芯的管腔和锥尖需在逆光下可辨。R08 独立细杆在标准缩略图中对比很低，整盒资料仅能确认材料族和装配方向。",
+  "nextVisualCheck": "加拍单支侧逆光、口部和尖端；滤芯密度须按实物。",
+  "revisionObservation": "透明枪头在两个斜角都能看出细杆与外缘，口部比锥尖明显；小尺寸灰底仍不适合测量实际壁厚。"
+ },
+ "R04/tips/flex_tip_200ul": {
+  "productGroup": "Flex 200 µL tip system",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "tips",
+   "v13"
+  ],
+  "reviewObservation": "无滤芯的管腔和锥尖需在逆光下可辨。R08 独立细杆在标准缩略图中对比很低，整盒资料仅能确认材料族和装配方向。",
+  "nextVisualCheck": "加拍单支侧逆光、口部和尖端；滤芯密度须按实物。",
+  "revisionObservation": "透明枪头在两个斜角都能看出细杆与外缘，口部比锥尖明显；小尺寸灰底仍不适合测量实际壁厚。"
+ },
+ "R04/tips/flex_tip_20ul": {
+  "productGroup": "Flex 20 µL tip system",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "tips",
+   "v13"
+  ],
+  "reviewObservation": "无滤芯的管腔和锥尖需在逆光下可辨。R08 独立细杆在标准缩略图中对比很低，整盒资料仅能确认材料族和装配方向。",
+  "nextVisualCheck": "加拍单支侧逆光、口部和尖端；滤芯密度须按实物。",
+  "revisionObservation": "透明枪头在两个斜角都能看出细杆与外缘，口部比锥尖明显；小尺寸灰底仍不适合测量实际壁厚。"
+ },
+ "R04/tips/flex_tip_50ul": {
+  "productGroup": "Flex 50 µL tip system",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "tips",
+   "v13"
+  ],
+  "reviewObservation": "无滤芯的管腔和锥尖需在逆光下可辨。R08 独立细杆在标准缩略图中对比很低，整盒资料仅能确认材料族和装配方向。",
+  "nextVisualCheck": "加拍单支侧逆光、口部和尖端；滤芯密度须按实物。",
+  "revisionObservation": "透明枪头在两个斜角都能看出细杆与外缘，口部比锥尖明显；小尺寸灰底仍不适合测量实际壁厚。"
+ },
+ "R04/tips/opentrons_flex_96_filtertiprack_1000ul": {
+  "productGroup": "Flex 1000 µL filtered tips",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_flex_96_filtertiprack_1000ul_1",
+   "v13",
+   "tips"
+  ],
+  "reviewObservation": "蓝中板、黑底座与亮色枪头阵列在正反斜视中都可识别。滤芯版本与无滤芯版本外壳同类，滤芯与管口需在近景区分。",
+  "nextVisualCheck": "放大检查 PC-ABS 卡缝、标签贴面、顶排孔唇与 96 支枪头的自遮挡。",
+  "revisionObservation": "彩色中板、深色底座与浅色枪头阵列形成三层。局部接缝在标签侧比较容易定位；白色滤芯需对照单支近景辨认。"
+ },
+ "R04/tips/opentrons_flex_96_filtertiprack_200ul": {
+  "productGroup": "Flex 200 µL filtered tips",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_flex_96_filtertiprack_200ul",
+   "v13",
+   "tips"
+  ],
+  "reviewObservation": "黄中板、黑底座与亮色枪头阵列在正反斜视中都可识别。滤芯版本与无滤芯版本外壳同类，滤芯与管口需在近景区分。",
+  "nextVisualCheck": "放大检查 PC-ABS 卡缝、标签贴面、顶排孔唇与 96 支枪头的自遮挡。",
+  "revisionObservation": "彩色中板、深色底座与浅色枪头阵列形成三层。局部接缝在标签侧比较容易定位；白色滤芯需对照单支近景辨认。"
+ },
+ "R04/tips/opentrons_flex_96_filtertiprack_20ul": {
+  "productGroup": "Flex 20 µL filtered tips",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_flex_96_filtertiprack_20ul",
+   "v13",
+   "tips"
+  ],
+  "reviewObservation": "绿中板、黑底座与亮色枪头阵列在正反斜视中都可识别。滤芯版本与无滤芯版本外壳同类，滤芯与管口需在近景区分。",
+  "nextVisualCheck": "放大检查 PC-ABS 卡缝、标签贴面、顶排孔唇与 96 支枪头的自遮挡。",
+  "revisionObservation": "彩色中板、深色底座与浅色枪头阵列形成三层。局部接缝在标签侧比较容易定位；白色滤芯需对照单支近景辨认。"
+ },
+ "R04/tips/opentrons_flex_96_filtertiprack_50ul": {
+  "productGroup": "Flex 50 µL filtered tips",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_flex_96_filtertiprack_50ul",
+   "v13",
+   "tips"
+  ],
+  "reviewObservation": "品红中板、黑底座与亮色枪头阵列在正反斜视中都可识别。滤芯版本与无滤芯版本外壳同类，滤芯与管口需在近景区分。",
+  "nextVisualCheck": "放大检查 PC-ABS 卡缝、标签贴面、顶排孔唇与 96 支枪头的自遮挡。",
+  "revisionObservation": "彩色中板、深色底座与浅色枪头阵列形成三层。局部接缝在标签侧比较容易定位；白色滤芯需对照单支近景辨认。"
+ },
+ "R04/tips/opentrons_flex_96_tiprack_1000ul": {
+  "productGroup": "Flex 1000 µL tip system",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_flex_96_tiprack_1000ul",
+   "v13",
+   "tips"
+  ],
+  "reviewObservation": "蓝中板、黑底座与亮色枪头阵列在正反斜视中都可识别。无滤芯版本需让薄壁口边与孔心有明暗层次，避免看成白色实心网。",
+  "nextVisualCheck": "放大检查 PC-ABS 卡缝、标签贴面、顶排孔唇与 96 支枪头的自遮挡。",
+  "revisionObservation": "盒身能读出中板和黑底交界，顶部有一整排浅色管口。整体识别色与容量对应，单孔壁厚需放大。"
+ },
+ "R04/tips/opentrons_flex_96_tiprack_200ul": {
+  "productGroup": "Flex 200 µL tip system",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_flex_96_tiprack_200ul",
+   "v13",
+   "tips"
+  ],
+  "reviewObservation": "黄中板、黑底座与亮色枪头阵列在正反斜视中都可识别。无滤芯版本需让薄壁口边与孔心有明暗层次，避免看成白色实心网。",
+  "nextVisualCheck": "放大检查 PC-ABS 卡缝、标签贴面、顶排孔唇与 96 支枪头的自遮挡。",
+  "revisionObservation": "盒身能读出中板和黑底交界，顶部有一整排浅色管口。整体识别色与容量对应，单孔壁厚需放大。"
+ },
+ "R04/tips/opentrons_flex_96_tiprack_20ul": {
+  "productGroup": "Flex 20 µL tip system",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_flex_96_tiprack_20ul",
+   "v13",
+   "tips"
+  ],
+  "reviewObservation": "绿中板、黑底座与亮色枪头阵列在正反斜视中都可识别。无滤芯版本需让薄壁口边与孔心有明暗层次，避免看成白色实心网。",
+  "nextVisualCheck": "放大检查 PC-ABS 卡缝、标签贴面、顶排孔唇与 96 支枪头的自遮挡。",
+  "revisionObservation": "盒身能读出中板和黑底交界，顶部有一整排浅色管口。整体识别色与容量对应，单孔壁厚需放大。"
+ },
+ "R04/tips/opentrons_flex_96_tiprack_50ul": {
+  "productGroup": "Flex 50 µL tip system",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_flex_96_tiprack_50ul",
+   "v13",
+   "tips"
+  ],
+  "reviewObservation": "品红中板、黑底座与亮色枪头阵列在正反斜视中都可识别。无滤芯版本需让薄壁口边与孔心有明暗层次，避免看成白色实心网。",
+  "nextVisualCheck": "放大检查 PC-ABS 卡缝、标签贴面、顶排孔唇与 96 支枪头的自遮挡。",
+  "revisionObservation": "盒身能读出中板和黑底交界，顶部有一整排浅色管口。整体识别色与容量对应，单孔壁厚需放大。"
+ },
+ "R04/tips/opentrons_flex_96_tiprack_adapter": {
+  "productGroup": "Flex 96-channel tip rack adapter",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_flex_96_tiprack_adapter",
+   "v14"
+  ],
+  "reviewObservation": "两侧立壁和顶部定位销可见，库图是亮银金属，R08 一个方向侧壁过暗。",
+  "nextVisualCheck": "比较销的柔和高光、立壁折边及底部小切口。",
+  "revisionObservation": "立壁的几何边界保留，局部钢面和塑料外观分别调整；标准机位的暗侧仍需对照银色原厂图。"
+ },
+ "R04/tips/opentrons_flex_tiprack_lid": {
+  "productGroup": "Flex tip rack lid",
+  "evidenceScope": "direct-product",
+  "references": [
+   "lib-opentrons_flex_tiprack_lid",
+   "tips"
+  ],
+  "reviewObservation": "透明成型盖仅靠边缘和顶面反射显形，R08 使用玻璃类命名，手册确认盖料为 PP。",
+  "nextVisualCheck": "在有/无中板两种状态检查边缘和雾度，观察塑料而非厚玻璃的高光。",
+  "revisionObservation": "成型 PP 盖的透明边缘保持可读，换到 B 可看底部扣边。灰底不会呈现装到彩盒后才有的透射色。"
+ },
+ "R05/device/flex": {
+  "productGroup": "Opentrons Flex robot assembly",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "v0",
+   "v3",
+   "v4",
+   "flex"
+  ],
+  "reviewObservation": "黑色前框、浅色外罩、透明窗与深色内腔为四个独立表面族，完整总成有内置枪头及机头，不能用一种全局反光修复。",
+  "nextVisualCheck": "用正视、低斜与舱内视角分开验收，检查嵌入部件与独立部件在同一光下相符。",
+  "revisionObservation": "黑框、浅侧壳与内装耗材能分层识别。外部机位可以看整体，舱内前灯、支撑和接触阴影应结合工作台演示检查。"
+ },
+ "R05/room/ceiling": {
+  "productGroup": "吊顶",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "吸声板、压条和四盏嵌灯共享同一高度，灯罩与板缝须靠发光/粗糙度分层。",
+  "nextVisualCheck": "从灯下和斜下方查看灯罩是否吞掉板缝。",
+  "revisionObservation": "A 主要见吊顶外侧，B 转到底部看嵌灯和分格。五金的细微表面调整在全顶板尺寸中占比较小。"
+ },
+ "R05/room/daylight_window": {
+  "productGroup": "采光窗",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "窗光板与窗框有不同材质，窗体是房间布光的视觉位置，乳白漫透面不宜照搬主机透明窗。",
+  "nextVisualCheck": "从台面方向观察高亮窗边和框角，不调换光源位置。",
+  "revisionObservation": "细框和亮色窗面保持分离，框材发生细微修订。透过室内墙洞的感受由整室视角判断。"
+ },
+ "R05/room/door": {
+  "productGroup": "实验室门",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "窄观察窗、浅色门板和金属五金的反光宽度应不同；门窗玻璃可从长边看出厚度。",
+  "nextVisualCheck": "开门一半，查看玻璃侧边、铰链及门扇接缝。",
+  "revisionObservation": "绿门、浅框与窄观察窗仍可辨，涂层与五金各自调整。单件图中整体没有明显重新着色。"
+ },
+ "R05/room/floor": {
+  "productGroup": "卷材地面",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "低角观看应是连续卷材上柔和斑驳的哑光，避免地面变成镜面或出现重复大颗粒。",
+  "nextVisualCheck": "用沿走道的低机位检查重复纹及凳脚接触。",
+  "revisionObservation": "卷材地面保持低光泽的灰绿色，大面积同色性保留；贴图尺度更适合在室内水平移动时判断。"
+ },
+ "R05/room/instrument_bench_frame": {
+  "productGroup": "仪器台架",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "四腿钢架与橡胶脚为不同表面，薄横撑边不能以整条黑线代替。",
+  "nextVisualCheck": "在工作台下看脚垫与地面的关系。",
+  "revisionObservation": "浅色钢架和细小黑脚仍可区分。横撑轮廓不受局部材料修订影响，落地接触阴影需在整室中测试。"
+ },
+ "R05/room/instrument_drawers": {
+  "productGroup": "仪器台抽屉",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "柜体、抽面、金属拉手与胶脚独立，下方抽面应保留等宽暗缝。",
+  "nextVisualCheck": "看抽屉打开和关闭时的把手背面与抽缝。",
+  "revisionObservation": "浅色柜体、绿抽面与窄拉手保持分区。新纹理属于抽面与局部五金，从全柜机位看整体色差很小。"
+ },
+ "R05/room/instrument_worktop": {
+  "productGroup": "仪器台面",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "独立树脂台板的大平面最易出现贴图重复与滑动高光，端边要有细小圆角读取。",
+  "nextVisualCheck": "用低掠角检查前沿，在整室内同时看机脚下阴影。",
+  "revisionObservation": "深色台板在浅背景中轮廓清楚。大面反射变化细微，靠近台面并移动相机更适合检查树脂高光。"
+ },
+ "R05/room/pipette_stand": {
+  "productGroup": "手动移液器架",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "三支不同识别色的手动器具与底座共用布景，型号未指定；架脚与枪身塑料应能区分。",
+  "nextVisualCheck": "单看插槽接触面，保留枪体颜色层次。",
+  "revisionObservation": "支架和三个彩色按钮没有混成一色，局部塑料有不同反光。没有厂牌型号，作为布景外观保留。"
+ },
+ "R05/room/room_back": {
+  "productGroup": "后墙",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "后墙涂料与踢脚/色带分区，镜头面对主机时它占据大面积背景。",
+  "nextVisualCheck": "检查补光后墙面颗粒及转角；防止暗边割裂墙面。",
+  "revisionObservation": "墙面与下沿色带仍连续，新的局部表面处理保留整体明度。细窄墙边和门窗缺口可另在整室接缝处核验。"
+ },
+ "R05/room/room_front": {
+  "productGroup": "前墙",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "前墙涂料和下沿分区与房间其他墙体相接。",
+  "nextVisualCheck": "从反向视角查前墙与门框交界。",
+  "revisionObservation": "墙面与下沿色带仍连续，新的局部表面处理保留整体明度。细窄墙边和门窗缺口可另在整室接缝处核验。"
+ },
+ "R05/room/room_left": {
+  "productGroup": "左墙",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "左墙涂料与较低的防护色带应连续，不随相机角度出现亮条。",
+  "nextVisualCheck": "沿与相邻墙的接线复查涂层粗糙度。",
+  "revisionObservation": "墙面与下沿色带仍连续，新的局部表面处理保留整体明度。细窄墙边和门窗缺口可另在整室接缝处核验。"
+ },
+ "R05/room/room_right": {
+  "productGroup": "右墙",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "右墙上部涂层与下部配色明确，侧向窗光会放大任何贴图接缝。",
+  "nextVisualCheck": "从侧面检查门窗周边边缘与墙体法线。",
+  "revisionObservation": "墙面与下沿色带仍连续，新的局部表面处理保留整体明度。细窄墙边和门窗缺口可另在整室接缝处核验。"
+ },
+ "R05/room/service_raceway": {
+  "productGroup": "电源线槽",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "线槽的浅色槽体、黑插槽和金属件应分别反光，细缝仅在面板边出现。",
+  "nextVisualCheck": "近距离核对插孔凹入感、金属钉定位和外壳接线。",
+  "revisionObservation": "黑色插座在浅色线槽上清楚，修订落在塑料面与五金，远景的整体明暗差别很小。"
+ },
+ "R05/room/shelf": {
+  "productGroup": "墙上搁板",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "搁板薄边和支架呈不同粗糙度；后缘容易与背景墙合并。",
+  "nextVisualCheck": "从下方向上查看托架与板底。",
+  "revisionObservation": "薄板和折弯支架仍能分辨，正面宽度上局部纹理较轻，靠墙交界需结合房间遮挡检查。"
+ },
+ "R05/room/sink_basin": {
+  "productGroup": "水盆与龙头",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "盆底、龙头弯弧、下水口和橡胶边缘具有不同的高光曲率，拉丝要随钢板方向。",
+  "nextVisualCheck": "采用两个斜角检查龙头曲面和盆底反射，保留排水口。",
+  "revisionObservation": "盆沿和盆内的亮度重新分层，正斜视可见内盆从近黑转为较明亮的金属，反侧也能读出盆体深度。"
+ },
+ "R05/room/sink_cabinet": {
+  "productGroup": "水槽下柜",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "双门中缝和下方脚垫形成两类暗线，拉手有窄金属反光。",
+  "nextVisualCheck": "看开门时门框厚度与门板边。",
+  "revisionObservation": "绿色双门与浅壳的分色保留，中缝和小把手仍清楚，阴影应随柜门未来的活动状态更新。"
+ },
+ "R05/room/stool": {
+  "productGroup": "实验凳",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "五脚架与脚圈的金属反光、黑色坐垫的漫反射不应相近。",
+  "nextVisualCheck": "从下方看脚圈、脚轮和地面接触，避免细杆闪烁。",
+  "revisionObservation": "坐垫仍为黑色哑面，脚圈与脚架保留窄亮边。材质修订对 A 视角的金属部分更容易察觉。"
+ },
+ "R05/room/tall_cabinet": {
+  "productGroup": "高柜",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "双门长竖缝与外壳折边在整柜上最显眼，不宜画成均匀实黑条。",
+  "nextVisualCheck": "开门后检查铰链方向和柜体内侧与门边粗糙度。",
+  "revisionObservation": "长门中缝和下部深色底板清晰。柜涂层与小件有新的局部纹理，全柜视角没有明显改色。"
+ },
+ "R05/room/upper_cabinet": {
+  "productGroup": "吊柜",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "吊柜两门中缝、底板和拉手需靠边缘及短高光分层。",
+  "nextVisualCheck": "在下方仰视柜底与拉手的亮暗关系。",
+  "revisionObservation": "中缝及下沿拉手仍可见，涂层和五金已分开调整。低像素近缩图不足以评价拉手粗糙度。"
+ },
+ "R05/room/wash_backsplash": {
+  "productGroup": "防溅瓷砖",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "瓷砖釉面和勾缝是不同光泽，近拍看接缝应有细微深度。",
+  "nextVisualCheck": "用水槽侧面低角检查缝槽宽度和不同砖的反光连续性。",
+  "revisionObservation": "浅色挡水背板保留，单件远景中勾缝深度不突出；近景掠射光更适合判断釉面/缝的区分。"
+ },
+ "R05/room/wash_bench_frame": {
+  "productGroup": "洗涤台架",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "架体涂层和黑胶脚有独立材质，横撑下侧要能读出轮廓。",
+  "nextVisualCheck": "看实际安装状态的梁脚与污水区地面接触。",
+  "revisionObservation": "浅色钢架和细小黑脚仍可区分。横撑轮廓不受局部材料修订影响，落地接触阴影需在整室中测试。"
+ },
+ "R05/room/wash_bottle": {
+  "productGroup": "弯嘴洗瓶",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "塑料瓶体、彩盖与细弯嘴材质应有透明度差异；当前为通用布景。",
+  "nextVisualCheck": "从喷嘴侧后方检验细管高光以及瓶肩轮廓。",
+  "revisionObservation": "白瓶、蓝盖和透明弯嘴仍可分辨。局部材质改变对背景明度依赖较大，瓶嘴轮廓仍很细。"
+ },
+ "R05/room/wash_drawers": {
+  "productGroup": "洗涤台抽屉",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "拉手与抽面反射应分开，抽屉面之间的阴影跟随真实接缝。",
+  "nextVisualCheck": "比较关合与拉开状态下的底边和侧壁。",
+  "revisionObservation": "浅色柜体、绿抽面与窄拉手保持分区。新纹理属于抽面与局部五金，从全柜机位看整体色差很小。"
+ },
+ "R05/room/wash_worktop": {
+  "productGroup": "洗涤台面",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "洗涤侧台面和盆缘相接，树脂面应较盆体不锈钢更漫反射。",
+  "nextVisualCheck": "在盆口与挡水边用近侧光检查接缝。",
+  "revisionObservation": "深色台板在浅背景中轮廓清楚。大面反射变化细微，靠近台面并移动相机更适合检查树脂高光。"
+ },
+ "R05/room/shelf_bottle_0": {
+  "productGroup": "通用试剂瓶 / 棕瓶",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "棕色瓶身、蓝色瓶盖和标签各有材质槽。瓶肩高光和标签哑面需保留；模型未指定原厂、树脂或玻璃牌号。",
+  "nextVisualCheck": "在近、远两个距离分别检查瓶身透光及盖子螺纹边缘。",
+  "revisionObservation": "棕色瓶身仍有亮肩部，蓝盖与浅色标签分别可辨。局部修订集中在标签/盖，未给架上瓶指定厂家树脂。"
+ },
+ "R05/room/shelf_bottle_1": {
+  "productGroup": "通用试剂瓶 / 棕瓶",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "棕色瓶身、蓝色瓶盖和标签各有材质槽。瓶肩高光和标签哑面需保留；模型未指定原厂、树脂或玻璃牌号。",
+  "nextVisualCheck": "在近、远两个距离分别检查瓶身透光及盖子螺纹边缘。",
+  "revisionObservation": "棕色瓶身仍有亮肩部，蓝盖与浅色标签分别可辨。局部修订集中在标签/盖，未给架上瓶指定厂家树脂。"
+ },
+ "R05/room/shelf_bottle_2": {
+  "productGroup": "通用试剂瓶 / 浅色瓶",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "浅色瓶身、蓝色瓶盖和标签各有材质槽。瓶肩高光和标签哑面需保留；模型未指定原厂、树脂或玻璃牌号。",
+  "nextVisualCheck": "在近、远两个距离分别检查瓶身透光及盖子螺纹边缘。",
+  "revisionObservation": "浅色瓶身与蓝盖在标准机位仍能区分，肩部与侧壁变化较柔和；没有厂家型号可用于树脂定色。"
+ },
+ "R05/room/shelf_bottle_3": {
+  "productGroup": "通用试剂瓶 / 浅色瓶",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "浅色瓶身、蓝色瓶盖和标签各有材质槽。瓶肩高光和标签哑面需保留；模型未指定原厂、树脂或玻璃牌号。",
+  "nextVisualCheck": "在近、远两个距离分别检查瓶身透光及盖子螺纹边缘。",
+  "revisionObservation": "浅色瓶身与蓝盖在标准机位仍能区分，肩部与侧壁变化较柔和；没有厂家型号可用于树脂定色。"
+ },
+ "R05/room/shelf_bottle_4": {
+  "productGroup": "通用试剂瓶 / 棕瓶",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "棕色瓶身、蓝色瓶盖和标签各有材质槽。瓶肩高光和标签哑面需保留；模型未指定原厂、树脂或玻璃牌号。",
+  "nextVisualCheck": "在近、远两个距离分别检查瓶身透光及盖子螺纹边缘。",
+  "revisionObservation": "棕色瓶身仍有亮肩部，蓝盖与浅色标签分别可辨。局部修订集中在标签/盖，未给架上瓶指定厂家树脂。"
+ },
+ "R05/room/shelf_bottle_5": {
+  "productGroup": "通用试剂瓶 / 浅色瓶",
+  "evidenceScope": "scenery",
+  "references": [],
+  "reviewObservation": "浅色瓶身、蓝色瓶盖和标签各有材质槽。瓶肩高光和标签哑面需保留；模型未指定原厂、树脂或玻璃牌号。",
+  "nextVisualCheck": "在近、远两个距离分别检查瓶身透光及盖子螺纹边缘。",
+  "revisionObservation": "浅色瓶身与蓝盖在标准机位仍能区分，肩部与侧壁变化较柔和；没有厂家型号可用于树脂定色。"
+ },
+ "R05/room/stop_pendant": {
+  "productGroup": "Flex Emergency Stop Pendant",
+  "evidenceScope": "assembly-or-family",
+  "references": [
+   "estop"
+  ],
+  "reviewObservation": "模型呈黄色壳、红蘑菇头、黑色底座及出线防折护套，项目标注外观估形。官方说明可核实功能，不能用来标定这版壳体颜色。",
+  "nextVisualCheck": "补同款实体的正面与出线侧照片，区分按钮、护套和固定壳体。",
+  "revisionObservation": "红蘑菇头、黄壳和黑基座保持判读，修订落在胶件/黑色部位；具体外壳版本仍属总成级依据。"
+ },
+ "room": {
+  "productGroup": "已装配实验室",
+  "evidenceScope": "assembly-snapshot",
+  "references": [],
+  "reviewObservation": "整室含 31 个房间构件、主机与若干已装配耗材；房间快照可复核整机尺度和各材质在同一照明下的相对表现。",
+  "nextVisualCheck": "与独立 GLB 使用同一资产版本，在室内总景和主机近景检查嵌入部件、窗反光及台面接触。",
+  "revisionObservation": "全景保留主机、台柜和通道的相对位置，近机位可复看内舱与已装配耗材。摄影棚单件视图不包含运行时灯光和互动阴影。"
+ }
+}

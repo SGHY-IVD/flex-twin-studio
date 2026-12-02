@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Flex 实验室 · 装配工作台 R08</title><style>/*STYLE*/</style></head><body>
+<header><div class="signature" aria-hidden="true"><i></i><i></i><i></i></div><h1>Flex 实验室</h1><span class="headsep"></span><span class="subtitle">装配工作台</span><div class="version">R08</div></header>
+<main><section class="viewport" id="stage" aria-label="实验室三维视图">
+<canvas id="view" tabindex="0" aria-label="可旋转、漫游和点选的实验室"></canvas>
+<img id="productPhoto" hidden src="PRODUCT_SRC" alt="初始装配的 Cycles 产品渲染"><img id="poster" src="POSTER_SRC" alt="Flex 实验室效果图">
+<div class="stagehead"><div class="mode" role="group" aria-label="观察模式"><button data-mode="orbit" class="active">环视</button><button data-mode="walk">第一人称</button><button data-mode="photo">产品渲染</button></div><div class="viewtools"><button id="regions" class="floating" aria-pressed="false" title="显示官方操作区域的工程轮廓">操作区</button><button id="resetView" class="floating" title="复位当前视角">视角复位</button></div></div>
+<div id="load" aria-live="polite"><span class="spinner"></span><span id="loadText">正在打开实验室</span></div>
+<div id="target" hidden></div><div id="hintPoint" hidden></div>
+<div id="objectCard" hidden><span id="objectTitle"></span><button id="roomAction" hidden></button><button id="inspectPicked" hidden>查看单件</button><button class="closeCard" aria-label="取消选择">×</button></div>
+<div id="notice" role="status" hidden></div>
+<div class="stagefoot"><div id="caption"><span class="live"></span><span id="placeName">实验室全景</span></div><div class="views"><button data-shot="wide">全景</button><button data-shot="device">主机</button><button data-shot="tips">枪头盒</button></div><button id="exitInspect" hidden>返回实验室</button></div>
+<div id="pad" hidden><button data-dir="KeyW" aria-label="向前">↑</button><div><button data-dir="KeyA" aria-label="向左">←</button><button data-dir="KeyS" aria-label="向后">↓</button><button data-dir="KeyD" aria-label="向右">→</button></div></div>
+</section>
+<aside><div class="tabs" role="group" aria-label="资产面板"><button data-tab="catalog" class="active">资产目录 <small id="total"></small></button><button data-tab="installed">当前装配 <small id="used"></small></button></div>
+<section id="catalogPanel"><div class="filters"><input id="search" type="search" placeholder="搜索模型、型号或容量" aria-label="搜索资产"><select id="family" aria-label="筛选资产类型"><option value="">全部类型</option></select></div><div id="assets" class="scroll" aria-label="模型列表"></div></section>
+<section id="installedPanel" hidden><div class="configTop"><span>设备上的可配置部件</span><button id="demo">装配示例</button></div><div id="installed" class="scroll"></div><div class="configInfo" id="saveStatus"></div></section>
+<div class="details"><div class="selHeader"><div id="selFamily"></div><button id="export" disabled title="导出含贴图与原有动作的单件 GLB">导出 GLB</button></div><h2 id="selName">选择一个模型</h2><p id="dimensions"></p><div id="clipBox" hidden><label for="clip">部件动作</label><div class="inline"><select id="clip"></select><button id="play">播放</button></div></div><div id="mountBox" hidden><label for="mountTo">装配位置</label><select id="mountTo"></select></div><div class="actions"><button id="inspect" disabled>查看单件</button><button id="mount" disabled>装入</button><button id="remove" hidden>移除</button></div></div>
+</aside></main><footer><span id="help">左键拖动旋转 · 滚轮缩放 · 单击选取</span><span id="saveBadge"></span></footer>
+<!--ASSET_PACK-->
+<script type="text/plain" id="chamberProbe">CHAMBER_HDR</script><script type="text/plain" id="roomProbe">ROOM_PROBE</script><script type="text/plain" id="glassProbe">GLASS_PROBE</script><script type="text/plain" id="benchContact">CONTACT_MAP</script><script type="text/plain" id="indirectAtlas">ATLAS_DATA</script><script type="application/json" id="probePositions">PROBE_SETTINGS</script><script>/*APP_BUNDLE*/</script></body></html>

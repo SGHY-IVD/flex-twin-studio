@@ -1,0 +1,25 @@
+{
+  "runtime": "187",
+  "passed": true,
+  "nominalCutouts": 12,
+  "restoredD1WorldMetres": [
+    0.30778801441192627,
+    1.0390000343322754,
+    -1.0298124933242798
+  ],
+  "checks": [
+    "initial occupancy and temperature slot options",
+    "module/adapter/plate position",
+    "owner lookup",
+    "double-width thermocycler / stock tile restoration",
+    "stacker articulated clips and side-panel ports",
+    "HEPA roof and chute panel changes",
+    "snapshot restore and reset",
+    "magnetic bed parenting",
+    "mount cascading removal",
+    "empty rack with 96 addressable nozzles and tip length checks",
+    "vacuum counterbottle position and footprint",
+    "concurrent slot reservations",
+    "idempotent transforms"
+  ]
+}

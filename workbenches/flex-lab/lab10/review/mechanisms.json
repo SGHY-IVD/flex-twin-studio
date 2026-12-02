@@ -1,0 +1,286 @@
+{
+  "revision": "R10",
+  "manifestSHA256": "184fc271a76f5e426c98eb29b0318f3acc3ba3bef00c8d6f920103b034f8ee45",
+  "modelsMatchManifest": true,
+  "models": {
+    "inputFiles": 129,
+    "completed": 129,
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "reciprocalClipPairs": 17,
+    "lampBindings": 14,
+    "embeddedImages": 1792,
+    "clips": 42,
+    "contractActions": 64
+  },
+  "textures": {
+    "assets": 129,
+    "embeddedReferences": 1792,
+    "uniqueDecodedImages": 130,
+    "decodedReferencesByMime": {
+      "image/png": 1792
+    },
+    "errors": 0
+  },
+  "actionBackends": {
+    "state-only": 16,
+    "native-glTF": 38,
+    "visibility": 4,
+    "external-transfer": 6
+  },
+  "khronosWarnings": {
+    "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 2406
+  },
+  "khronosWarningsR09": {
+    "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 2399
+  },
+  "captures": [
+    {
+      "asset": "R03/modules/flex_thermocycler_module_v2",
+      "clip": "R10_TC_Lid_Open",
+      "sha256": "89116f736290966eb0829c2d3f6e1cc0c536228d9bfb326a09cc9917641d7ebe",
+      "observedShape": "different-endpoints",
+      "durationSeconds": 1.850000023841858,
+      "phases": [
+        0,
+        0.5,
+        1
+      ],
+      "poseSheet": "final-module-views/R03__modules__flex_thermocycler_module_v2__R10_TC_Lid_Open/poses.jpg",
+      "views": [
+        [
+          0,
+          12674,
+          20677
+        ],
+        [
+          0,
+          22780,
+          22799
+        ]
+      ]
+    },
+    {
+      "asset": "R03/modules/flex_heater_shaker_module_v1_left",
+      "clip": "R10_HS_Orbit",
+      "sha256": "b38a9622fd387656e86cf1745e29430101277cb5e9d658f7638ef11271f393b5",
+      "observedShape": "returns-to-start",
+      "durationSeconds": 1.7999999523162842,
+      "phases": [
+        0,
+        0.166667,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "poseSheet": "final-module-views/R03__modules__flex_heater_shaker_module_v1_left__R10_HS_Orbit/poses.jpg",
+      "views": [
+        [
+          0,
+          1787,
+          1773,
+          1788,
+          1773,
+          0
+        ],
+        [
+          0,
+          1611,
+          1629,
+          1611,
+          1629,
+          0
+        ]
+      ]
+    },
+    {
+      "asset": "R03/hepa/flex_hepa_uv_module",
+      "clip": "HEPA_cover_service",
+      "sha256": "0f88e1593ab5a6a7ba4d089b13945d9d4f8eb40f1136ea162d36ccaa8fe94c21",
+      "observedShape": "different-endpoints",
+      "durationSeconds": 1,
+      "phases": [
+        0,
+        0.5,
+        1
+      ],
+      "poseSheet": "final-module-views/R03__hepa__flex_hepa_uv_module__HEPA_cover_service/poses.jpg",
+      "views": [
+        [
+          0,
+          16976,
+          22706
+        ],
+        [
+          0,
+          4794,
+          30848
+        ]
+      ]
+    },
+    {
+      "asset": "R03/stacker/flex_stacker_gen1",
+      "clip": "Shuttle_transfer",
+      "sha256": "a78f0d15d87ed2d28efe8220785e38f6afe7b2c182ca58fddeef22e4248d5227",
+      "observedShape": "returns-to-start",
+      "durationSeconds": 4.041666507720947,
+      "phases": [
+        0,
+        0.226804,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "poseSheet": "final-mechanism-views/R03__stacker__flex_stacker_gen1__Shuttle_transfer/poses.jpg",
+      "views": [
+        [
+          0,
+          5735,
+          5736,
+          5950,
+          5735,
+          0
+        ],
+        [
+          0,
+          10632,
+          10941,
+          9806,
+          10632,
+          0
+        ]
+      ]
+    },
+    {
+      "asset": "R03/modules/flex_heater_shaker_module_v1_left",
+      "clip": "R10_HS_Latch_Open",
+      "sha256": "b38a9622fd387656e86cf1745e29430101277cb5e9d658f7638ef11271f393b5",
+      "observedShape": "different-endpoints",
+      "durationSeconds": 0.6000000238418579,
+      "phases": [
+        0,
+        0.5,
+        1
+      ],
+      "poseSheet": "final-mechanism-views/R03__modules__flex_heater_shaker_module_v1_left__R10_HS_Latch_Open/poses.jpg",
+      "views": [
+        [
+          0,
+          4077,
+          7207
+        ],
+        [
+          0,
+          3230,
+          4718
+        ]
+      ]
+    },
+    {
+      "asset": "R03/modules/flex_magnetic_block_v1",
+      "clip": "Spring_bed_passive_load",
+      "sha256": "ef981034cfe1b67038eebf1d3cc93fef61ac38a5985ff41f437fd297925bbc06",
+      "observedShape": "different-endpoints",
+      "durationSeconds": 1,
+      "phases": [
+        0,
+        0.5,
+        1
+      ],
+      "poseSheet": "final-mechanism-views/R03__modules__flex_magnetic_block_v1__Spring_bed_passive_load/poses.jpg",
+      "views": [
+        [
+          0,
+          10218,
+          19993
+        ],
+        [
+          0,
+          10147,
+          14410
+        ]
+      ]
+    },
+    {
+      "asset": "R03/robot/flex_pipette_8ch",
+      "clip": "flex_pipette_8ch.drop_tips",
+      "sha256": "295f0e85e5ccab19e04bd915acbdeb5cd402f48b0147b627c8833d00143381fd",
+      "observedShape": "different-endpoints",
+      "durationSeconds": 1.0199999809265137,
+      "phases": [
+        0,
+        0.5,
+        1
+      ],
+      "poseSheet": "detail-views/R03__robot__flex_pipette_8ch__flex_pipette_8ch.drop_tips/poses.jpg",
+      "views": [
+        [
+          0,
+          8601,
+          14711
+        ],
+        [
+          0,
+          5401,
+          12571
+        ]
+      ]
+    },
+    {
+      "asset": "R04/pipette/flex_96channel_1000",
+      "clip": "flex_96channel_1000.drop_tips",
+      "sha256": "111ee7c071de3e8aaa204a4292690a4a4ac5738cab0fa513da23ba3a2fcbf1a3",
+      "observedShape": "different-endpoints",
+      "durationSeconds": 1.0199999809265137,
+      "phases": [
+        0,
+        0.5,
+        1
+      ],
+      "poseSheet": "detail-views/R04__pipette__flex_96channel_1000__flex_96channel_1000.drop_tips/poses.jpg",
+      "views": [
+        [
+          0,
+          20693,
+          29568
+        ],
+        [
+          0,
+          15391,
+          29404
+        ]
+      ]
+    },
+    {
+      "asset": "R03/robot/flex_gripper",
+      "clip": "flex_gripper.open_jaws",
+      "sha256": "2c32a4ee685858e439d5140a2ed54d73d04c42e657d0428fe2c05233aec48a90",
+      "observedShape": "different-endpoints",
+      "durationSeconds": 0.6800000071525574,
+      "phases": [
+        0,
+        0.5,
+        1
+      ],
+      "poseSheet": "detail-views/R03__robot__flex_gripper__flex_gripper.open_jaws/poses.jpg",
+      "views": [
+        [
+          0,
+          17118,
+          25845
+        ],
+        [
+          0,
+          10956,
+          18691
+        ]
+      ]
+    }
+  ],
+  "actionSheets": [
+    "Flex_R10_Tool_Poses.jpg",
+    "Flex_R10_Module_Poses.jpg"
+  ]
+}

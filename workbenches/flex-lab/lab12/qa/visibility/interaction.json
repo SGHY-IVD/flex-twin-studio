@@ -1,0 +1,187 @@
+{
+  "entry": "Flex_Lab_R12_Stream.html",
+  "htmlSha256": "495e723dcadca47190feeab4b0ce69779be22b44190f88bf6d7bd34baac89177",
+  "checks": [
+    "Clear fixed panes and moving door panes omit solid shadows; visible pull casts a shadow",
+    "Orbit click selects the closed front-door pull",
+    "Orbit click passes through fixed left window to the installed B1 component",
+    "Native Pointer Lock and E open the actual folding door; only opaque hardware draws a moving shadow",
+    "E from a repeatable front observer closes the previously open door, using its nearest visible glass surface",
+    "Locked side-window reticle resolves the B1 heater-shaker before clicking"
+  ],
+  "pageErrors": [],
+  "externalRequests": [],
+  "browser": "143.0.7499.0",
+  "meshShadowFlags": [
+    {
+      "kind": "door",
+      "name": "FRONT_DOOR_CLEAR_PC_UPPER_1",
+      "cast": false,
+      "receive": false,
+      "visible": true
+    },
+    {
+      "kind": "door",
+      "name": "FRONT_DOOR_CLEAR_PC_UPPER_2",
+      "cast": false,
+      "receive": false,
+      "visible": true
+    },
+    {
+      "kind": "door",
+      "name": "FRONT_DOOR_CLEAR_PC_LOWER_1",
+      "cast": false,
+      "receive": false,
+      "visible": true
+    },
+    {
+      "kind": "door",
+      "name": "FRONT_DOOR_CLEAR_PC_LOWER_2",
+      "cast": false,
+      "receive": false,
+      "visible": true
+    },
+    {
+      "kind": "pull",
+      "name": "R12_FRONT_DOOR_PULL_1",
+      "cast": true,
+      "receive": true,
+      "visible": true
+    },
+    {
+      "kind": "pull",
+      "name": "R12_FRONT_DOOR_PULL_2",
+      "cast": true,
+      "receive": true,
+      "visible": true
+    },
+    {
+      "kind": "side",
+      "name": "WINDOW_L_LOWER_1",
+      "cast": false,
+      "receive": false,
+      "visible": true
+    },
+    {
+      "kind": "side",
+      "name": "WINDOW_L_LOWER_2",
+      "cast": false,
+      "receive": false,
+      "visible": true
+    },
+    {
+      "kind": "side",
+      "name": "WINDOW_L_UPPER_1",
+      "cast": false,
+      "receive": false,
+      "visible": true
+    },
+    {
+      "kind": "side",
+      "name": "WINDOW_L_UPPER_2",
+      "cast": false,
+      "receive": false,
+      "visible": true
+    },
+    {
+      "kind": "side",
+      "name": "WINDOW_R_LOWER_1",
+      "cast": false,
+      "receive": false,
+      "visible": false
+    },
+    {
+      "kind": "side",
+      "name": "WINDOW_R_LOWER_2",
+      "cast": false,
+      "receive": false,
+      "visible": false
+    },
+    {
+      "kind": "side",
+      "name": "WINDOW_R_UPPER_1",
+      "cast": false,
+      "receive": false,
+      "visible": true
+    },
+    {
+      "kind": "side",
+      "name": "WINDOW_R_UPPER_2",
+      "cast": false,
+      "receive": false,
+      "visible": true
+    }
+  ],
+  "orbitSidePick": {
+    "x": 215,
+    "y": 225.99999999999977,
+    "pane": "WINDOW_L_LOWER_1",
+    "target": "PORT_FASCIA_MESH",
+    "targetId": "R03/modules/flex_heater_shaker_module_v1_left",
+    "paneMetres": 0.5833505972695199,
+    "targetMetres": 0.7755781596073458,
+    "eye": [
+      -0.46221198558807375,
+      1.2350000343322753,
+      -1.24481249332428
+    ],
+    "aim": [
+      0.3252880144864321,
+      1.0514000342562795,
+      -1.2868124814331532
+    ],
+    "selectedInstance": "placed-1"
+  },
+  "shadowCounts": {
+    "before": {
+      "pull": 4,
+      "door": 0,
+      "side": 0
+    },
+    "afterOpen": {
+      "pull": 18,
+      "door": 0,
+      "side": 0
+    },
+    "idleNewPullDraws": 0
+  },
+  "openDoorRay": {
+    "eye": [
+      0.4377880144119263,
+      1.8630000343322755,
+      -0.07981249332427987
+    ],
+    "aim": [
+      0.3700000144119262,
+      1.8424086620195577,
+      -0.8774936242549883
+    ],
+    "first": {
+      "mesh": "FRONT_DOOR_CLEAR_PC_LOWER_1",
+      "kind": "door",
+      "owner": "room",
+      "distance": 0.7992081097144792
+    }
+  },
+  "passed": false,
+  "failure": "{'input': 'locked', 'target': 'R05/device/flex', 'targetTitle': 'Flex 主机', 'selected': 'R05/device/flex', 'frame': True}",
+  "firstPersonSideReticle": {
+    "input": "locked",
+    "target": "R03/modules/flex_heater_shaker_module_v1_left",
+    "targetTitle": "热振荡模块 · 左侧安装",
+    "selected": "R05/device/flex",
+    "frame": true
+  },
+  "firstPersonSidePick": {
+    "input": "locked",
+    "target": "R05/device/flex",
+    "targetTitle": "Flex 主机",
+    "selected": "R05/device/flex",
+    "frame": true
+  },
+  "unverified": [
+    "Preserving the B1 reticle when dispatching a headless Chromium click under Pointer Lock: both target and selection read Flex host immediately afterwards."
+  ],
+  "firefox": "No installed executable",
+  "initialR12StreamSha256": "67a69e994852a4ea657a126200211bbecd142fd5f9dc028f8a2dba1853774596"
+}

@@ -1,0 +1,4008 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "package": "KhronosGroup/glTF-Validator npm gltf-validator",
+  "format": "glb",
+  "maxIssues": 0,
+  "ignoredIssues": [],
+  "severityOverrides": {},
+  "manifestSHA256": "962ef23f07657e166cf0798a134ec7746167e577ed6433365beffd07fef064bd",
+  "r08Commit": "9602641b354c4634766c5544b91238dc9e6afbb2",
+  "comparedFilePairs": 129,
+  "counts": {
+    "r08": {
+      "error": 0,
+      "warning": 2510,
+      "info": 985,
+      "hint": 0
+    },
+    "r09": {
+      "error": 0,
+      "warning": 2399,
+      "info": 1947,
+      "hint": 0
+    },
+    "introduced": {
+      "error": 0,
+      "warning": 17,
+      "info": 962,
+      "hint": 0
+    },
+    "resolved": {
+      "error": 0,
+      "warning": 128,
+      "info": 0,
+      "hint": 0
+    }
+  },
+  "byCode": {
+    "r08": {
+      "error": {},
+      "warning": {
+        "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 2510
+      },
+      "info": {
+        "UNUSED_OBJECT": 927,
+        "NODE_EMPTY": 46,
+        "IMAGE_NPOT_DIMENSIONS": 12
+      },
+      "hint": {}
+    },
+    "r09": {
+      "error": {},
+      "warning": {
+        "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 2399
+      },
+      "info": {
+        "UNUSED_OBJECT": 1555,
+        "NODE_EMPTY": 46,
+        "IMAGE_NPOT_DIMENSIONS": 346
+      },
+      "hint": {}
+    },
+    "introduced": {
+      "error": {},
+      "warning": {
+        "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 17
+      },
+      "info": {
+        "UNUSED_OBJECT": 628,
+        "IMAGE_NPOT_DIMENSIONS": 334
+      },
+      "hint": {}
+    },
+    "resolved": {
+      "error": {},
+      "warning": {
+        "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 128
+      },
+      "info": {},
+      "hint": {}
+    }
+  },
+  "reportedMessages": {
+    "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": {
+      "severity": "warning",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    "UNUSED_OBJECT": {
+      "severity": "info",
+      "message": "This object may be unused."
+    },
+    "NODE_EMPTY": {
+      "severity": "info",
+      "message": "Empty node encountered."
+    },
+    "IMAGE_NPOT_DIMENSIONS": {
+      "severity": "info",
+      "message": "Image has non-power-of-two dimensions: 192x192."
+    }
+  },
+  "newErrorsOrWarnings": [
+    {
+      "asset": "R03/robot/flex_robot_base_deck_rim_r02",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/5/primitives/7/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R04/tips/flex_empty_tiprack_1000ul",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/4/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R04/tips/flex_empty_tiprack_200ul",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/4/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R04/tips/flex_empty_tiprack_20ul",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/4/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R04/tips/flex_empty_tiprack_50ul",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/4/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R04/tips/opentrons_flex_96_filtertiprack_1000ul",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/6/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R04/tips/opentrons_flex_96_filtertiprack_200ul",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/6/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R04/tips/opentrons_flex_96_filtertiprack_20ul",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/6/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R04/tips/opentrons_flex_96_filtertiprack_50ul",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/6/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R04/tips/opentrons_flex_96_tiprack_1000ul",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/5/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R04/tips/opentrons_flex_96_tiprack_200ul",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/5/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R04/tips/opentrons_flex_96_tiprack_20ul",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/5/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R04/tips/opentrons_flex_96_tiprack_50ul",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/5/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R05/device/flex",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/44/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "R05/device/flex",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/152/primitives/7/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "room",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/195/primitives/1/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    },
+    {
+      "asset": "room",
+      "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+      "severity": "warning",
+      "pointer": "/meshes/646/primitives/7/material",
+      "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations."
+    }
+  ],
+  "deltaMatching": "Per asset, compare severity, message code, JSON pointer and complete message as multisets.",
+  "structure": {
+    "comparedFilePairs": 129,
+    "matchedFilePairs": 129,
+    "compared": "Scene roots and every node property (including hierarchy, transforms, mesh bindings and extras), all animation channels, sampler payloads, skins and inverse bind matrices. Geometry and material payloads may be revised.",
+    "mismatches": [],
+    "auditedComponents": [
+      {
+        "id": "R04/core/corning_384_wellplate_112ul_flat",
+        "r08GlbSha256": "cab27b1b7ccdb4dbf7c5818f84517e1904f087158c72af6a3ae0dd81762621cc",
+        "r09GlbSha256": "f8f3027310919e3626cd4bf8732cd9f8a6cb5758b2b3fb891b13e48167572b37",
+        "trianglesR08": 47648,
+        "trianglesR09": 73272,
+        "structureR08": "e8376596c3e6877f0b83782861cc46d7d80b5654a0c0b4868ecaa34a6d697d41",
+        "structureR09": "e8376596c3e6877f0b83782861cc46d7d80b5654a0c0b4868ecaa34a6d697d41",
+        "nodes": 1179,
+        "anchorNamedNodes": 1170,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/core/nest_96_wellplate_100ul_pcr_full_skirt",
+        "r08GlbSha256": "764e5b08176f8b4fda9ba234dce74a8d72c9284eca3cc1a8a7a7143d2566737a",
+        "r09GlbSha256": "b1ed5bb816f3b3c94b4bd98196abc4edce80e82489c90d2f7e84712fc582e196",
+        "trianglesR08": 73376,
+        "trianglesR09": 73376,
+        "structureR08": "3f1f3ed5fcfce2d3658336164e9f5f0d66d42f1c499f2b1008ee8a2eee566f15",
+        "structureR09": "3f1f3ed5fcfce2d3658336164e9f5f0d66d42f1c499f2b1008ee8a2eee566f15",
+        "nodes": 315,
+        "anchorNamedNodes": 306,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/core/nest_96_wellplate_200ul_flat",
+        "r08GlbSha256": "b700ea0dc739e9d9a492ee2f0eeef902d3efb9fa10ceb65b5e5f0dce1a13a8d9",
+        "r09GlbSha256": "412e2ecb1275c996dcb7690cd428a8abc9ff7bb8ac39f9464a71e30a26799120",
+        "trianglesR08": 18080,
+        "trianglesR09": 27792,
+        "structureR08": "ae51205cc22041f113b755e4646199c50181f0310dc66989340e091e70dc35af",
+        "structureR09": "ae51205cc22041f113b755e4646199c50181f0310dc66989340e091e70dc35af",
+        "nodes": 315,
+        "anchorNamedNodes": 306,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/core/nest_96_wellplate_2ml_deep",
+        "r08GlbSha256": "f9855a2655e90907dbc9671b47294a128853b0a4aa33f870c34f7c23edc12c73",
+        "r09GlbSha256": "eaeddfd1e0ffa110e331248f5dcad83f29e093f08379f586188910a08bbfae17",
+        "trianglesR08": 27296,
+        "trianglesR09": 27296,
+        "structureR08": "b1c3d903389ce663165d8f8096acf22b9cbe4461501794395e9531fb23e9e473",
+        "structureR09": "b1c3d903389ce663165d8f8096acf22b9cbe4461501794395e9531fb23e9e473",
+        "nodes": 315,
+        "anchorNamedNodes": 306,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt",
+        "r08GlbSha256": "91a379d77d9e7e0b8028d13c76c4dfa5745af4f65ca476dde58bcff8c0715800",
+        "r09GlbSha256": "398aec4e35ecc6ee52bf081a3d3978b1b79f307c2aa8b8452ea331aaaa0c5307",
+        "trianglesR08": 73376,
+        "trianglesR09": 73376,
+        "structureR08": "5026b3f5514c6f30ddad11adb20392fafa134f5233b000095ca5429f5d7a070c",
+        "structureR09": "5026b3f5514c6f30ddad11adb20392fafa134f5233b000095ca5429f5d7a070c",
+        "nodes": 315,
+        "anchorNamedNodes": 306,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/other/ev_resin_tips_flex_short_adapter",
+        "r08GlbSha256": "90eb682c4cc5999d0ff735a49f3db87de7284723405aa82bec64b4f0bd8e9b17",
+        "r09GlbSha256": "b5b26a7099ce5f934082e0193021a43cfd63161cbee8bf3e4362012315c529e1",
+        "trianglesR08": 2168,
+        "trianglesR09": 2168,
+        "structureR08": "a7e1332a0bd0fd341387cb96f149b5772809846defc3c79bcc172481541b417e",
+        "structureR09": "a7e1332a0bd0fd341387cb96f149b5772809846defc3c79bcc172481541b417e",
+        "nodes": 31,
+        "anchorNamedNodes": 16,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/other/ev_resin_tips_flex_tall_adapter",
+        "r08GlbSha256": "af10e18a49f4d54479ae2a81411b9f33960b57988334e3af96bcec9b8f3da03b",
+        "r09GlbSha256": "82e79832800ef747c86f2085c076f34ac724046367d5f4b80257ed77c520d8aa",
+        "trianglesR08": 1566,
+        "trianglesR09": 1566,
+        "structureR08": "94b821c773f5be6adeeffb19b60adccdf70ee03ad2cae12e628f056e50ac3d73",
+        "structureR09": "94b821c773f5be6adeeffb19b60adccdf70ee03ad2cae12e628f056e50ac3d73",
+        "nodes": 31,
+        "anchorNamedNodes": 16,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/other/opentrons_calibration_adapter_heatershaker_module",
+        "r08GlbSha256": "e6ed3f314785a8fd64f9543a006e97d7aeee31997200aa6da48cdfe2e309107a",
+        "r09GlbSha256": "ba56aaa6600af33ee51370b6914817ab58f381b9f3d16f08ea146d0a4c6e14d4",
+        "trianglesR08": 2217,
+        "trianglesR09": 2217,
+        "structureR08": "8d5966f3e285f89e610a191aba9f9bd2f886b44a6c20a1a6dca75b5207458d58",
+        "structureR09": "8d5966f3e285f89e610a191aba9f9bd2f886b44a6c20a1a6dca75b5207458d58",
+        "nodes": 38,
+        "anchorNamedNodes": 27,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/other/opentrons_calibration_adapter_temperature_module",
+        "r08GlbSha256": "5b4e70cd67752c595f57ba4cdc544ef37e65f8b27dc1c68de569f4da60de5700",
+        "r09GlbSha256": "6beb17916e9fa9f31b9c44428b2fcf7d89e9b6fc697372b424d888959943a70b",
+        "trianglesR08": 1992,
+        "trianglesR09": 1992,
+        "structureR08": "e4d2bb3fbb5462273c97802bb611b8c07f405a9041f411093e84005d30a2fff7",
+        "structureR09": "e4d2bb3fbb5462273c97802bb611b8c07f405a9041f411093e84005d30a2fff7",
+        "nodes": 37,
+        "anchorNamedNodes": 27,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/other/opentrons_calibration_adapter_thermocycler_module",
+        "r08GlbSha256": "60a49c4e6860f90209cef88af2ea1c4221a287b49f5a15a375b9b82de0695def",
+        "r09GlbSha256": "531dec3c0cf66f53f80da9f7a55f89135d5b59acb3b0ddf246e66a164b74e1ee",
+        "trianglesR08": 2473,
+        "trianglesR09": 2473,
+        "structureR08": "0ed27dec0c24334af5789f0c57e57ccb98dc4ab0d6762dd5c2b674464f5f92e4",
+        "structureR09": "0ed27dec0c24334af5789f0c57e57ccb98dc4ab0d6762dd5c2b674464f5f92e4",
+        "nodes": 38,
+        "anchorNamedNodes": 27,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/other/opentrons_flex_deck_riser",
+        "r08GlbSha256": "889a6ab06ea4d3e28db120b26a2aadc98e151beff280e0f8902a306a275503ca",
+        "r09GlbSha256": "b5ac913cde8424da801173f886492f11c9153dec1a68017f9bd282773048b59f",
+        "trianglesR08": 920,
+        "trianglesR09": 920,
+        "structureR08": "0f311c6c2f948c5d674257ebe690ae869032bf264581015b649aaaa101feac06",
+        "structureR09": "0f311c6c2f948c5d674257ebe690ae869032bf264581015b649aaaa101feac06",
+        "nodes": 34,
+        "anchorNamedNodes": 20,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/shaker/opentrons_96_deep_well_adapter",
+        "r08GlbSha256": "24ad1e4f20ed337cbf24c938b44ec2ede8106d29c93fa87c3fe3f4652293792d",
+        "r09GlbSha256": "9f003afce65f45ee0821a9db5f2be864f6de3e9c62c341070047900678f625c3",
+        "trianglesR08": 14704,
+        "trianglesR09": 14704,
+        "structureR08": "aee2a68300afd8a337f3273e6acd30522e74c49ddb6b1e2bfad7c74e40e69cae",
+        "structureR09": "aee2a68300afd8a337f3273e6acd30522e74c49ddb6b1e2bfad7c74e40e69cae",
+        "nodes": 62,
+        "anchorNamedNodes": 11,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/shaker/opentrons_96_flat_bottom_adapter",
+        "r08GlbSha256": "0d4fb86b316b95c2d2bdda71336b5b75a15d83010f9e6fbed5957e938982db60",
+        "r09GlbSha256": "b716e5fcbdc983becca16b16675eb146553ea3a1e080eb1fa14d715c5459f1de",
+        "trianglesR08": 9104,
+        "trianglesR09": 9104,
+        "structureR08": "544618f67cf6e7af156b76ed5da499a910a4cce069eeba1f96f091294fd13f6f",
+        "structureR09": "544618f67cf6e7af156b76ed5da499a910a4cce069eeba1f96f091294fd13f6f",
+        "nodes": 61,
+        "anchorNamedNodes": 11,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/shaker/opentrons_96_pcr_adapter",
+        "r08GlbSha256": "a96829cbef1fd48842ac0450cda2e9bd44ea5b1a8abdfc5d387644abeb9c0933",
+        "r09GlbSha256": "f65e0b8beecfeb59c9395f8fa253191258e74bf10b961653028a54f8ab23cec2",
+        "trianglesR08": 37712,
+        "trianglesR09": 37712,
+        "structureR08": "ff0ec8288ff2c0523c5a9f50892e5cba15962cd5a5ad04ab1dcc57d23312ca3e",
+        "structureR09": "ff0ec8288ff2c0523c5a9f50892e5cba15962cd5a5ad04ab1dcc57d23312ca3e",
+        "nodes": 214,
+        "anchorNamedNodes": 205,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/shaker/opentrons_universal_flat_adapter",
+        "r08GlbSha256": "fcdb8a7ec483bfd95dcef19419effe1900b41524545597728045acd0f35ccd71",
+        "r09GlbSha256": "8df28163ef897ce8513f16d0dea567aa8fcb61c62dfdade3e15a01533268c117",
+        "trianglesR08": 888,
+        "trianglesR09": 888,
+        "structureR08": "a166c9fd1f9e70bb2af31ed59a31477a82de552cf10531105cb42c87a70aa2b5",
+        "structureR09": "a166c9fd1f9e70bb2af31ed59a31477a82de552cf10531105cb42c87a70aa2b5",
+        "nodes": 19,
+        "anchorNamedNodes": 11,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/shaker/opentrons_universal_flat_adapter_type_b",
+        "r08GlbSha256": "a78ea1de7937f11723e1be3a6aa416b9e2cd806a72a6f1e6854c9129c2925e48",
+        "r09GlbSha256": "16da821b88eea811c1888fc37a00d2620a121f53fe590787852989357c65994b",
+        "trianglesR08": 1320,
+        "trianglesR09": 1320,
+        "structureR08": "6d34562408c244a10caefae6de9bbf2085f4bb87bb7573cdec352dff7cef8743",
+        "structureR09": "6d34562408c244a10caefae6de9bbf2085f4bb87bb7573cdec352dff7cef8743",
+        "nodes": 20,
+        "anchorNamedNodes": 11,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/temperature/opentrons_96_deep_well_temp_mod_adapter",
+        "r08GlbSha256": "545302bb26d6fd3643cb65cf54bb05908fc6540efff7baf8b00ec5109089907b",
+        "r09GlbSha256": "77ba3bbe685eae996758b909f0e9f88a981ba6ed3cf96440127e716b20ba6343",
+        "trianglesR08": 24428,
+        "trianglesR09": 24428,
+        "structureR08": "ca943bdc4efaa2de85d9818fe7800b565a2e23a13171bc1cc808197f70c27375",
+        "structureR09": "ca943bdc4efaa2de85d9818fe7800b565a2e23a13171bc1cc808197f70c27375",
+        "nodes": 147,
+        "anchorNamedNodes": 102,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/temperature/opentrons_96_well_aluminum_block",
+        "r08GlbSha256": "bdba9c389694cf4e62cdb53b068d1b6c74d0ffa0ff77116ee478368000ba1749",
+        "r09GlbSha256": "5c704a9d8ba79e586213db9ca9e39c8377aa22fda51ed914c9f2a567b6641354",
+        "trianglesR08": 28172,
+        "trianglesR09": 28172,
+        "structureR08": "4eb9a7d27e944ae74fc2d1215c30877fc5ce72f2edfc21b6700cd6a60aa9fc28",
+        "structureR09": "4eb9a7d27e944ae74fc2d1215c30877fc5ce72f2edfc21b6700cd6a60aa9fc28",
+        "nodes": 205,
+        "anchorNamedNodes": 200,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/temperature/opentrons_aluminum_flat_bottom_plate",
+        "r08GlbSha256": "c47d05ebf86a3d4ae2c9f8a782f56dc201e23d1f15180f2713a7bc87d4f0b536",
+        "r09GlbSha256": "c6dd16869b2151f139b324deb30b5eb87fd6ed4340a6569c14d7178f5edb53d9",
+        "trianglesR08": 300,
+        "trianglesR09": 300,
+        "structureR08": "537fcbfe1f3fec0723af21774fb965b5b5d1f024a18cb2c30af6c587967cdbdf",
+        "structureR09": "537fcbfe1f3fec0723af21774fb965b5b5d1f024a18cb2c30af6c587967cdbdf",
+        "nodes": 11,
+        "anchorNamedNodes": 6,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/temperature/temperature_24_tube_block",
+        "r08GlbSha256": "3bc08bb24e10cf8e8adeae8ec1ae5a5dac420694764b1d6e2f8ed2bfe444c15b",
+        "r09GlbSha256": "6494710598ce0d7f9be663a43b55a0ecadc3f16d26698d79302a1aa4b1a33f11",
+        "trianglesR08": 6698,
+        "trianglesR09": 6698,
+        "structureR08": "ec06fc7f77b87942ea1a9a016bff5878b9d1b804e2cbf87b3439b8aa30136377",
+        "structureR09": "ec06fc7f77b87942ea1a9a016bff5878b9d1b804e2cbf87b3439b8aa30136377",
+        "nodes": 59,
+        "anchorNamedNodes": 54,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "R04/tips/opentrons_flex_96_tiprack_adapter",
+        "r08GlbSha256": "31713af608cecb6ceeb3c08238037d80fb521013c4f7290dc9ef50a806e7be1c",
+        "r09GlbSha256": "95e6d27e5950e0cb061bfa7634009f0acbecaa835b40d93d13e64636d43d545f",
+        "trianglesR08": 2516,
+        "trianglesR09": 2516,
+        "structureR08": "6ab61c057c0fac920bd6fbb3489e669be86af21c005adc96f254870f941c6166",
+        "structureR09": "6ab61c057c0fac920bd6fbb3489e669be86af21c005adc96f254870f941c6166",
+        "nodes": 56,
+        "anchorNamedNodes": 14,
+        "clips": 0,
+        "skins": 0
+      },
+      {
+        "id": "room",
+        "r08GlbSha256": "6b14a07fd1c04aaceab66ac5c4f1036470eaff3429a4706f871270024f593a26",
+        "r09GlbSha256": "734999b5f15ab7b16248df171d4513802dc862c42f33c6321d3268e67e6c043b",
+        "trianglesR08": 377024,
+        "trianglesR09": 387052,
+        "structureR08": "b6a5a95743de786dfdb536299bef80ff4abefa5c236ce3b5cb094fa4a8f50920",
+        "structureR09": "b6a5a95743de786dfdb536299bef80ff4abefa5c236ce3b5cb094fa4a8f50920",
+        "nodes": 2614,
+        "anchorNamedNodes": 1601,
+        "clips": 0,
+        "skins": 0
+      }
+    ]
+  },
+  "arrayOrder": [
+    "error",
+    "warning",
+    "info",
+    "hint"
+  ],
+  "assets": [
+    {
+      "id": "R03/chute/flex_waste_chute",
+      "r08": [
+        0,
+        33,
+        7,
+        0
+      ],
+      "r09": [
+        0,
+        33,
+        15,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/chute/flex_waste_chute_cover",
+      "r08": [
+        0,
+        5,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        5,
+        5,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/chute/flex_waste_chute_front_half_panel",
+      "r08": [
+        0,
+        11,
+        8,
+        0
+      ],
+      "r09": [
+        0,
+        11,
+        12,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/hepa/flex_hepa_uv_module",
+      "r08": [
+        0,
+        102,
+        11,
+        0
+      ],
+      "r09": [
+        0,
+        101,
+        17,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "removed": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/modules/absorbance_reader_v1",
+      "r08": [
+        0,
+        26,
+        8,
+        0
+      ],
+      "r09": [
+        0,
+        24,
+        15,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        7,
+        0
+      ],
+      "removed": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/modules/flex_heater_shaker_module_v1_left",
+      "r08": [
+        0,
+        71,
+        8,
+        0
+      ],
+      "r09": [
+        0,
+        71,
+        20,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/modules/flex_heater_shaker_module_v1_right",
+      "r08": [
+        0,
+        71,
+        8,
+        0
+      ],
+      "r09": [
+        0,
+        71,
+        20,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/modules/flex_magnetic_block_v1",
+      "r08": [
+        0,
+        20,
+        16,
+        0
+      ],
+      "r09": [
+        0,
+        9,
+        36,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        20,
+        0
+      ],
+      "removed": [
+        0,
+        11,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/modules/flex_thermocycler_module_v2",
+      "r08": [
+        0,
+        76,
+        9,
+        0
+      ],
+      "r09": [
+        0,
+        75,
+        14,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        5,
+        0
+      ],
+      "removed": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/modules/opentrons_flex_lid_absorbance_plate_reader_module",
+      "r08": [
+        0,
+        11,
+        6,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        14,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/modules/temperature_module_v2_left",
+      "r08": [
+        0,
+        67,
+        7,
+        0
+      ],
+      "r09": [
+        0,
+        67,
+        11,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/modules/temperature_module_v2_right",
+      "r08": [
+        0,
+        67,
+        7,
+        0
+      ],
+      "r09": [
+        0,
+        67,
+        11,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/plates/flex_deck_tile_col_1",
+      "r08": [
+        0,
+        4,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        4,
+        11,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/plates/flex_deck_tile_col_2",
+      "r08": [
+        0,
+        4,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        4,
+        11,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/plates/flex_deck_tile_col_3",
+      "r08": [
+        0,
+        6,
+        5,
+        0
+      ],
+      "r09": [
+        0,
+        6,
+        13,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/plates/flex_stacker_deck_plate",
+      "r08": [
+        0,
+        8,
+        5,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        13,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/plates/flex_stacker_waste_chute_deck_plate",
+      "r08": [
+        0,
+        7,
+        6,
+        0
+      ],
+      "r09": [
+        0,
+        7,
+        6,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/plates/flex_staging_area_right_slot",
+      "r08": [
+        0,
+        9,
+        5,
+        0
+      ],
+      "r09": [
+        0,
+        9,
+        13,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/plates/flex_waste_chute_deck_plate",
+      "r08": [
+        0,
+        3,
+        6,
+        0
+      ],
+      "r09": [
+        0,
+        3,
+        6,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/plates/flex_waste_chute_staging_deck_plate",
+      "r08": [
+        0,
+        8,
+        6,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        14,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/robot/flex_gripper",
+      "r08": [
+        0,
+        9,
+        22,
+        0
+      ],
+      "r09": [
+        0,
+        9,
+        30,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/robot/flex_pipette_8ch",
+      "r08": [
+        0,
+        4,
+        12,
+        0
+      ],
+      "r09": [
+        0,
+        4,
+        20,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/robot/flex_pipette_single",
+      "r08": [
+        0,
+        8,
+        21,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        29,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/robot/flex_robot_base_deck_rim_r02",
+      "r08": [
+        0,
+        15,
+        52,
+        0
+      ],
+      "r09": [
+        0,
+        16,
+        63,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        11,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/stacker/flex_stacker_gen1",
+      "r08": [
+        0,
+        99,
+        24,
+        0
+      ],
+      "r09": [
+        0,
+        95,
+        29,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        5,
+        0
+      ],
+      "removed": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/stacker/flex_stacker_labware_shuttle",
+      "r08": [
+        0,
+        12,
+        8,
+        0
+      ],
+      "r09": [
+        0,
+        12,
+        8,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/stacker/flex_stacker_power_data_hub",
+      "r08": [
+        0,
+        26,
+        9,
+        0
+      ],
+      "r09": [
+        0,
+        26,
+        9,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/QC/vacuum_collar_short",
+      "r08": [
+        0,
+        9,
+        8,
+        0
+      ],
+      "r09": [
+        0,
+        7,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/QC/vacuum_collar_tall",
+      "r08": [
+        0,
+        9,
+        8,
+        0
+      ],
+      "r09": [
+        0,
+        7,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/QC/vacuum_hose_routing_example",
+      "r08": [
+        0,
+        2,
+        4,
+        0
+      ],
+      "r09": [
+        0,
+        0,
+        7,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "removed": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/QC/vacuum_module_v1",
+      "r08": [
+        0,
+        43,
+        9,
+        0
+      ],
+      "r09": [
+        0,
+        43,
+        14,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        5,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/QC/vacuum_spacer_12_8mm",
+      "r08": [
+        0,
+        7,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        7,
+        3,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/QC/vacuum_spacer_3_2mm",
+      "r08": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/QC/vacuum_spacer_5_2mm",
+      "r08": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/QC/vacuum_spacer_7_25mm",
+      "r08": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/common/vacuum_carboy_holder",
+      "r08": [
+        0,
+        10,
+        5,
+        0
+      ],
+      "r09": [
+        0,
+        6,
+        11,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "removed": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/common/vacuum_control_box",
+      "r08": [
+        0,
+        20,
+        5,
+        0
+      ],
+      "r09": [
+        0,
+        16,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        11,
+        0
+      ],
+      "removed": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/common/vacuum_support_grid_384",
+      "r08": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/common/vacuum_support_grid_96",
+      "r08": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/common/vacuum_waste_carboy",
+      "r08": [
+        0,
+        11,
+        5,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        13,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/v10.1.0/vacuum_collar_short",
+      "r08": [
+        0,
+        9,
+        8,
+        0
+      ],
+      "r09": [
+        0,
+        7,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/v10.1.0/vacuum_collar_tall",
+      "r08": [
+        0,
+        9,
+        8,
+        0
+      ],
+      "r09": [
+        0,
+        7,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/v10.1.0/vacuum_legacy_spacer_short",
+      "r08": [
+        0,
+        8,
+        5,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        5,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/v10.1.0/vacuum_legacy_spacer_tall",
+      "r08": [
+        0,
+        8,
+        5,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        5,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/vacuum/v10.1.0/vacuum_module_v1",
+      "r08": [
+        0,
+        43,
+        9,
+        0
+      ],
+      "r09": [
+        0,
+        43,
+        14,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        5,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/windows/flex_stacker_right_lower_window",
+      "r08": [
+        0,
+        9,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        9,
+        11,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R03/windows/flex_stacker_window_access_cover",
+      "r08": [
+        0,
+        6,
+        7,
+        0
+      ],
+      "r09": [
+        0,
+        6,
+        11,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/core/corning_384_wellplate_112ul_flat",
+      "r08": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "removed": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/core/nest_96_wellplate_100ul_pcr_full_skirt",
+      "r08": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "removed": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/core/nest_96_wellplate_200ul_flat",
+      "r08": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "removed": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/core/nest_96_wellplate_2ml_deep",
+      "r08": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "removed": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt",
+      "r08": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "removed": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/other/ev_resin_tips_flex_96_labware",
+      "r08": [
+        0,
+        10,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        9,
+        4,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "removed": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/other/ev_resin_tips_flex_short_adapter",
+      "r08": [
+        0,
+        12,
+        4,
+        0
+      ],
+      "r09": [
+        0,
+        11,
+        10,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "removed": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/other/ev_resin_tips_flex_tall_adapter",
+      "r08": [
+        0,
+        12,
+        4,
+        0
+      ],
+      "r09": [
+        0,
+        11,
+        10,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "removed": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/other/nest_1_reservoir_195ml",
+      "r08": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        0,
+        5,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        5,
+        0
+      ],
+      "removed": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/other/opentrons_calibration_adapter_heatershaker_module",
+      "r08": [
+        0,
+        10,
+        7,
+        0
+      ],
+      "r09": [
+        0,
+        10,
+        15,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/other/opentrons_calibration_adapter_temperature_module",
+      "r08": [
+        0,
+        8,
+        6,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        14,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/other/opentrons_calibration_adapter_thermocycler_module",
+      "r08": [
+        0,
+        9,
+        6,
+        0
+      ],
+      "r09": [
+        0,
+        9,
+        14,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/other/opentrons_flex_deck_riser",
+      "r08": [
+        0,
+        10,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        10,
+        6,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/other/opentrons_tough_pcr_auto_sealing_lid",
+      "r08": [
+        0,
+        12,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        12,
+        6,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/pipette/flex_96channel_1000",
+      "r08": [
+        0,
+        31,
+        6,
+        0
+      ],
+      "r09": [
+        0,
+        31,
+        22,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        16,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/pipette/flex_96channel_200",
+      "r08": [
+        0,
+        31,
+        6,
+        0
+      ],
+      "r09": [
+        0,
+        31,
+        22,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        16,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/pipette/flex_96channel_mounting_plate",
+      "r08": [
+        0,
+        7,
+        4,
+        0
+      ],
+      "r09": [
+        0,
+        7,
+        12,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/shaker/opentrons_96_deep_well_adapter",
+      "r08": [
+        0,
+        46,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        46,
+        7,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        5,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/shaker/opentrons_96_flat_bottom_adapter",
+      "r08": [
+        0,
+        45,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        45,
+        4,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/shaker/opentrons_96_pcr_adapter",
+      "r08": [
+        0,
+        3,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        3,
+        4,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/shaker/opentrons_universal_flat_adapter",
+      "r08": [
+        0,
+        3,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        3,
+        3,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/shaker/opentrons_universal_flat_adapter_type_b",
+      "r08": [
+        0,
+        4,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        4,
+        3,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/temperature/nest_1p5ml_snapcap_tube_reference",
+      "r08": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/temperature/opentrons_96_deep_well_temp_mod_adapter",
+      "r08": [
+        0,
+        44,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        44,
+        3,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/temperature/opentrons_96_well_aluminum_block",
+      "r08": [
+        0,
+        4,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        4,
+        8,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/temperature/opentrons_aluminum_flat_bottom_plate",
+      "r08": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        2,
+        3,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/temperature/temperature_24_tube_block",
+      "r08": [
+        0,
+        5,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        5,
+        8,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        5,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/flex_empty_tiprack_1000ul",
+      "r08": [
+        0,
+        10,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        15,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        13,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/flex_empty_tiprack_200ul",
+      "r08": [
+        0,
+        10,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        15,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        13,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/flex_empty_tiprack_20ul",
+      "r08": [
+        0,
+        10,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        15,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        13,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/flex_empty_tiprack_50ul",
+      "r08": [
+        0,
+        10,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        15,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        13,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/flex_filter_tip_1000ul",
+      "r08": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/flex_filter_tip_200ul",
+      "r08": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/flex_filter_tip_20ul",
+      "r08": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/flex_filter_tip_50ul",
+      "r08": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/flex_tip_1000ul",
+      "r08": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/flex_tip_200ul",
+      "r08": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/flex_tip_20ul",
+      "r08": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/flex_tip_50ul",
+      "r08": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/opentrons_flex_96_filtertiprack_1000ul",
+      "r08": [
+        0,
+        11,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        9,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        13,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/opentrons_flex_96_filtertiprack_200ul",
+      "r08": [
+        0,
+        11,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        9,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        13,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/opentrons_flex_96_filtertiprack_20ul",
+      "r08": [
+        0,
+        11,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        9,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        13,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/opentrons_flex_96_filtertiprack_50ul",
+      "r08": [
+        0,
+        11,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        9,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        13,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/opentrons_flex_96_tiprack_1000ul",
+      "r08": [
+        0,
+        10,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        13,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/opentrons_flex_96_tiprack_200ul",
+      "r08": [
+        0,
+        10,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        13,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/opentrons_flex_96_tiprack_20ul",
+      "r08": [
+        0,
+        10,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        13,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/opentrons_flex_96_tiprack_50ul",
+      "r08": [
+        0,
+        10,
+        3,
+        0
+      ],
+      "r09": [
+        0,
+        8,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        1,
+        13,
+        0
+      ],
+      "removed": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/opentrons_flex_96_tiprack_adapter",
+      "r08": [
+        0,
+        35,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        35,
+        10,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R04/tips/opentrons_flex_tiprack_lid",
+      "r08": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/device/flex",
+      "r08": [
+        0,
+        171,
+        93,
+        0
+      ],
+      "r09": [
+        0,
+        162,
+        133,
+        0
+      ],
+      "new": [
+        0,
+        2,
+        40,
+        0
+      ],
+      "removed": [
+        0,
+        11,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/ceiling",
+      "r08": [
+        0,
+        63,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        63,
+        4,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/daylight_window",
+      "r08": [
+        0,
+        16,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        16,
+        6,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/door",
+      "r08": [
+        0,
+        18,
+        4,
+        0
+      ],
+      "r09": [
+        0,
+        18,
+        14,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/floor",
+      "r08": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        1,
+        4,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/instrument_bench_frame",
+      "r08": [
+        0,
+        16,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        16,
+        10,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/instrument_drawers",
+      "r08": [
+        0,
+        19,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        19,
+        15,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        14,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/instrument_worktop",
+      "r08": [
+        0,
+        1,
+        4,
+        0
+      ],
+      "r09": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/pipette_stand",
+      "r08": [
+        0,
+        15,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        15,
+        18,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        18,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/room_back",
+      "r08": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        2,
+        8,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/room_front",
+      "r08": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        2,
+        8,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/room_left",
+      "r08": [
+        0,
+        5,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        5,
+        8,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/room_right",
+      "r08": [
+        0,
+        5,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        5,
+        8,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/service_raceway",
+      "r08": [
+        0,
+        17,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        17,
+        12,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/shelf",
+      "r08": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        2,
+        6,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/shelf_bottle_0",
+      "r08": [
+        0,
+        2,
+        18,
+        0
+      ],
+      "r09": [
+        0,
+        2,
+        26,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/shelf_bottle_1",
+      "r08": [
+        0,
+        2,
+        18,
+        0
+      ],
+      "r09": [
+        0,
+        2,
+        26,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/shelf_bottle_2",
+      "r08": [
+        0,
+        3,
+        18,
+        0
+      ],
+      "r09": [
+        0,
+        3,
+        28,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/shelf_bottle_3",
+      "r08": [
+        0,
+        3,
+        18,
+        0
+      ],
+      "r09": [
+        0,
+        3,
+        28,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/shelf_bottle_4",
+      "r08": [
+        0,
+        2,
+        18,
+        0
+      ],
+      "r09": [
+        0,
+        2,
+        26,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/shelf_bottle_5",
+      "r08": [
+        0,
+        3,
+        18,
+        0
+      ],
+      "r09": [
+        0,
+        3,
+        28,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        10,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/sink_basin",
+      "r08": [
+        0,
+        16,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        16,
+        16,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        14,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/sink_cabinet",
+      "r08": [
+        0,
+        14,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        14,
+        15,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        14,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/stool",
+      "r08": [
+        0,
+        14,
+        11,
+        0
+      ],
+      "r09": [
+        0,
+        14,
+        25,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        14,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/stop_pendant",
+      "r08": [
+        0,
+        6,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        6,
+        8,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/tall_cabinet",
+      "r08": [
+        0,
+        15,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        15,
+        13,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        12,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/upper_cabinet",
+      "r08": [
+        0,
+        9,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        9,
+        8,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/wash_backsplash",
+      "r08": [
+        0,
+        29,
+        0,
+        0
+      ],
+      "r09": [
+        0,
+        29,
+        4,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/wash_bench_frame",
+      "r08": [
+        0,
+        16,
+        2,
+        0
+      ],
+      "r09": [
+        0,
+        16,
+        10,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/wash_bottle",
+      "r08": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        2,
+        7,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/wash_drawers",
+      "r08": [
+        0,
+        19,
+        1,
+        0
+      ],
+      "r09": [
+        0,
+        19,
+        15,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        14,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R05/room/wash_worktop",
+      "r08": [
+        0,
+        1,
+        4,
+        0
+      ],
+      "r09": [
+        0,
+        1,
+        8,
+        0
+      ],
+      "new": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "removed": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "room",
+      "r08": [
+        0,
+        513,
+        244,
+        0
+      ],
+      "r09": [
+        0,
+        504,
+        309,
+        0
+      ],
+      "new": [
+        0,
+        2,
+        65,
+        0
+      ],
+      "removed": [
+        0,
+        11,
+        0,
+        0
+      ]
+    }
+  ],
+  "reproduce": "Run node workbenches/flex-lab/lab09/review/validate-library.cjs --help from the repository root."
+}

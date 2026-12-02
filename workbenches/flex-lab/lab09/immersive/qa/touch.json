@@ -1,0 +1,13 @@
+{
+  "browser": "158.0.8127.0",
+  "input": "Chromium touch emulation, 412x720 CSS pixels",
+  "checks": [
+    "touch mode without mouse capture",
+    "tap selects the door; touch action opens it in the scene",
+    "native touch drag turns the camera",
+    "holding the on-screen direction control moves the camera",
+    "touch exit restores catalogue"
+  ],
+  "errors": [],
+  "network": []
+}

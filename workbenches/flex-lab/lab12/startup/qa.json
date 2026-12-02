@@ -1,0 +1,91 @@
+{
+  "sha256": {
+    "Flex_Lab_R12.html": "544726aa7de5ffb7dc7d2576608454cb3e483a7d62bafc1f8559d37176bb5869",
+    "Flex_Lab_R12_Stream.html": "164110acb2bb886765d9741b0701d94f51ff7df325e045232303a581446a02a7"
+  },
+  "timingContext": "Local Chromium software WebGL at 460×320. The stream test pauses at 4 MiB to take two screenshots. Values are elapsed stage times in this run, not hardware or transfer benchmarks.",
+  "browser": "143.0.7499.0 / SwiftShader",
+  "withoutJavaScript": "Static cover and instructions visible; catalog and controls inert, hidden and unfocusable",
+  "progressAt4MiB": 2.1264725719749857,
+  "stream": {
+    "ready": true,
+    "workspaceVisible": true,
+    "stageElapsedMs": {
+      "document": 250,
+      "graphics": 303,
+      "room": 2241,
+      "structure": 558,
+      "materials": 313,
+      "assembly": 1031,
+      "frame": 19009,
+      "rendered": 2
+    },
+    "phases": [
+      "正在读取工作台",
+      "正在初始化图形环境",
+      "正在读取实验室模型",
+      "正在解析三维结构",
+      "正在设置灯光与材质",
+      "正在恢复甲板装配",
+      "正在绘制初始视图"
+    ],
+    "realReadings": [
+      "已读取 0.0 / 31.6 MiB",
+      "已读取 12.0 / 31.6 MiB",
+      "已读取 31.6 / 31.6 MiB"
+    ],
+    "guardedUntilFirstFrame": true
+  },
+  "errorAndRetry": {
+    "error": "读取实验室模型 · 无法读取资产 models/room.glb",
+    "focus": "retry",
+    "samePageRetryRecovered": true
+  },
+  "mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "titleBounds": {
+      "x": 23.390625,
+      "y": 102.328125,
+      "width": 140.78125,
+      "height": 89.125
+    },
+    "reducedMotion": "none"
+  },
+  "singleAsset": {
+    "mode": "inspect",
+    "startupRestarts": 0
+  },
+  "offline": {
+    "ready": true,
+    "workspaceVisible": true,
+    "stageElapsedMs": {
+      "document": 399,
+      "graphics": 156,
+      "room": 1176,
+      "structure": 546,
+      "materials": 369,
+      "assembly": 588,
+      "frame": 18910,
+      "rendered": 3
+    },
+    "phases": [
+      "正在读取工作台",
+      "正在初始化图形环境",
+      "正在读取实验室模型",
+      "正在解析三维结构",
+      "正在设置灯光与材质",
+      "正在恢复甲板装配",
+      "正在绘制初始视图"
+    ],
+    "realReadings": [
+      "已解包 0 / 115 页 · 0.0 / 30.3 MiB",
+      "已解包 77 / 115 页 · 23.9 / 30.3 MiB",
+      "已解包 115 / 115 页 · 30.3 / 30.3 MiB"
+    ],
+    "guardedUntilFirstFrame": true,
+    "httpRequests": []
+  }
+}

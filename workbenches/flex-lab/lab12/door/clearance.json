@@ -1,0 +1,23 @@
+{
+  "modelSha256": "783620a9f89588ff2d21a94e98c7cf6f264e5e03b733808287b7555a42d12b0b",
+  "hepaSha256": "d2ac95af84b8aafb7d08d23c1b9a901e7caae7c666692f2788121377ccb9e5d7",
+  "samples": 201,
+  "checkedPairs": [
+    "mountedHEPA / upper",
+    "mountedHEPA / lower",
+    "touchscreen / upper",
+    "touchscreen / lower",
+    "frontFrame / upper",
+    "frontFrame / lower",
+    "upperPane / lowerPaneAndPull"
+  ],
+  "contacts": 0,
+  "hepaMaxChassisMm": [
+    667.2100321865082,
+    835.0000103227794,
+    43.69002264976501
+  ],
+  "hepaMinOverflightMm": 86.44812433977933,
+  "maxInterSampleMotionMm": 7.518402906682812,
+  "boundedContinuousOverflightMarginMm": 69.64526773623147
+}

@@ -1,0 +1,14 @@
+{
+  "decodedPages": 360,
+  "reconstructedModelFiles": 129,
+  "catalogEntries": 128,
+  "matchedStandaloneGLBsByteForByte": true,
+  "portableImages": true,
+  "studioHDRVerified": true,
+  "totalNodeOccurrences": 19549,
+  "totalAnchorNamedNodeOccurrences": 13280,
+  "totalAnimationClipOccurrences": 10,
+  "htmlFile": "Flex_Lab_R08.html",
+  "htmlBytes": 51295359,
+  "htmlSHA256": "867b1251c983359e6bc591a3ca63b4c2695ba4cc661096700c2f39c57ae8a5f5"
+}

@@ -1,0 +1,56 @@
+{
+  "htmlSha256": "d89bee5377f43a81f2a04a894c97c5217c79bd63832ab67a09adfec7d7514072",
+  "requested": [
+    "b1",
+    "tc",
+    "tips",
+    "reader"
+  ],
+  "cases": {
+    "B1 latch interlock and instance isolation": {
+      "B1": "placed-1",
+      "second": "placed-5",
+      "deltaMm": 3,
+      "closedState": {
+        "latch": "closed"
+      }
+    },
+    "B1 slow orbit carries mounted plate": {
+      "seconds": 12.3175,
+      "sampledFrames": 6,
+      "peakMm": 0.9999592491544704,
+      "attachmentErrorMm": 0.0
+    },
+    "Thermocycler lid open and close": {
+      "openDegrees": -89.99999803884896,
+      "closedDegrees": -0.0
+    },
+    "Eight-channel tip attachment and ejection": {
+      "picked": {
+        "total": 8,
+        "attached": 8
+      },
+      "ejected": {
+        "total": 8,
+        "attached": 0
+      }
+    },
+    "Mounted reader transfers independent lid and returns": {
+      "reader": "placed-6",
+      "lid": "placed-7",
+      "payloadUuid": "ec623470-cf13-4481-b642-b2982eaf5bff",
+      "endpointErrorMm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "httpRequests": [],
+  "errors": [],
+  "viewport": [
+    144,
+    106
+  ],
+  "passed": true
+}

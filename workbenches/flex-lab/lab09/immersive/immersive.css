@@ -1,0 +1,19 @@
+body.immersive { grid-template-rows: minmax(0, 1fr); min-height: 0; }
+.immersive main { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0,1fr); }
+.immersive header, .immersive footer, .immersive aside, .immersive .stagehead, .immersive .stagefoot,
+.immersive #objectCard, .immersive #pad, .immersive #exitWalk, .immersive #touchAction { display: none; }
+.immersive:not(.touch-walk) #view { cursor: none !important; }
+.immersive #view:focus-visible { outline: none; }
+#walkHelp, #exitWalk, #touchAction { display: none; }
+.immersive #walkHelp {
+  display: block; position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%);
+  color: white; background: #172720bd; border-radius: 5px; padding: 6px 11px;
+  font-size: 12px; white-space: nowrap; pointer-events: none;
+}
+.immersive #target { transform: translate(-50%, -50%); width: 5px; height: 5px; }
+.immersive #target.over-part { background: #d9fff0; outline: 1px solid #244536; box-shadow: 0 0 0 3px #75caa866; }
+.immersive #hintPoint { top: calc(50% + 18px); background: #1e302be3; border: 0; color: #fff; white-space: nowrap; padding: 5px 9px; font-size: 12px; }
+.touch-walk #pad, .touch-walk #exitWalk, .touch-walk #touchAction:not([hidden]) { display: block; }
+.touch-walk #exitWalk, .touch-walk #touchAction { position: absolute; padding: 8px 12px; background: #f5f8f1e8; }
+.touch-walk #exitWalk { top: 16px; right: 16px; }
+.touch-walk #touchAction { top: calc(50% + 52px); left: 50%; transform: translateX(-50%); }

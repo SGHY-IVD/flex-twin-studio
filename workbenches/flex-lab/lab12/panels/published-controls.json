@@ -1,0 +1,90 @@
+{
+  "streamSHA256": "2f1dbd123ab70af89059b098e3dd33eaf8fe46465ac7c6649d93431a00fe52a8",
+  "inspectedAsset": "R03/robot/flex_robot_base_deck_rim_r02",
+  "clicks": [
+    {
+      "menuLabel": "拆下左前侧盖",
+      "command": "cover/LEFT_FRONT",
+      "visible": {
+        "R12_SIDE_COVER_LEFT_FRONT": false,
+        "R12_SIDE_COVER_LEFT_REAR": true,
+        "R12_SIDE_COVER_RIGHT_FRONT": true,
+        "R12_SIDE_COVER_RIGHT_REAR": true
+      }
+    },
+    {
+      "menuLabel": "拆下左后侧盖",
+      "command": "cover/LEFT_REAR",
+      "visible": {
+        "R12_SIDE_COVER_LEFT_FRONT": false,
+        "R12_SIDE_COVER_LEFT_REAR": false,
+        "R12_SIDE_COVER_RIGHT_FRONT": true,
+        "R12_SIDE_COVER_RIGHT_REAR": true
+      }
+    },
+    {
+      "menuLabel": "拆下右前侧盖",
+      "command": "cover/RIGHT_FRONT",
+      "visible": {
+        "R12_SIDE_COVER_LEFT_FRONT": false,
+        "R12_SIDE_COVER_LEFT_REAR": false,
+        "R12_SIDE_COVER_RIGHT_FRONT": false,
+        "R12_SIDE_COVER_RIGHT_REAR": true
+      }
+    },
+    {
+      "menuLabel": "拆下右后侧盖",
+      "command": "cover/RIGHT_REAR",
+      "visible": {
+        "R12_SIDE_COVER_LEFT_FRONT": false,
+        "R12_SIDE_COVER_LEFT_REAR": false,
+        "R12_SIDE_COVER_RIGHT_FRONT": false,
+        "R12_SIDE_COVER_RIGHT_REAR": false
+      }
+    },
+    {
+      "menuLabel": "装回左前侧盖",
+      "command": "cover/LEFT_FRONT",
+      "visible": {
+        "R12_SIDE_COVER_LEFT_FRONT": true,
+        "R12_SIDE_COVER_LEFT_REAR": false,
+        "R12_SIDE_COVER_RIGHT_FRONT": false,
+        "R12_SIDE_COVER_RIGHT_REAR": false
+      }
+    },
+    {
+      "menuLabel": "装回左后侧盖",
+      "command": "cover/LEFT_REAR",
+      "visible": {
+        "R12_SIDE_COVER_LEFT_FRONT": true,
+        "R12_SIDE_COVER_LEFT_REAR": true,
+        "R12_SIDE_COVER_RIGHT_FRONT": false,
+        "R12_SIDE_COVER_RIGHT_REAR": false
+      }
+    },
+    {
+      "menuLabel": "装回右前侧盖",
+      "command": "cover/RIGHT_FRONT",
+      "visible": {
+        "R12_SIDE_COVER_LEFT_FRONT": true,
+        "R12_SIDE_COVER_LEFT_REAR": true,
+        "R12_SIDE_COVER_RIGHT_FRONT": true,
+        "R12_SIDE_COVER_RIGHT_REAR": false
+      }
+    },
+    {
+      "menuLabel": "装回右后侧盖",
+      "command": "cover/RIGHT_REAR",
+      "visible": {
+        "R12_SIDE_COVER_LEFT_FRONT": true,
+        "R12_SIDE_COVER_LEFT_REAR": true,
+        "R12_SIDE_COVER_RIGHT_FRONT": true,
+        "R12_SIDE_COVER_RIGHT_REAR": true
+      }
+    }
+  ],
+  "restoreVerified": true,
+  "errors": [],
+  "installedPNG": "547ad0c2afbc44c866183f05cd06d25f75902bfd99bc3c62ded955b87ce95c89",
+  "oneRemovedPNG": "42e9ecc99e582d84cb9687697ace31f0ef5a8391c80b579b77d90395d2d6e806"
+}

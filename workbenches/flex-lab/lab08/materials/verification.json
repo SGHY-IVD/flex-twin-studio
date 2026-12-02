@@ -1,0 +1,28 @@
+{
+  "asset_count": 129,
+  "materials_patched": {
+    "flex_light_coat": 50,
+    "flex_black_coat": 8,
+    "flex_aluminum": 45,
+    "flex_deck": 26,
+    "tip_pp": 18,
+    "flex_polycarbonate": 2,
+    "lab_worktop": 5
+  },
+  "preserved_texture_coordinate_sets": [
+    0,
+    1,
+    2
+  ],
+  "physical_worktop_uv_tile_mm": {
+    "instrument_worktop": 96.0,
+    "wash_worktop": 96.0
+  },
+  "checked_map_count": 9,
+  "cavity_primitive_occurrences": {
+    "well": 9,
+    "tip": 18
+  },
+  "unchanged": "nodes, geometric triangle and vertex data, skins, animation, original accessors and bytes, samplers, base color and existing room AO",
+  "idempotent": true
+}

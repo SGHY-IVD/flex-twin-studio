@@ -1,0 +1,469 @@
+{
+  "orientation": "See README.md. Numeric landmarks reference the original downloaded image; normalized x/y from its top left corner. Hashes identify exact review copies; source sites can replace media.",
+  "sources": [
+    {
+      "id": "833.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "eight 50 µL",
+      "view": "front three-quarter",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/258/images/833/Eight-3__81005.1729268557.1280.1280.png?c=1",
+      "sha256": "075a53f1a2486f3190b2ec4f1d73cd11ee19d048096c061fb889f66361952836",
+      "imagePixels": [
+        1280,
+        1280
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-8-channel-pipette"
+    },
+    {
+      "id": "830.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "eight 50 µL",
+      "view": "front",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/258/images/830/Eight__47061.1729268556.1280.1280.png?c=1",
+      "sha256": "8e91374ec383320e29f5361a2c8a748c012d0e4022ef7a66e23c4a0d214213be",
+      "imagePixels": [
+        1280,
+        1280
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-8-channel-pipette"
+    },
+    {
+      "id": "832.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "eight 1000 µL",
+      "view": "front three-quarter",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/258/images/832/Eight-1__36542.1729268557.1280.1280.png?c=1",
+      "sha256": "798795310d7d953475c36555ee5685ac8856ac680f57bffa81f0848423d9d38f",
+      "imagePixels": [
+        1280,
+        1280
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-8-channel-pipette"
+    },
+    {
+      "id": "831.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "eight 1000 µL",
+      "view": "front",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/258/images/831/Eight-2__63550.1729268557.1280.1280.png?c=1",
+      "sha256": "e2cc2d9aea276daed5be3dc8e6b86a539de321d930ae5e516e6ace8d2738cc7d",
+      "imagePixels": [
+        1280,
+        1280
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-8-channel-pipette"
+    },
+    {
+      "id": "836.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "single 50 µL",
+      "view": "front three-quarter",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/257/images/836/Single-3__62756.1729268556.1280.1280.png?c=1",
+      "sha256": "dc7ee8599083fa2ebe9daf25a9a89b70c013828e4a8264a56b061584e0a72da0",
+      "imagePixels": [
+        1280,
+        1280
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-1-channel-pipette"
+    },
+    {
+      "id": "835.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "single 50 µL",
+      "view": "front",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/257/images/835/Single__54987.1729268556.1280.1280.png?c=1",
+      "sha256": "9d8aa1fdb2f7d104d82ddb44e9796d7c42b5f1baf7f943be567c78d496756ef3",
+      "imagePixels": [
+        1280,
+        1280
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-1-channel-pipette"
+    },
+    {
+      "id": "837.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "single 1000 µL",
+      "view": "front three-quarter",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/257/images/837/Single-1__72298.1729268556.1280.1280.png?c=1",
+      "sha256": "4cc48ab574c7d1e0d769643476571745ba95f437e5c5b6ccc1af46f53c563094",
+      "imagePixels": [
+        1280,
+        1280
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-1-channel-pipette"
+    },
+    {
+      "id": "834.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "single 1000 µL",
+      "view": "front",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/257/images/834/Single-2__10035.1729268556.1280.1280.png?c=1",
+      "sha256": "a086e290c22a22aade85768cff0de7afb1e2dd7e2644df58bcd19d7624709b5b",
+      "imagePixels": [
+        1280,
+        1280
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-1-channel-pipette"
+    },
+    {
+      "id": "933.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "96-channel, gallery caption 5–1000 µL",
+      "view": "front three-quarter",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/415/images/933/1746046154.1280.1280__20037.1747683114.1280.1280.png?c=1",
+      "sha256": "53ce802fb477996cfb560a8e71b3f6af733e0d5aa6d32b84cacf00d76974e52d",
+      "imagePixels": [
+        1280,
+        1280
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-96-channel-pipette"
+    },
+    {
+      "id": "846.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "gripper GEN1",
+      "view": "front three-quarter",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/256/images/846/Gripper__36803.1729268555.1280.1280.png?c=1",
+      "sha256": "abbbf43bc2df9630ecf8a7fcacaa0c1d8d9a254d0b72a3f06fbca61196768de2",
+      "imagePixels": [
+        1280,
+        1280
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-gripper-gen1"
+    },
+    {
+      "id": "845.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "gripper GEN1",
+      "view": "edge profile",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/256/images/845/Gripper2__22203.1729268555.1280.1280.png?c=1",
+      "sha256": "0e963416dbb6659f15cbd0cb105ab39ad416acaa8ff7271d2bc813e74b9a289c",
+      "imagePixels": [
+        1280,
+        1280
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-gripper-gen1"
+    },
+    {
+      "id": "645.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "gripper GEN1",
+      "view": "installed, holding labware; mounting face hidden",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/256/images/645/Gripper_CloseUp__29705.1729268555.1280.1280.png?c=1",
+      "sha256": "7accf30f47d20329d291f10f2c5fa8341f565457879738314a23186b00c22e3c",
+      "imagePixels": [
+        1280,
+        720
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-gripper-gen1"
+    },
+    {
+      "id": "932.png",
+      "mediaClass": "manufacturer product media; unspecified capture method",
+      "appliesTo": "96-channel, gallery caption 5–1000 µL",
+      "view": "front",
+      "url": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/415/images/932/1746046154.1280.1280__64913.1747683114.1280.1280.png?c=1",
+      "sha256": "d5720c26f1c3843ace344118f97a4eb7e49724a595a80592a808d5fbff608814",
+      "imagePixels": [
+        1280,
+        1280
+      ],
+      "page": "https://opentrons.com/products/opentrons-flex-96-channel-pipette"
+    },
+    {
+      "id": "Pipette_Attach_1_8_L.webm",
+      "mediaClass": "manufacturer app illustrated animation",
+      "appliesTo": "single/eight, left mount",
+      "view": "bare two-seat gantry then approach; tool front remains visible",
+      "url": "https://raw.githubusercontent.com/Opentrons/opentrons/072c2cf2c1fea085ff1a67e8a9c205a2602e2282/app/src/assets/videos/pipette-wizard-flows/Pipette_Attach_1_8_L.webm",
+      "sha256": "5dcef64e4f2ceef56b03a62e77564495a7897b1aa3ea64cc62dc78b8329e715b",
+      "timesSeconds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "Pipette_Attach_1_8_R.webm",
+      "mediaClass": "manufacturer app illustrated animation",
+      "appliesTo": "single/eight, right mount",
+      "view": "right installation sequence; analogous gantry mounting face",
+      "url": "https://raw.githubusercontent.com/Opentrons/opentrons/072c2cf2c1fea085ff1a67e8a9c205a2602e2282/app/src/assets/videos/pipette-wizard-flows/Pipette_Attach_1_8_R.webm",
+      "sha256": "e3f9f3eaad8c5dcb6b25dee4382430b1f9a7ed580f946be0fabee1e4c0948cac",
+      "timesSeconds": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "Pipette_Attach_Plate_96.webm",
+      "mediaClass": "manufacturer app illustrated animation",
+      "appliesTo": "96-channel mounting plate",
+      "view": "plate approaches the twin seats; subsequent attachment of plate",
+      "url": "https://raw.githubusercontent.com/Opentrons/opentrons/072c2cf2c1fea085ff1a67e8a9c205a2602e2282/app/src/assets/videos/pipette-wizard-flows/Pipette_Attach_Plate_96.webm",
+      "sha256": "b444f841bb4123c157a9cdf0e8c1333aa837a9b26a3e78707bbfc36c6c85b23c",
+      "timesSeconds": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "Pipette_Attach_96.webm",
+      "mediaClass": "manufacturer app illustrated animation",
+      "appliesTo": "96-channel pipette",
+      "view": "pipette head on cross plate; screw access from front",
+      "url": "https://raw.githubusercontent.com/Opentrons/opentrons/072c2cf2c1fea085ff1a67e8a9c205a2602e2282/app/src/assets/videos/pipette-wizard-flows/Pipette_Attach_96.webm",
+      "sha256": "4dcd6ce37c4380c0e4a23a4338c33003faf6d2baa669ff9738644c8f80873da9",
+      "timesSeconds": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "Pipette_Detach_96.webm",
+      "mediaClass": "manufacturer app illustrated animation",
+      "appliesTo": "96-channel pipette",
+      "view": "withdrawal reveals facing carrier; tool-side back remains largely occluded",
+      "url": "https://raw.githubusercontent.com/Opentrons/opentrons/072c2cf2c1fea085ff1a67e8a9c205a2602e2282/app/src/assets/videos/pipette-wizard-flows/Pipette_Detach_96.webm",
+      "sha256": "54e17c8e9724c3c37f976365cdd4be9b8d86c1600cb95bba5888da58bcea25a0",
+      "timesSeconds": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "MOUNT_GRIPPER.webm",
+      "mediaClass": "manufacturer app illustrated animation",
+      "appliesTo": "gripper GEN1",
+      "view": "right-hand extension mount, clip at approach and seating",
+      "url": "https://raw.githubusercontent.com/Opentrons/opentrons/072c2cf2c1fea085ff1a67e8a9c205a2602e2282/app/src/assets/videos/gripper-wizards/MOUNT_GRIPPER.webm",
+      "sha256": "5d396cba30da330e54287ead146bf85f71f313dc711631cf61c96cfabf6fe8d8",
+      "timesSeconds": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "UNMOUNT_GRIPPER.webm",
+      "mediaClass": "manufacturer app illustrated animation",
+      "appliesTo": "gripper GEN1",
+      "view": "undoing fasteners, side mount recovered on withdrawal",
+      "url": "https://raw.githubusercontent.com/Opentrons/opentrons/072c2cf2c1fea085ff1a67e8a9c205a2602e2282/app/src/assets/videos/gripper-wizards/UNMOUNT_GRIPPER.webm",
+      "sha256": "e9329748fbc15af54dfed520acfe1e7361f4883cb0231225ca02cb05d7bdb702",
+      "timesSeconds": [
+        0,
+        3,
+        5.5
+      ]
+    },
+    {
+      "id": "single-quick.pdf",
+      "mediaClass": "manufacturer quickstart guide",
+      "appliesTo": "single",
+      "view": "page 2, attachment and orientation",
+      "url": "https://insights.opentrons.com/hubfs/Products/Flex/Flex%201-Channel%20Pipette%20Quickstart%20Guide.pdf",
+      "sha256": "f3f0b3407992be63fa4010b05cc6a72cd8747ac60703b0557e347de9cd446a83"
+    },
+    {
+      "id": "eight-quick.pdf",
+      "mediaClass": "manufacturer quickstart guide",
+      "appliesTo": "eight",
+      "view": "page 2, attachment and orientation",
+      "url": "https://insights.opentrons.com/hubfs/Products/Flex/Flex%208-Channel%20Pipette%20Quickstart%20Guide.pdf",
+      "sha256": "d6a4848d639f8afcfccf35eb38283edd273f773c8ed8b4b100418d23bfad267e"
+    },
+    {
+      "id": "wide-quick.pdf",
+      "mediaClass": "manufacturer quickstart guide",
+      "appliesTo": "wide",
+      "view": "page 2, attachment and orientation",
+      "url": "https://insights.opentrons.com/hubfs/Products/Flex/Flex%2096-Channel%20Pipette%20Quickstart%20Guide.pdf",
+      "sha256": "94a1c7f9865bfd3d673c8b54b835d07c8b971a9257a4c60208b223c3af9a1b36"
+    },
+    {
+      "id": "gripper-quick.pdf",
+      "mediaClass": "manufacturer quickstart guide",
+      "appliesTo": "gripper",
+      "view": "page 2, attachment and orientation",
+      "url": "https://insights.opentrons.com/hubfs/Products/Flex/Flex%20Gripper%20Quickstart%20Guide.pdf",
+      "sha256": "7019231ba7faaa74f81dabf382fd6908d9030b2322568adb3f08830651e9da03"
+    },
+    {
+      "id": "eb8-3.webp",
+      "mediaClass": "third-party specimen photograph",
+      "appliesTo": "eight 50 µL, SKU 999-00188",
+      "view": "mounting face of removed tool, nozzles down",
+      "url": "https://i.ebayimg.com/images/g/WmsAAeSwiJ5p6h~l/s-l1600.webp",
+      "sha256": "4eac0af05d7e16ee750d0fbb188e54d29f93a0ad1f978c4b267d688bee412db5",
+      "imagePixels": [
+        1200,
+        1600
+      ],
+      "page": "https://www.ebay.com/itm/236774194027",
+      "landmarks": [
+        {
+          "feature": "upper dark bore",
+          "uv": [
+            0.289,
+            0.349
+          ]
+        },
+        {
+          "feature": "lower dark bore",
+          "uv": [
+            0.309,
+            0.625
+          ]
+        },
+        {
+          "feature": "recessed vertical contact array",
+          "uv": [
+            0.38,
+            0.448
+          ]
+        },
+        {
+          "feature": "small upper round feature on right",
+          "uv": [
+            0.403,
+            0.344
+          ]
+        },
+        {
+          "feature": "small lower round feature on right",
+          "uv": [
+            0.418,
+            0.568
+          ]
+        },
+        {
+          "feature": "label below contacts",
+          "uv": [
+            0.362,
+            0.72
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb1-2.webp",
+      "mediaClass": "third-party specimen photograph",
+      "appliesTo": "single 1000 µL, P1000S",
+      "view": "held oblique front; attachment face hidden",
+      "url": "https://i.ebayimg.com/images/g/RhIAAeSwuQZqrLBc/s-l500.webp",
+      "sha256": "4800eae4a738982926f0139ea1ad72f0d7a6946a7a29eb1f2503c0a1ce1c93ec",
+      "imagePixels": [
+        500,
+        500
+      ],
+      "page": "https://www.ebay.com/itm/227526648487"
+    },
+    {
+      "id": "labx96.webp",
+      "mediaClass": "third-party specimen photograph",
+      "appliesTo": "96-channel 1000 µL, SKU 999-00196",
+      "view": "whole rear face; nozzle ends at right; rotate clockwise 90° for tool-upright comparison",
+      "url": "https://cdn.labx.com/v2/images/catalog/product/5635226/SCP-0891c131-b24f-4182-b042-812b4613d618.webp",
+      "sha256": "8b84675e5c906292bbd6844634ecc9c40cd171636a4df83af4d537c14d470bc3",
+      "imagePixels": [
+        2092,
+        1178
+      ],
+      "page": "https://www.labx.com/item/opentrons-flex-96-channel-pipette-5-1000ul-open-box-new-complete-999-00196/scp-164411-5635226",
+      "landmarks": [
+        {
+          "feature": "recessed contact array",
+          "uv": [
+            0.35,
+            0.28
+          ]
+        },
+        {
+          "feature": "unflanged opening",
+          "uv": [
+            0.263,
+            0.174
+          ]
+        },
+        {
+          "feature": "collared opening beside connector",
+          "uv": [
+            0.29,
+            0.366
+          ]
+        },
+        {
+          "feature": "collared opening across centre",
+          "uv": [
+            0.482,
+            0.395
+          ]
+        },
+        {
+          "feature": "label toward nozzle end",
+          "uv": [
+            0.815,
+            0.502
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l96-16.webp",
+      "mediaClass": "third-party specimen photograph",
+      "appliesTo": "96-channel 1000 µL, SKU 999-00196",
+      "view": "oblique macro of rear contact seat and round apertures",
+      "url": "https://cdn.labx.com/v2/images/catalog/product/5635226/SCP-3bfab64a-f9c6-4256-a2b4-8d78ea986f3d.webp",
+      "sha256": "909854bad9a9ac4379ba81d0cc844050f763bc0128d7ef444a84b9ce2a922673",
+      "imagePixels": [
+        1886,
+        1062
+      ],
+      "page": "https://www.labx.com/item/opentrons-flex-96-channel-pipette-5-1000ul-open-box-new-complete-999-00196/scp-164411-5635226",
+      "landmarks": [
+        {
+          "feature": "recessed gold-coloured contacts",
+          "uv": [
+            0.588,
+            0.374
+          ]
+        },
+        {
+          "feature": "collared hole below connector plate",
+          "uv": [
+            0.367,
+            0.587
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l96-11.webp",
+      "mediaClass": "third-party specimen photograph",
+      "appliesTo": "96-channel 1000 µL, SKU 999-00196",
+      "view": "nozzle grid and separate rectangular gold-coloured feature at nozzle end; distinct from the rear contact seat",
+      "url": "https://cdn.labx.com/v2/images/catalog/product/5635226/SCP-6b0cdb39-2245-4b5c-bbb3-937ab5e8e867.webp",
+      "sha256": "8f35be14616a860882b904de155f890b4cf8fd6e817e7f64a0591f620c9c5117",
+      "imagePixels": [
+        2221,
+        1250
+      ],
+      "page": "https://www.labx.com/item/opentrons-flex-96-channel-pipette-5-1000ul-open-box-new-complete-999-00196/scp-164411-5635226"
+    },
+    {
+      "id": "video_6HturwOku8s_hq1.jpg",
+      "mediaClass": "manufacturer live-action support video, platform preview frame",
+      "appliesTo": "Flex with mounted instruments",
+      "view": "whole machine beside Opentrons Head of Support; seated tools viewed through front opening, tool-side contacts hidden",
+      "url": "https://i.ytimg.com/vi/6HturwOku8s/hq1.jpg",
+      "sha256": "c08557c8a2a62f78c91179bb459b9d0f27686ee2c19ee8295af4d219352278b4",
+      "imagePixels": [
+        480,
+        360
+      ],
+      "page": "https://www.youtube.com/watch?v=6HturwOku8s"
+    }
+  ]
+}

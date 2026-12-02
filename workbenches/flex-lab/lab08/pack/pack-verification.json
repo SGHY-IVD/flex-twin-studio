@@ -1,0 +1,1207 @@
+{
+ "catalogCount": 128,
+ "loadedModels": 129,
+ "inputGlbBytes": 283840964,
+ "embeddedPayloadBytes": 45148702,
+ "pages": 360,
+ "distinctBinarySpans": 5595,
+ "environmentHash": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+ "independentValidation": {
+  "decodedPages": 360,
+  "reconstructedModelFiles": 129,
+  "catalogEntries": 128,
+  "matchedStandaloneGLBsByteForByte": true,
+  "portableImages": true,
+  "studioHDRVerified": true,
+  "totalNodeOccurrences": 19549,
+  "totalAnchorNamedNodeOccurrences": 13280,
+  "totalAnimationClipOccurrences": 10
+ },
+ "assets": {
+  "room": {
+   "sha256": "6b14a07fd1c04aaceab66ac5c4f1036470eaff3429a4706f871270024f593a26",
+   "binarySha256": "ae9124b33d598ab352ad503be608e474388ef3c11da25db7eff23d487b812573",
+   "structureSha256": "a8d635285dc61f52fb2e54970141b8a9791c7d5d7c645024b1d60b2c342f2e55",
+   "nodes": 2614,
+   "animations": 0,
+   "anchorsByNodeName": 1601,
+   "images": 93
+  },
+  "R03/modules/flex_heater_shaker_module_v1_left": {
+   "sha256": "8b7635f512327f7dcd7dee194448b4918caf820da473881f6614de59a62882ee",
+   "binarySha256": "c58b4a8049fdc193c02af1a2161090f9090e72df4a408737bbdcc092d77d6361",
+   "structureSha256": "910913a09e1a6e0414706dcbe9a895862af15348e0aa0de3eb64fda15c2842cd",
+   "nodes": 103,
+   "animations": 0,
+   "anchorsByNodeName": 22,
+   "images": 21
+  },
+  "R04/shaker/opentrons_96_deep_well_adapter": {
+   "sha256": "24ad1e4f20ed337cbf24c938b44ec2ede8106d29c93fa87c3fe3f4652293792d",
+   "binarySha256": "b8e29d3e715fdf3a5664c2f0527ce6f743eefe98a354768a37d1494b7eaae724",
+   "structureSha256": "94842615c72c0ae724287d5f6207d0cd837e572013138a976dff515fcf82defb",
+   "nodes": 62,
+   "animations": 0,
+   "anchorsByNodeName": 11,
+   "images": 5
+  },
+  "R03/windows/flex_stacker_right_lower_window": {
+   "sha256": "41f191cc09121e67fb5df1bc84bce743cab239f2ee1914d6e8926e5bd7b55a24",
+   "binarySha256": "84a65a386a137a370079f22b91820b72956ae471096a5925e04f164ac053463c",
+   "structureSha256": "f84c4dba1a30a3ff5a6bcc1adae13a12e2875499a4a44fe75bdfe1d98fe7e692",
+   "nodes": 34,
+   "animations": 0,
+   "anchorsByNodeName": 17,
+   "images": 11
+  },
+  "R03/windows/flex_stacker_window_access_cover": {
+   "sha256": "a037b5d2a410bdaee74cce8c2aa9a07fd03be97094b22aef1be59de82d168424",
+   "binarySha256": "ef1c0c2af8ffe7de273d2c6b3f0bcf1de942749aa19f48e09b0832512b81a0cc",
+   "structureSha256": "30f047259f1a18244887d53058346b9676322b61262079394356f0c1bcd8da97",
+   "nodes": 19,
+   "animations": 0,
+   "anchorsByNodeName": 8,
+   "images": 16
+  },
+  "R03/stacker/flex_stacker_gen1": {
+   "sha256": "50616f18f2ae7a6cec149296a69996ca9ee2922f09b07a42fd044d32d378a2ce",
+   "binarySha256": "c34fd64ce79ea0d535586031e0766ecb0086f1c28790d0ad5189f22fcdc89cd0",
+   "structureSha256": "53bebdfe1752a56c59045f1751b1ee3f99ad9dd228f2d784823519e067f846b2",
+   "nodes": 142,
+   "animations": 2,
+   "anchorsByNodeName": 28,
+   "images": 16
+  },
+  "R03/plates/flex_stacker_deck_plate": {
+   "sha256": "4b26029a629b7fd2d8dc6034c09c7b829fb7ce1d335909133c482665deb35fbc",
+   "binarySha256": "a5a66f11d2a9dd815d8b267c8183bea155923076261fea420b6cd8d189aac691",
+   "structureSha256": "64ff9c9cb56a7f996d77e365eb04586d07778e0feadbabe098be607c46d39513",
+   "nodes": 40,
+   "animations": 0,
+   "anchorsByNodeName": 28,
+   "images": 16
+  },
+  "R03/chute/flex_waste_chute": {
+   "sha256": "8ef425e446827db59329e1fdd7f6fe965130bc6953ff641f816a7d14359d7668",
+   "binarySha256": "6519599702fb0c4f2336c993435800f1037bdc73a9dfb53f7460e844a43c45f4",
+   "structureSha256": "a53b5faa9090f3105484710b4052688ae8501d1489c33419fcc11e03e7424373",
+   "nodes": 54,
+   "animations": 0,
+   "anchorsByNodeName": 26,
+   "images": 14
+  },
+  "R03/chute/flex_waste_chute_cover": {
+   "sha256": "d348801ae14ba8fbf84ad8ce0fb4dfbcf3218705c090361bd1954b610d8c1226",
+   "binarySha256": "1ee05810de79fa9a1eed77e2e33346df67c032c1637adf4ed803d4482a68df32",
+   "structureSha256": "f9646baec66b31bb6c565d5b272e8c1148085ef1d8212465f8bd754d2ee23a29",
+   "nodes": 20,
+   "animations": 0,
+   "anchorsByNodeName": 11,
+   "images": 3
+  },
+  "R03/chute/flex_waste_chute_front_half_panel": {
+   "sha256": "bffd33440ed2b1b0084d7af43f2db6e2a135e85a1d993f98db7c102749cdce82",
+   "binarySha256": "96cbe2b7e23cf28ab2d53e2b7942cb9e4ec87f03b50e10bef01deaebcf618fb1",
+   "structureSha256": "7e4b79cf5d2b211afc9a280a2b471dafba2a2935eb7f2c400c2d0180aefebff5",
+   "nodes": 30,
+   "animations": 0,
+   "anchorsByNodeName": 16,
+   "images": 11
+  },
+  "R03/hepa/flex_hepa_uv_module": {
+   "sha256": "81bac711ee4b3a83f0062055ef7bd24c9031faa8f88188b4e6aa8c77e51842d0",
+   "binarySha256": "f02060bcfc873a96647737dbbee84036d136c0f209a65ece07fbc8ee30326aef",
+   "structureSha256": "c22f7392e36a4c7310e89b2b5f4f0a62d914f3369ead7c68e4f2409f30a33956",
+   "nodes": 149,
+   "animations": 3,
+   "anchorsByNodeName": 22,
+   "images": 21
+  },
+  "R03/modules/absorbance_reader_v1": {
+   "sha256": "abac2a602c42b68c0d46f8eab7cd874da6c4ee3b8677b01767f6c31fcf84cda1",
+   "binarySha256": "1bad0861332da4f1df84be068cda375efcc053a4c11036933d122e42f8bca52f",
+   "structureSha256": "fdaa659656221ea60dd297eb8db768571072102a024513b8b5b614b134fd7459",
+   "nodes": 63,
+   "animations": 0,
+   "anchorsByNodeName": 17,
+   "images": 21
+  },
+  "R03/modules/flex_heater_shaker_module_v1_right": {
+   "sha256": "7293cf880f884d0bf4b2f4066a9f35d35d723f9badf95539e9a26643527192e6",
+   "binarySha256": "c58b4a8049fdc193c02af1a2161090f9090e72df4a408737bbdcc092d77d6361",
+   "structureSha256": "16c628bea25f7a86e997aca9933ab09731dc8418119cf62e72742b9857ee0407",
+   "nodes": 103,
+   "animations": 0,
+   "anchorsByNodeName": 22,
+   "images": 21
+  },
+  "R03/modules/flex_magnetic_block_v1": {
+   "sha256": "bbe53702cff1426a0c6d04bb24e8f9352e4df259896a1eb7caa0523cb40608e7",
+   "binarySha256": "0e06b2018ac19e62009f6ecbcf75442d624abaa7f78350cf9676a090a2fdb6df",
+   "structureSha256": "bd53f6676c061ce2892967afd4536fb474b6e30f117e6a33809a4eda94e40ae8",
+   "nodes": 239,
+   "animations": 1,
+   "anchorsByNodeName": 115,
+   "images": 21
+  },
+  "R03/modules/flex_thermocycler_module_v2": {
+   "sha256": "e853b045f9ef333ba3f4b7d7dff44e179ae8349b2331507fe40a319925b83866",
+   "binarySha256": "a3a9a38008c7df0b5503adf210a8eb18295ebea229c9fb4e96888d1446c1bdf4",
+   "structureSha256": "74f6da528353ed4a17e809e0f99d457e3a84e58d65d6840393b203eb8761ccac",
+   "nodes": 108,
+   "animations": 0,
+   "anchorsByNodeName": 24,
+   "images": 18
+  },
+  "R03/modules/opentrons_flex_lid_absorbance_plate_reader_module": {
+   "sha256": "d154a90e745a993db9b7361625304c540f0ed5f3ccf1668670fe1dba27d4e36c",
+   "binarySha256": "ceae926501eb2d2bafa4efd7e196506153202cef380efda2753f9c67ab17add0",
+   "structureSha256": "08809a6bdecafe8937bd26a04e659f863df776efe91c6206c43086eff3b2caf3",
+   "nodes": 29,
+   "animations": 0,
+   "anchorsByNodeName": 14,
+   "images": 16
+  },
+  "R03/modules/temperature_module_v2_left": {
+   "sha256": "72d36212c9e08c6ec58a2e36cb1ffb2ffcb2be878faefc005cb2345f9dd1d2a8",
+   "binarySha256": "c6854e2054a85abc9026b01acf54497745dce311dc20ff5af3232942246264f2",
+   "structureSha256": "e1e7a47faa08b39e9994b118f27d186d6fd2946709bcf12bce4f3c5b9703f603",
+   "nodes": 109,
+   "animations": 0,
+   "anchorsByNodeName": 23,
+   "images": 18
+  },
+  "R03/modules/temperature_module_v2_right": {
+   "sha256": "fc127335d1bb3d1637be74c8e21c5c6018213d2b37795110c09b37bd7cec7f52",
+   "binarySha256": "5e424d807d13e9d6147285388e500e2743de38f4a54c53030227d3fb38ad8cfc",
+   "structureSha256": "0244c547f832928db632ec5c514f40d63031376d16b9dbaff171bfa0afdcc4cb",
+   "nodes": 109,
+   "animations": 0,
+   "anchorsByNodeName": 23,
+   "images": 18
+  },
+  "R03/plates/flex_deck_tile_col_1": {
+   "sha256": "55c481d51876b1da1c09692c0a70edb5eac7e532e2ab7f765622e2176053371c",
+   "binarySha256": "d2081fe3b4ee7c0872585ab15760ac692d4b20470a9aa3122efdc715eba10c83",
+   "structureSha256": "6f9884c1a05409bdb6ad45dab7ba0ef29da7c928970ed9f4cc4c8e83d8d052e0",
+   "nodes": 27,
+   "animations": 0,
+   "anchorsByNodeName": 19,
+   "images": 11
+  },
+  "R03/plates/flex_deck_tile_col_2": {
+   "sha256": "aba71b518cbb7f813632bcc861f7eddf2a52098045bc426980329e769460c6ca",
+   "binarySha256": "9831793d80d00e91d1730473751e29d8c61a9a284934e1bc30f083aef0b19933",
+   "structureSha256": "8bbdd6b5fb1be226b67b3e656265b8e9d19b5e4c84144f1f90bc90f4ed413e1c",
+   "nodes": 27,
+   "animations": 0,
+   "anchorsByNodeName": 19,
+   "images": 11
+  },
+  "R03/plates/flex_deck_tile_col_3": {
+   "sha256": "d824c299942e4390644ee59f4800ead1fd911bf69051a1967c426cf6e8d5adcd",
+   "binarySha256": "9c3387163ce0caab68a6078fdb3ab5b925c9400b490f4e6f4ce370b6e54faac3",
+   "structureSha256": "8b05430fac2bf9a7f6cf294d48f1cd46a18a532d7efc09e1c65e56f47b0925b2",
+   "nodes": 27,
+   "animations": 0,
+   "anchorsByNodeName": 19,
+   "images": 11
+  },
+  "R03/plates/flex_stacker_waste_chute_deck_plate": {
+   "sha256": "a68c7ef508e24478cdaa3d6556c0909423397272385a9632099d668d6c2bc4b9",
+   "binarySha256": "65b6a960dc902cc74912e97cedadd3dbe702b185e0042fb33d5f06c2c2ad5f7b",
+   "structureSha256": "2141b6aa21d44cb1578ec44756d67c0d6acb9f96e03e61152edcca0bb872ab3a",
+   "nodes": 42,
+   "animations": 0,
+   "anchorsByNodeName": 31,
+   "images": 10
+  },
+  "R03/plates/flex_staging_area_right_slot": {
+   "sha256": "43bf3cc52b566f94d48b78c13120e512ef5e075512b12a6143a2d361729c4dac",
+   "binarySha256": "95bd2b9f542cefbcb65b0c19fc0311a69c2874bf9598651c42e208bd09f1e3ab",
+   "structureSha256": "5339496293723345a606b2b62dc0a8d347572980f791fba45ecc7a89c0ac87b9",
+   "nodes": 39,
+   "animations": 0,
+   "anchorsByNodeName": 26,
+   "images": 16
+  },
+  "R03/plates/flex_waste_chute_deck_plate": {
+   "sha256": "a5fec25872090dfb29faed7bf350d7dced3c7cf1d5e6d578136c369c3862614a",
+   "binarySha256": "8626dfd97cb0dc676df18f45078b122d960598fe6b75d6ff14425279f52c434b",
+   "structureSha256": "0f86c4740c4a58aab7cf1b70770fd1dcc16940d14125ece61e395d6393bf4968",
+   "nodes": 29,
+   "animations": 0,
+   "anchorsByNodeName": 22,
+   "images": 10
+  },
+  "R03/plates/flex_waste_chute_staging_deck_plate": {
+   "sha256": "f53f744a8df628f07458a1e8ae76e50aff8f7edb976d9cc9f1e4d36c0c2ae106",
+   "binarySha256": "b355db44fdbc74cc8212eaab30b2ae5d481997c61762a4df11dfb0e53c9d0f33",
+   "structureSha256": "2ed483e6feb016057174b1efbf3f7e61c9b8bc173ef3369e2aef8207f4851408",
+   "nodes": 41,
+   "animations": 0,
+   "anchorsByNodeName": 29,
+   "images": 16
+  },
+  "R03/robot/flex_gripper": {
+   "sha256": "447f3656f182d053ac8dfcf1bd3d84fc4812a73fd2ffec13c14d4fa42b852723",
+   "binarySha256": "9960ff720f5b000d7f418ceed23f7480ea73cc6777b1d04b6ea077ffc3c09c37",
+   "structureSha256": "22b2a93544379aa129b25cc906ab23d4bab7fb26fd853969d41bb8c0ee475ef1",
+   "nodes": 15,
+   "animations": 0,
+   "anchorsByNodeName": 7,
+   "images": 14
+  },
+  "R03/robot/flex_pipette_8ch": {
+   "sha256": "a0cf94a71c0a191dca79760148e1af303a5feb0cc084abdda3a0e9c310542a35",
+   "binarySha256": "87a52a690e46096cb5b836e3eab0cc30b715183d68a7e7619c3ecc8cdf19c4c7",
+   "structureSha256": "8539e45b223e40cd53170b07996a11d3cc7c927998cd7168ef3e2507b99a23a7",
+   "nodes": 16,
+   "animations": 0,
+   "anchorsByNodeName": 12,
+   "images": 14
+  },
+  "R03/robot/flex_pipette_single": {
+   "sha256": "79a81e45a2755d6c2856c2f957e9c0db0ad05906be9eef6272a5a83410732268",
+   "binarySha256": "792c50ea111b7dd162dce6fb48610c7c4c445be03129f710d01ef3e9858d256f",
+   "structureSha256": "b417b4e2b8357ef7e47604bdbe6bcd3b019897219bba8a77996e7d4717a91b2b",
+   "nodes": 9,
+   "animations": 0,
+   "anchorsByNodeName": 5,
+   "images": 14
+  },
+  "R03/robot/flex_robot_base_deck_rim_r02": {
+   "sha256": "f53abe251625793b82ecdd1983393e46dd32fbf990c39e9027ff5c7a87d92087",
+   "binarySha256": "3099b5c8e530e8b4a7600117c78854c5052bc9c7ab69f6a02eb6452d339417ae",
+   "structureSha256": "40a691f7bf8f512d05cefb57aca3dca2938567c1982ea3bc875869eb9f2593ca",
+   "nodes": 30,
+   "animations": 0,
+   "anchorsByNodeName": 19,
+   "images": 15
+  },
+  "R03/stacker/flex_stacker_labware_shuttle": {
+   "sha256": "fb1dfa6e494a0dc3c9ee841b0161dc22f850d3f53441b004ef68adf9b4ea7a4d",
+   "binarySha256": "66c6aa9bbf7937392bb8597700bffaefd639ed945be737abd7bb614374224cc5",
+   "structureSha256": "8b1d74cd8d2c8ce3286c80b43c7461ce2e57ed0dc99590fac51964a0517f7ed4",
+   "nodes": 24,
+   "animations": 0,
+   "anchorsByNodeName": 9,
+   "images": 7
+  },
+  "R03/stacker/flex_stacker_power_data_hub": {
+   "sha256": "80cec2764b983a6eda99c566ac91987801898b6507bc96e899005dfee1f124d8",
+   "binarySha256": "fbdf7db1dd223a0b698a0026053d22a18c9c697d7d80b4d6fa55d2e10bb17ada",
+   "structureSha256": "24f5330a429884fc5c8c48c9c15414b5b7892f0fc58429a94a274079b42115a7",
+   "nodes": 47,
+   "animations": 0,
+   "anchorsByNodeName": 15,
+   "images": 12
+  },
+  "R03/vacuum/QC/vacuum_collar_short": {
+   "sha256": "b3a2eed7d895197c6b39f9108a1a5cd93cd418b65e9559d669cdba1707c39a8d",
+   "binarySha256": "3dd9fc69dee47ad5d5eaa4357c6628d9f2ccf9fe8c28e0ed34b9e5f907e5d5e0",
+   "structureSha256": "1f0683b097947cf854aaab62162ab37c061d4f689de3aa97d16046e1d1528550",
+   "nodes": 23,
+   "animations": 0,
+   "anchorsByNodeName": 11,
+   "images": 16
+  },
+  "R03/vacuum/QC/vacuum_collar_tall": {
+   "sha256": "bd3a6d96039152939fd1b107248eb021cfc604e91f043f3384ad3eece8d8133b",
+   "binarySha256": "33adbcdfad0664412adce132f47cd0a412abb5e896530d479a7e46a07d68afc3",
+   "structureSha256": "dd8f84227a544265b53f7d2872177935bd1524e394e0636357f473b8e3f9db9a",
+   "nodes": 23,
+   "animations": 0,
+   "anchorsByNodeName": 11,
+   "images": 16
+  },
+  "R03/vacuum/QC/vacuum_hose_routing_example": {
+   "sha256": "1519a1a05d36fb3245432faa4ec6ce120162bfedd70a0e7f54ce408f608f8d57",
+   "binarySha256": "2dadc3523ba88b0442de521017fd50dbb9a0974db29de6f955ff07f7332405db",
+   "structureSha256": "afe735f2447958163ea0b15728ba52df73ef06fe574176623b0afee54cc1d8a0",
+   "nodes": 19,
+   "animations": 0,
+   "anchorsByNodeName": 11,
+   "images": 5
+  },
+  "R03/vacuum/QC/vacuum_module_v1": {
+   "sha256": "0a74e6040701b7272b54df5e913820d780ae8cf20a7b99709e549018331a49e8",
+   "binarySha256": "55007da84d28c0b9122162415b71a2b6ae86acbb0177665f06aa5d277f3a4c4d",
+   "structureSha256": "56af4dd29d682c9aefa4bc04b9dfb17c2d25c8b659ce1bec4cc8859238cb7e8c",
+   "nodes": 80,
+   "animations": 0,
+   "anchorsByNodeName": 26,
+   "images": 17
+  },
+  "R03/vacuum/QC/vacuum_spacer_12_8mm": {
+   "sha256": "5a07b48fb89ba58f60849d4d8c640822d40e0cba05825f330770d76992f3be97",
+   "binarySha256": "3a3bce6462792c7745c34d086615daada3d03db1a40c43fabb935c5527c7dcdc",
+   "structureSha256": "26f0b608d2b3db875aa5768fcd26cc01f295bc062b27296c30a8fdad26fea6f8",
+   "nodes": 18,
+   "animations": 0,
+   "anchorsByNodeName": 7,
+   "images": 5
+  },
+  "R03/vacuum/QC/vacuum_spacer_3_2mm": {
+   "sha256": "3fb67d40d1860019a64c9902d333043fa21ae8ac8d7c118523654662b6ef7ca9",
+   "binarySha256": "eb66aca7ead3cb2e58a0c91edaab2a8dd303da52fec0be6a5b729bc5edd3c4aa",
+   "structureSha256": "2390cc7094050997f17e79d061d5ea66cfad506386bd8285187014f4702555cd",
+   "nodes": 12,
+   "animations": 0,
+   "anchorsByNodeName": 7,
+   "images": 5
+  },
+  "R03/vacuum/QC/vacuum_spacer_5_2mm": {
+   "sha256": "ab57ba04d3a331b366bd126b57d40ff352bc33ac1dd84cedbb1d6970fa031228",
+   "binarySha256": "ae6198f387845c4f95142bcacdf4d1ec0be6e8a46990b3031e9e944f1d1b3c2f",
+   "structureSha256": "0b66be932a2485d924f4ceba622a518b4ac4b1f4c9b82ce306bd71c81bf46b2e",
+   "nodes": 12,
+   "animations": 0,
+   "anchorsByNodeName": 7,
+   "images": 5
+  },
+  "R03/vacuum/QC/vacuum_spacer_7_25mm": {
+   "sha256": "c807c34f6b338516dd7bc598c429e0d28f014e068b00b25c4da896be5620b506",
+   "binarySha256": "7c70f52b1733bc3a1d42e435a7c4883e591419f2e7babed0b14248cf2bc92e01",
+   "structureSha256": "49d2858b0b05596c567bfa7a058016cc824dff0a4d3a567daa201dbecaef0511",
+   "nodes": 12,
+   "animations": 0,
+   "anchorsByNodeName": 7,
+   "images": 5
+  },
+  "R03/vacuum/common/vacuum_carboy_holder": {
+   "sha256": "d908d7789c38a03489426bb1755fca554d320b645ad98fe2d51823d027859b1b",
+   "binarySha256": "26b5385abd6290d1b10dd95c445b8c46782d424e3cafd2ead02fa7b76d69ed88",
+   "structureSha256": "60947b192337705bfc8805ceb2d585a3d4301a5b6daea750c8f4bfca5c9b2b95",
+   "nodes": 23,
+   "animations": 0,
+   "anchorsByNodeName": 8,
+   "images": 12
+  },
+  "R03/vacuum/common/vacuum_control_box": {
+   "sha256": "6d45bb4ca5193bad0ebea941b458f4902f99beb7bfb51a495d2122bf3ebbf557",
+   "binarySha256": "1698f5396f22e058654718496ab4b89abf25ba58370d5e0957c949a36d6d8155",
+   "structureSha256": "a07aad3a5b1d1ab20c842a5298ff46c9017ee327203a5e7daa85bc60cee24c31",
+   "nodes": 43,
+   "animations": 0,
+   "anchorsByNodeName": 10,
+   "images": 14
+  },
+  "R03/vacuum/common/vacuum_support_grid_384": {
+   "sha256": "cd105bcdc7e5bbb9abeccef7a98ca3eda60ec671c085d8704de4a3909770a37f",
+   "binarySha256": "80849d180804e757394a8c42ae7c5146bb46cd325065184fe8cf839c805e7c5a",
+   "structureSha256": "c6f3cf6f5ac7429db642d9b0275e9052e016b5227846634543d88f1c69aa46db",
+   "nodes": 11,
+   "animations": 0,
+   "anchorsByNodeName": 6,
+   "images": 5
+  },
+  "R03/vacuum/common/vacuum_support_grid_96": {
+   "sha256": "3464ccd5bc0036c75ef7eb4c3c8e142d401c010e2f65d465ecd73d0b7603b3bd",
+   "binarySha256": "933f9ab12c29e8c8a48fbd9a01beae93445cc46c147b83fae20dc53e75a5845b",
+   "structureSha256": "cdd1273eb0f5fe14751dbd6ee6cbb61cf35be5605f6f5d73f8c199c70916fadc",
+   "nodes": 11,
+   "animations": 0,
+   "anchorsByNodeName": 6,
+   "images": 5
+  },
+  "R03/vacuum/common/vacuum_waste_carboy": {
+   "sha256": "59d751a857242b64eb1f7c58253c81e90fa2b1a12c26efec8ec99dd6f0d810bd",
+   "binarySha256": "05020a95d05873864b452585ceb611e89bea56fef2742f46e4879a4e0b96030e",
+   "structureSha256": "ecff8f570ab3f710d6bb47e3a02f889d9fb500ebe5749e155ceb798dd7f96b37",
+   "nodes": 28,
+   "animations": 0,
+   "anchorsByNodeName": 9,
+   "images": 14
+  },
+  "R03/vacuum/v10.1.0/vacuum_collar_short": {
+   "sha256": "65d7370e748bdb170632264ade9b45ee7339765a7801457b20c013802e0c04c1",
+   "binarySha256": "62c05a97d9ccc29d42c3357e29f30f8f8ddcc4df6ff000a91ba3146776419ba4",
+   "structureSha256": "8868770c12b48fec7b6a412e3ea3476189db6edae539eaeb434cc9334682dac9",
+   "nodes": 23,
+   "animations": 0,
+   "anchorsByNodeName": 11,
+   "images": 16
+  },
+  "R03/vacuum/v10.1.0/vacuum_collar_tall": {
+   "sha256": "548795fac41b24386a74f969784c7d3257fb2b753bc33f6fa0a0dcb418bf04c9",
+   "binarySha256": "b4670d985bc9cc47daeedbccb3d5625fca739712d685e29e4c24b3edbac7c536",
+   "structureSha256": "1b4d4ad6d2e3dcf4252d32e7b5138ff11679065975041030bb9361054a2fbfa2",
+   "nodes": 23,
+   "animations": 0,
+   "anchorsByNodeName": 11,
+   "images": 16
+  },
+  "R03/vacuum/v10.1.0/vacuum_legacy_spacer_short": {
+   "sha256": "40211a6567e4c89c6e7435363c6ec92c08abe4c9cef32957891b169fb0613fce",
+   "binarySha256": "40783ac9fb5194cea02612e3466b639d2a6da548a22b79aa1a097961ad3be559",
+   "structureSha256": "0c1e7c73a731aeef13a0e43f3713516ef7af16625cb99482ac84a05247880ffa",
+   "nodes": 22,
+   "animations": 0,
+   "anchorsByNodeName": 10,
+   "images": 10
+  },
+  "R03/vacuum/v10.1.0/vacuum_legacy_spacer_tall": {
+   "sha256": "15a93f0eb2e7c536a0f8732b11b876b331c1214dc0d67414795fb2baaf386a56",
+   "binarySha256": "04da809e90971cf9dccf45a8e048a1c720272595239f8d1774408916b7b9cfc6",
+   "structureSha256": "39d7c29b5cee26e14590b9e588277189fe96c88ec928198ec7d6eb65c1ae966f",
+   "nodes": 22,
+   "animations": 0,
+   "anchorsByNodeName": 10,
+   "images": 10
+  },
+  "R03/vacuum/v10.1.0/vacuum_module_v1": {
+   "sha256": "d73d4b3f02661d8a8ac09885555bade940226ae2e5e872e515bd962d4c530302",
+   "binarySha256": "1927b409af2a58f80c86c3b4b9b22b3a6cfb410c90ebc7e3a7c0b1b67f35bdd8",
+   "structureSha256": "a9c26c9794224d6c9ff688c9065998688e478def184da0777b8d9094377f3ed9",
+   "nodes": 80,
+   "animations": 0,
+   "anchorsByNodeName": 26,
+   "images": 17
+  },
+  "R04/core/corning_384_wellplate_112ul_flat": {
+   "sha256": "cab27b1b7ccdb4dbf7c5818f84517e1904f087158c72af6a3ae0dd81762621cc",
+   "binarySha256": "18a1b75852a291cbcdf0060fee15ee2b5cc39c60dbba52f6c2f153b95f36e8c1",
+   "structureSha256": "6b341bb07050f32f9bc7fc23c72596b4753105657c84baf7e14b8e1ed07fae30",
+   "nodes": 1179,
+   "animations": 0,
+   "anchorsByNodeName": 1170,
+   "images": 6
+  },
+  "R04/core/nest_96_wellplate_100ul_pcr_full_skirt": {
+   "sha256": "764e5b08176f8b4fda9ba234dce74a8d72c9284eca3cc1a8a7a7143d2566737a",
+   "binarySha256": "a3b6e66a08f805e72697fddea73e321b09d357f6df355b29df32aaa687a5f5dc",
+   "structureSha256": "679a0ecc646290c3b176c13a0bd86aa171cb5f1017f7258e90186811a3573876",
+   "nodes": 315,
+   "animations": 0,
+   "anchorsByNodeName": 306,
+   "images": 6
+  },
+  "R04/core/nest_96_wellplate_200ul_flat": {
+   "sha256": "b700ea0dc739e9d9a492ee2f0eeef902d3efb9fa10ceb65b5e5f0dce1a13a8d9",
+   "binarySha256": "675612f3dea6d466904f3e5b05895e7b6fe107cf8325e7361b463e18b98991b2",
+   "structureSha256": "d5e589156012ce754bdc265124be6333ad0fe102cf8f9e4404696ed6dee047d4",
+   "nodes": 315,
+   "animations": 0,
+   "anchorsByNodeName": 306,
+   "images": 6
+  },
+  "R04/core/nest_96_wellplate_2ml_deep": {
+   "sha256": "f9855a2655e90907dbc9671b47294a128853b0a4aa33f870c34f7c23edc12c73",
+   "binarySha256": "3f16dfc60b02a3244bbf13ad63714db20000aeef5e8a87b9e305cb2fc71d936b",
+   "structureSha256": "d486a6477f9000c1551c8df8080f78f04f1f30ebce999bbca0c280ba55bde543",
+   "nodes": 315,
+   "animations": 0,
+   "anchorsByNodeName": 306,
+   "images": 6
+  },
+  "R04/core/opentrons_96_wellplate_200ul_pcr_full_skirt": {
+   "sha256": "91a379d77d9e7e0b8028d13c76c4dfa5745af4f65ca476dde58bcff8c0715800",
+   "binarySha256": "0382713ca92d031d7200b33b4befc7d201dda38ca4511db8a03271ab8e8fb1eb",
+   "structureSha256": "846d3f7a961427831f7536d7d46e2f2a5ccb787b385e5bd1cfae2bdeba81c643",
+   "nodes": 315,
+   "animations": 0,
+   "anchorsByNodeName": 306,
+   "images": 6
+  },
+  "R04/other/ev_resin_tips_flex_96_labware": {
+   "sha256": "01ed62d8c4ca2eaf5d1fa85d0fed1ce28d568c2aa9afc111fd480b6855560bcd",
+   "binarySha256": "58cfe290214bdcbd718733ab22c33fe75566e96c6819c1e35d0cbf51485df669",
+   "structureSha256": "a662ee85edaa5323af8ab13ea52e9dece17e0d5a73c8bfedc27b86e95fd4f90e",
+   "nodes": 898,
+   "animations": 0,
+   "anchorsByNodeName": 594,
+   "images": 9
+  },
+  "R04/other/ev_resin_tips_flex_short_adapter": {
+   "sha256": "90eb682c4cc5999d0ff735a49f3db87de7284723405aa82bec64b4f0bd8e9b17",
+   "binarySha256": "c4e93395a0327ae1f06bd792228f8d2cdd997ba118a5eab29f97e5054e57dd01",
+   "structureSha256": "bacffb70af528deb22c13c11e3b4af6a8840252e84fa9f0351980cf4f37cba6a",
+   "nodes": 31,
+   "animations": 0,
+   "anchorsByNodeName": 16,
+   "images": 8
+  },
+  "R04/other/ev_resin_tips_flex_tall_adapter": {
+   "sha256": "af10e18a49f4d54479ae2a81411b9f33960b57988334e3af96bcec9b8f3da03b",
+   "binarySha256": "5bc5ccddac6d77db45b12d6ebd89a16c76c1daa3585dffa57b43c2f28c7c6c2d",
+   "structureSha256": "2c1c7c7064733f3afef0790d244fde16dfcb49de249701055329a358dd5a6ebf",
+   "nodes": 31,
+   "animations": 0,
+   "anchorsByNodeName": 16,
+   "images": 8
+  },
+  "R04/other/nest_1_reservoir_195ml": {
+   "sha256": "4190514254272995638ef55373770a9665ea3ae65ad7be9b38d7d72e299795e0",
+   "binarySha256": "3617bb3d3a6035394e7976d10e695eff07767d813e1305d81f27fedf8fccf6e0",
+   "structureSha256": "467a6bdb331dceaff835638d1fd3674e5e096e46c7a9d333285d79b9b510d839",
+   "nodes": 29,
+   "animations": 0,
+   "anchorsByNodeName": 21,
+   "images": 3
+  },
+  "R04/other/opentrons_calibration_adapter_heatershaker_module": {
+   "sha256": "e6ed3f314785a8fd64f9543a006e97d7aeee31997200aa6da48cdfe2e309107a",
+   "binarySha256": "8acfef54d288bb0f96c47a1d2bec1fed609f075e41bcbd772952a0c9fa37b5f5",
+   "structureSha256": "d999f1fcba099d8b5012a9ea0f6da9c66437a5eec1cf09d93637a5f592c9fdc9",
+   "nodes": 38,
+   "animations": 0,
+   "anchorsByNodeName": 27,
+   "images": 11
+  },
+  "R04/other/opentrons_calibration_adapter_temperature_module": {
+   "sha256": "5b4e70cd67752c595f57ba4cdc544ef37e65f8b27dc1c68de569f4da60de5700",
+   "binarySha256": "c708b9d367c052a905d82d4b68c3f59f79fd93c06814723fb9232c34be97f4ad",
+   "structureSha256": "5a92e013a34590a185472d0dab833872ebebcf02e172a25e016c50902858e559",
+   "nodes": 37,
+   "animations": 0,
+   "anchorsByNodeName": 27,
+   "images": 11
+  },
+  "R04/other/opentrons_calibration_adapter_thermocycler_module": {
+   "sha256": "60a49c4e6860f90209cef88af2ea1c4221a287b49f5a15a375b9b82de0695def",
+   "binarySha256": "c8b9eb39a505efc06ba2ff61856c7cbdd96d08c8c4286afead2136982f8ba408",
+   "structureSha256": "88c02d26d7ffa754d5c43513a68c06a2f3ad0c84923db26699fe821baedf57e6",
+   "nodes": 38,
+   "animations": 0,
+   "anchorsByNodeName": 27,
+   "images": 11
+  },
+  "R04/other/opentrons_flex_deck_riser": {
+   "sha256": "889a6ab06ea4d3e28db120b26a2aadc98e151beff280e0f8902a306a275503ca",
+   "binarySha256": "5c19d397e6800d799f8684a03424912486c8805af0e75e1447a40d214cdba7be",
+   "structureSha256": "8c303c600749e9dca057c3e91a33fd3f04e632115ae1743e5711edfab8eda920",
+   "nodes": 34,
+   "animations": 0,
+   "anchorsByNodeName": 20,
+   "images": 8
+  },
+  "R04/other/opentrons_tough_pcr_auto_sealing_lid": {
+   "sha256": "53287d6dfd0d2050f61a89972810b78af29c14e93a700de4d84d04e84eae955a",
+   "binarySha256": "9622a3a33172b212b70d98f46c41f90ee236c026f0764c98d6bc087f6c1d969d",
+   "structureSha256": "bc408588a03e868a0d30bfe005e9e28a830ac8360c8656f45f56dc21dd225595",
+   "nodes": 35,
+   "animations": 0,
+   "anchorsByNodeName": 20,
+   "images": 5
+  },
+  "R04/pipette/flex_96channel_1000": {
+   "sha256": "3d5bffce0698ffd0929aa8885b4e68b2ca72dad8bb63023bf5c3beeb4063d5b4",
+   "binarySha256": "753ee60ebdf14390483c761489f963ee021846cd4decf0bbfd43699db4217d30",
+   "structureSha256": "7505f9bbe5ebb934dd4b2cf791dc02f905228bc0f089dcf6581a2edae7991682",
+   "nodes": 148,
+   "animations": 1,
+   "anchorsByNodeName": 114,
+   "images": 21
+  },
+  "R04/pipette/flex_96channel_200": {
+   "sha256": "347af5fb297b76cec9b54d97c4d5c569fc49af36a325c4cfba795bedc321a8e3",
+   "binarySha256": "8ee0be633f803ce894d74f18bf747619ddb8bf7ff7083c36c65eb32a78cfd939",
+   "structureSha256": "91e5f9914db4a129c052543cabaacb04835cb7b20b0414657d908687149c04bd",
+   "nodes": 148,
+   "animations": 1,
+   "anchorsByNodeName": 114,
+   "images": 21
+  },
+  "R04/pipette/flex_96channel_mounting_plate": {
+   "sha256": "c5db6d7df420651d1f9655ae644330304cb8d81663cf27ade117db28dc551f10",
+   "binarySha256": "ee48eb24cede82ae212e63528bd3542ccdc31328dfbb26b69d4f6c8100f01074",
+   "structureSha256": "4d583c4ac14aeef4bdb85613ac72c730ba406b40e8de175f652aa262c946ea12",
+   "nodes": 18,
+   "animations": 0,
+   "anchorsByNodeName": 9,
+   "images": 6
+  },
+  "R04/tips/flex_empty_tiprack_1000ul": {
+   "sha256": "6322f17846759810978ac54015cf339323d8c4b5cff6d694e922440df972a10e",
+   "binarySha256": "72cfcb9597283e16803d1778841f4e45f845e77fc2f8c1eb78500db5c26c1f29",
+   "structureSha256": "42b547744828defedf490a36e9313ac09f100c7a94cd275eb0eab6b5b61783fa",
+   "nodes": 317,
+   "animations": 0,
+   "anchorsByNodeName": 302,
+   "images": 9
+  },
+  "R04/tips/flex_empty_tiprack_200ul": {
+   "sha256": "dc88e681bb2bb541c8d70d93ba69030238b553e922713ece37248a08679625a6",
+   "binarySha256": "7d8683d6ad441a61ba7f77be643178440f2559bceeb8192e5247a51cad39c7e1",
+   "structureSha256": "d21a65919c900a9000865c34db167641ea59f05cf79443e7760a0b1cfec62ec5",
+   "nodes": 317,
+   "animations": 0,
+   "anchorsByNodeName": 302,
+   "images": 9
+  },
+  "R04/tips/flex_empty_tiprack_20ul": {
+   "sha256": "9d81da489f6e43c5454ca44f2ded800cc586f797735218d9bd43c13e4508d767",
+   "binarySha256": "45bab46b8c0198fdda7c1d6a2ab22cebf6121e2d7fbf08d26a2df82d715c686c",
+   "structureSha256": "5a8bc462cccbacccc042c78945d83511a7d4e89f5cd145990c06cd3ad8b4f5fd",
+   "nodes": 317,
+   "animations": 0,
+   "anchorsByNodeName": 302,
+   "images": 9
+  },
+  "R04/tips/flex_empty_tiprack_50ul": {
+   "sha256": "11f5bd156b8e06d2f3a10ac19c09b019ab7751fc075a7bc15aecfb6505f2b5a6",
+   "binarySha256": "59b3be39feaee61caa412780eef66b9d253ac6eaf239488c96e8588e8f977501",
+   "structureSha256": "8492062a5a2414e7ae54663c5b8af256171ee28beb2dd577726a4417b34dc8f1",
+   "nodes": 317,
+   "animations": 0,
+   "anchorsByNodeName": 302,
+   "images": 9
+  },
+  "R04/tips/flex_filter_tip_1000ul": {
+   "sha256": "18bb8795b8588052ebc5ae5629795b862952bc8cf4aa2a28a5d7bdf95aca2595",
+   "binarySha256": "3c9e4473683db1d4e869a7106bb1bdff19c6ec4113da71a20ff6a3a07694fd21",
+   "structureSha256": "3ac8f7d1470925b64db9a2e51b5d1808ab9e237d5e8870eae6f539546273faa6",
+   "nodes": 9,
+   "animations": 0,
+   "anchorsByNodeName": 4,
+   "images": 7
+  },
+  "R04/tips/flex_filter_tip_200ul": {
+   "sha256": "ddb8861fd8f43d4decf1d7c25f925567f4b2d825c420fc06264f809e9e89894e",
+   "binarySha256": "b011d106befaf8c9f660f55c93b073e7094ccd2fa293a041a2e0afc390f4d801",
+   "structureSha256": "e1171cf899d92a271012e93082ea465660830a49627b0f5913fc8058497feb4f",
+   "nodes": 9,
+   "animations": 0,
+   "anchorsByNodeName": 4,
+   "images": 7
+  },
+  "R04/tips/flex_filter_tip_20ul": {
+   "sha256": "17cfc6671463608ab2a8c0196ecdafe47097220f5b931bc009df6204a352b43c",
+   "binarySha256": "db3b393d3bcf30d1e089efc9575e2e0f4762e6ea2a875086fad5c965d83eafa5",
+   "structureSha256": "a1790295401b1c0900b0e23da8ca70a4c7969bbe3f6a1d8700c7fcfa310734ed",
+   "nodes": 9,
+   "animations": 0,
+   "anchorsByNodeName": 4,
+   "images": 7
+  },
+  "R04/tips/flex_filter_tip_50ul": {
+   "sha256": "dff3f238c1f33c5166159d24ff14208b627105e5cbf6576808939bf23a279d3a",
+   "binarySha256": "6310deeb75b760c56a299f77969daed1126d22d3551bb6a9ec70f9cf63fdbb6c",
+   "structureSha256": "fe1ac0cdcc2f0e88d062bfb773587fa1f6d0932b71bd57e670ddc01a251ff9c1",
+   "nodes": 9,
+   "animations": 0,
+   "anchorsByNodeName": 4,
+   "images": 7
+  },
+  "R04/tips/flex_tip_1000ul": {
+   "sha256": "a296095258e5847de4234c30df41a4290132a85c16dbba73ab65422b554cf613",
+   "binarySha256": "023368e10c97f1ff49b0735c517d27840399eac821561e2dcc24f9f7e481f88b",
+   "structureSha256": "b52c8bcfe4955c26cb81eedb662e593663179e241ce055655ddb379c75e06d1a",
+   "nodes": 8,
+   "animations": 0,
+   "anchorsByNodeName": 4,
+   "images": 4
+  },
+  "R04/tips/flex_tip_200ul": {
+   "sha256": "c4bc7f37ce878dd3c0d676d58a09b709e308f02fde3192e87b98a98321eae6cc",
+   "binarySha256": "8c2858801b52085c44189dd866da05cd9532a10726fa978cc78447291941a436",
+   "structureSha256": "81b1b474d371cfb51000247144e0118db9efd864e4390fffea90faab7d0226b5",
+   "nodes": 8,
+   "animations": 0,
+   "anchorsByNodeName": 4,
+   "images": 4
+  },
+  "R04/tips/flex_tip_20ul": {
+   "sha256": "548f05636237609e40184ef86f9ade7c9d8624329eeb78ec247aea22966ab79c",
+   "binarySha256": "019e4666dc673b5c70d3981624b79406668416499e5c080b84f4d6ef3b151eaf",
+   "structureSha256": "16101a7bef7015a912d4af5342d96b95840d73b423d2408ad1f09f9ee00f9722",
+   "nodes": 8,
+   "animations": 0,
+   "anchorsByNodeName": 4,
+   "images": 4
+  },
+  "R04/tips/flex_tip_50ul": {
+   "sha256": "1fc71698575eaa44f2438ed11888752b86e1eaa2e2a2caaba33ba1921054acf0",
+   "binarySha256": "a6916027f1ad778299ec9aff5efad00a49d8f50fd22d88657941a23665b7fd1b",
+   "structureSha256": "2719349ea5d6cc9be4cafa4592d5038f725d2e9a538c19944078225ec3b9fd16",
+   "nodes": 8,
+   "animations": 0,
+   "anchorsByNodeName": 4,
+   "images": 4
+  },
+  "R04/tips/opentrons_flex_96_filtertiprack_1000ul": {
+   "sha256": "3d4e4b9f68f761cb94ecea9955de8264d5af79206b969b1ea920ce183f597182",
+   "binarySha256": "4e2ebba846c06e2b0e54d8b8ea0b51fddfb635e5015090d550ecd0a319e7c96b",
+   "structureSha256": "ea3f58bcae9b3a5ad78133abfa5f39153f8749d4e35c7f1cbca49563432aea4c",
+   "nodes": 798,
+   "animations": 0,
+   "anchorsByNodeName": 494,
+   "images": 13
+  },
+  "R04/tips/opentrons_flex_96_filtertiprack_200ul": {
+   "sha256": "aa54d01664098b8a8c0887c5a439cc7b0186def1d2d15dc6814be1502852a228",
+   "binarySha256": "a30042285a1edaf86a91fd92a49619614f1f587dfd2ec89dd92e411dc2b50622",
+   "structureSha256": "9a97803b1117752794f9d1dd8e352aa8cc112b2283e192bb1e064d7d2c5c34a1",
+   "nodes": 798,
+   "animations": 0,
+   "anchorsByNodeName": 494,
+   "images": 13
+  },
+  "R04/tips/opentrons_flex_96_filtertiprack_20ul": {
+   "sha256": "a87940275d361453fffe9e613b9305715046275b449db3d2118543c5b2c46f7c",
+   "binarySha256": "187c85721281201e6ceac6d2d17905d65bf8239d1cfd26ab8914d313620e506e",
+   "structureSha256": "6b04c4de5cc9b0144543336ea3cce0c6635efb431970a6a62b89f0da164bae92",
+   "nodes": 798,
+   "animations": 0,
+   "anchorsByNodeName": 494,
+   "images": 13
+  },
+  "R04/tips/opentrons_flex_96_filtertiprack_50ul": {
+   "sha256": "6b3e05f2593b2be64a4f21a86e05d9fbb69106ab600be3a287a5bf88cd6587e7",
+   "binarySha256": "941e6e0a65fd911466c2e08d686f9e7c0002319e0cb5f4de8a9fe5c037251b59",
+   "structureSha256": "50236888180e708ead855d049cff4779dfdcc335715de6d9af5d8936d376b877",
+   "nodes": 798,
+   "animations": 0,
+   "anchorsByNodeName": 494,
+   "images": 13
+  },
+  "R04/tips/opentrons_flex_96_tiprack_1000ul": {
+   "sha256": "ed9266b113e8bd990d2ad0ac9032f04cd413e03c05f08a327ef0cf69177a9645",
+   "binarySha256": "d9df64e7fc3de775870d8abc3355d0477d6bb01cfac179d56c34a0dfc707d004",
+   "structureSha256": "2762b9d4c725498da1b62f3a79438176a122ce376cb0631917ca88fc61ec3bf6",
+   "nodes": 702,
+   "animations": 0,
+   "anchorsByNodeName": 494,
+   "images": 13
+  },
+  "R04/tips/opentrons_flex_96_tiprack_200ul": {
+   "sha256": "07f53308f293b18218c55b154c63e98125fb169095b9dad40190b8f7a0d332f6",
+   "binarySha256": "2f31c49f70b5cd39e34239b6621381df9419d6fe3396d9c8ecdbce1cac02b826",
+   "structureSha256": "31cff2994e6f6e3c9c09153486d93bbd945023666436fc655b5cde0f76a8ca19",
+   "nodes": 702,
+   "animations": 0,
+   "anchorsByNodeName": 494,
+   "images": 13
+  },
+  "R04/tips/opentrons_flex_96_tiprack_20ul": {
+   "sha256": "c7228a42516943c90e8501a46f72de4844d00c477b3c7f77822ffd34e4e83b9f",
+   "binarySha256": "c1676ed0bc57843c1054714b927f6c5350fa2a826297d9eec5f67c387ff057af",
+   "structureSha256": "1c25f607ed4acccd53d869ead1ee4b4c7bf98112599042a94c65b10e96dc25fb",
+   "nodes": 702,
+   "animations": 0,
+   "anchorsByNodeName": 494,
+   "images": 13
+  },
+  "R04/tips/opentrons_flex_96_tiprack_50ul": {
+   "sha256": "24b54a82a38fe5d9f3a163622676c3d03d8c506be60451dee04593573c12258b",
+   "binarySha256": "cce74f1cf301bf0e59fa6cc211bcd047d9265628fe2ac9e97c8c10d4657570d0",
+   "structureSha256": "13221967af951ae31a091dc81779d6246092cce65b24f58ac9fc1f1b7ccd498e",
+   "nodes": 702,
+   "animations": 0,
+   "anchorsByNodeName": 494,
+   "images": 13
+  },
+  "R04/tips/opentrons_flex_96_tiprack_adapter": {
+   "sha256": "31713af608cecb6ceeb3c08238037d80fb521013c4f7290dc9ef50a806e7be1c",
+   "binarySha256": "23a653394bcada7013b7f574fe99fcdfe3d01166c14710c960131ff49642000c",
+   "structureSha256": "86209c55fc22c333db26b91fc04beb9631554e3204f2ab44fa58e9b7e0886f16",
+   "nodes": 56,
+   "animations": 0,
+   "anchorsByNodeName": 14,
+   "images": 11
+  },
+  "R04/tips/opentrons_flex_tiprack_lid": {
+   "sha256": "7f274f9c16131263ac733b5fd5b8c458c5fbf669ff73ec0100351f68d97929a4",
+   "binarySha256": "8c1e916d680348ce0bfaf781afee7b19e7f3c166e1fadae3a46350e93b12dc6e",
+   "structureSha256": "1075c36b56bbfc13d279b608304ab2fda657042aadef014dfee30c6b4d35f631",
+   "nodes": 16,
+   "animations": 0,
+   "anchorsByNodeName": 11,
+   "images": 0
+  },
+  "R04/shaker/opentrons_96_flat_bottom_adapter": {
+   "sha256": "0d4fb86b316b95c2d2bdda71336b5b75a15d83010f9e6fbed5957e938982db60",
+   "binarySha256": "2c6a6756ede44879ef6303c3984f69e5f5d823809b22dee00fc46cf938bbecb0",
+   "structureSha256": "0917045566f0140edc7a5549f6ea556bb15b23f550a81147c25df0f40e778300",
+   "nodes": 61,
+   "animations": 0,
+   "anchorsByNodeName": 11,
+   "images": 5
+  },
+  "R04/shaker/opentrons_96_pcr_adapter": {
+   "sha256": "a96829cbef1fd48842ac0450cda2e9bd44ea5b1a8abdfc5d387644abeb9c0933",
+   "binarySha256": "7c62ea1bd98436eaf3c5b8aa7a94ea784fa705f93117e5c48379a44d13542b4b",
+   "structureSha256": "60d243b75e0ed65ec34fbdb9e56fbfe360f0c767e03947eaac1c8586a629b1e1",
+   "nodes": 214,
+   "animations": 0,
+   "anchorsByNodeName": 205,
+   "images": 5
+  },
+  "R04/shaker/opentrons_universal_flat_adapter": {
+   "sha256": "fcdb8a7ec483bfd95dcef19419effe1900b41524545597728045acd0f35ccd71",
+   "binarySha256": "c7f0cbe8be529a03c0c167397b74d2f0ac4ba2964f0410077ddce70447432f98",
+   "structureSha256": "2d1d259508a6fa0a90af217ff7740ae926ee87937f6c6809e2c405f06f741439",
+   "nodes": 19,
+   "animations": 0,
+   "anchorsByNodeName": 11,
+   "images": 5
+  },
+  "R04/shaker/opentrons_universal_flat_adapter_type_b": {
+   "sha256": "a78ea1de7937f11723e1be3a6aa416b9e2cd806a72a6f1e6854c9129c2925e48",
+   "binarySha256": "bdac5c622d03a6a6c5cc53e453a4073a6637e766e74d90b15464a068091f516f",
+   "structureSha256": "1ff8a14170bc004aeb2895db0ee665e46d4a9c8e3239eb304789f983894ff686",
+   "nodes": 20,
+   "animations": 0,
+   "anchorsByNodeName": 11,
+   "images": 5
+  },
+  "R04/temperature/nest_1p5ml_snapcap_tube_reference": {
+   "sha256": "be395d0537065476e7ff27b4c0a88a2155dcfa4a9223cc0e5cbcb3e4008d203e",
+   "binarySha256": "24c52886096f24ecec7de48fd516a6f0187a66549f792321e91376fbc18b9040",
+   "structureSha256": "3305bae25ad516f4774d1a32a9fa391d9443335c01766c22845abd131480a8be",
+   "nodes": 16,
+   "animations": 1,
+   "anchorsByNodeName": 9,
+   "images": 3
+  },
+  "R04/temperature/opentrons_96_deep_well_temp_mod_adapter": {
+   "sha256": "545302bb26d6fd3643cb65cf54bb05908fc6540efff7baf8b00ec5109089907b",
+   "binarySha256": "322b8bd55b5eef38eddde2ca428ae39968eadf1236d5ab93a26dd2a2f7e7d02c",
+   "structureSha256": "07bab9e952c4e18ab66bbaebb2459fe680c4a836259efc160a97fd50103a61dd",
+   "nodes": 147,
+   "animations": 0,
+   "anchorsByNodeName": 102,
+   "images": 5
+  },
+  "R04/temperature/opentrons_96_well_aluminum_block": {
+   "sha256": "bdba9c389694cf4e62cdb53b068d1b6c74d0ffa0ff77116ee478368000ba1749",
+   "binarySha256": "6e45574c5ab5b65e432fd317db958d637014a66b2b5e81db2c8034b7ef76bf58",
+   "structureSha256": "179592080af9e85b6ab9c1155db13a637a9e881fbf36ae5bf1d8c07664f318e8",
+   "nodes": 205,
+   "animations": 0,
+   "anchorsByNodeName": 200,
+   "images": 7
+  },
+  "R04/temperature/opentrons_aluminum_flat_bottom_plate": {
+   "sha256": "c47d05ebf86a3d4ae2c9f8a782f56dc201e23d1f15180f2713a7bc87d4f0b536",
+   "binarySha256": "8568c2e169eb4c46d7ac2be8b44ab4b8ce2bf550c682199835460e108d8b2a47",
+   "structureSha256": "1dab5a1b6e1a8ad65b890cd6b04cb74bef4d559c442278eec3de7c6a66d78fc0",
+   "nodes": 11,
+   "animations": 0,
+   "anchorsByNodeName": 6,
+   "images": 5
+  },
+  "R04/temperature/temperature_24_tube_block": {
+   "sha256": "3bc08bb24e10cf8e8adeae8ec1ae5a5dac420694764b1d6e2f8ed2bfe444c15b",
+   "binarySha256": "e9fd2ac35dbd34dc4f277495fefb52c4f7720a2bce433bb90415961cd1cd861e",
+   "structureSha256": "ae9d824091356b812231e7400750c509893501c3dece4d56ab85f0daf9d91563",
+   "nodes": 59,
+   "animations": 0,
+   "anchorsByNodeName": 54,
+   "images": 7
+  },
+  "R05/room/ceiling": {
+   "sha256": "334880cd1b5ba0039b6c0b44c44476649d5d6e5f3f973fb873f44361d0f3cc5b",
+   "binarySha256": "c08ac71711f56c36dec56460e38814c5f2019c8f73d1eaab47bab615cfc0c09a",
+   "structureSha256": "eaed3aa548c06a55dad804c2bcefff489b48abfcecc882ba1c1e4ef088891475",
+   "nodes": 71,
+   "animations": 0,
+   "anchorsByNodeName": 2,
+   "images": 6
+  },
+  "R05/room/daylight_window": {
+   "sha256": "c8d5f4175c1802c439d17ff7e9776a19e85d313a7497aec108adbea8534e731f",
+   "binarySha256": "4d4423870d409c7472ae634ab45c9a1f43e467550d0766c5669f760e800472e0",
+   "structureSha256": "ef37067c8b7ea5ca3ca2740650bc0e8f3a33a6a388704cf43db8e6ca56030f8b",
+   "nodes": 18,
+   "animations": 0,
+   "anchorsByNodeName": 2,
+   "images": 6
+  },
+  "R05/room/door": {
+   "sha256": "2c0f003ce40a8a2be25beb0c30295e65251e236ca52b67089b69ba06e41e676b",
+   "binarySha256": "c614ee44f5a383176b2d16dbe677fd558234db57ff1553f9a801e5f258cda34d",
+   "structureSha256": "3eb135088ce0c4213cd38694cc01a837bebe8b886a013cbb5cda0d728fbf39da",
+   "nodes": 20,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 8
+  },
+  "R05/room/floor": {
+   "sha256": "64d59703da02148333ca88d18fc77deceae1635527fa37e3a91bc88ec0d8307a",
+   "binarySha256": "a54a525fdc1c505d4fffb9068fcc02ffd751ea17c2ee7be5937f9291ea124615",
+   "structureSha256": "4cab359ece170a7886917c582535e5df38c17c9c3f45163ee86b3360f4aeedce",
+   "nodes": 5,
+   "animations": 0,
+   "anchorsByNodeName": 2,
+   "images": 3
+  },
+  "R05/room/instrument_bench_frame": {
+   "sha256": "7fd39e6f93017021a886e86f4ff3adbb5a947cd1bb4b7ed70171d93ba9f84f92",
+   "binarySha256": "f9d2f93aa9231228a4b05a8221bc2acea4f5e8478d29f4717f16e4d7c298accb",
+   "structureSha256": "d0ec9c4385ee90ea5c3b61f37a012bca6a00c271edd7c5085d73198e811a10f3",
+   "nodes": 19,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 6
+  },
+  "R05/room/instrument_drawers": {
+   "sha256": "da8e51f87b5e45d2fdd36439c112ed01709ee17e5d2250359b3ba3ed120d7a85",
+   "binarySha256": "91c085f493dea1af24267643beb0e64bed6b6a87d9ce83af4cba8f3e14e0de90",
+   "structureSha256": "0c3d93e65b0596067c4ac340aa01237060a3d6dd7f84ec2c970dcf624ba30af6",
+   "nodes": 28,
+   "animations": 0,
+   "anchorsByNodeName": 5,
+   "images": 11
+  },
+  "R05/room/instrument_worktop": {
+   "sha256": "e7fd489e1b99846416c9934de5fdc2d01e8d8c496f8a3252d4d86e69c76bb029",
+   "binarySha256": "64dae09850a7deadbc41c318d109fbf9fa823cfa1688401a77c7222a57e10783",
+   "structureSha256": "bd6434734c1da473929ead7e9d498e6825a28563769157893f4fdd5e5b85b2da",
+   "nodes": 10,
+   "animations": 0,
+   "anchorsByNodeName": 7,
+   "images": 5
+  },
+  "R05/room/pipette_stand": {
+   "sha256": "559fecf79ca6f29b11304cfd58e3f5ac4ce4e6eec0c4084759c78e8a1211b13d",
+   "binarySha256": "7f4c5b1ee0a29c7ec5051a56536bcf9d2b0fe1eecbee1b914f1c40f52ce0adc4",
+   "structureSha256": "0c292816cef5696303685786ee638a4e87eeff5259a608c0956d47f4c261bf88",
+   "nodes": 22,
+   "animations": 0,
+   "anchorsByNodeName": 5,
+   "images": 20
+  },
+  "R05/room/room_back": {
+   "sha256": "d1c6a95bf77dc3baf982870a9d01d601a9856debcbef82cfd6ec2c6c5f1e7a5d",
+   "binarySha256": "7aefae8bfa59e3512e493d733754a37f3ad8a7abfcfea0f187350f637806ae65",
+   "structureSha256": "0fb5d34802aea82a6d45397817e9f358da94b487b3c6ab9684045f1531abf4cd",
+   "nodes": 6,
+   "animations": 0,
+   "anchorsByNodeName": 2,
+   "images": 6
+  },
+  "R05/room/room_front": {
+   "sha256": "a3be15d3b092578890bdf3a776be133b1116cb061872e0bfadb6db910e13e785",
+   "binarySha256": "7aefae8bfa59e3512e493d733754a37f3ad8a7abfcfea0f187350f637806ae65",
+   "structureSha256": "13f9a677378f6607f04254254abf5345d278e987206115559517523a30ae4602",
+   "nodes": 6,
+   "animations": 0,
+   "anchorsByNodeName": 2,
+   "images": 6
+  },
+  "R05/room/room_left": {
+   "sha256": "0700eabe379cf76cd689ae956838422ae8f5de4ee75c6acb9544d498f0865897",
+   "binarySha256": "4685f82825211eb38e245d96408616778bdec884afa0ca3b17888f406f152c5b",
+   "structureSha256": "8a006c4e609d21efb764415ad4c7340b5827c76807c5c4e426c101cfff8276bb",
+   "nodes": 9,
+   "animations": 0,
+   "anchorsByNodeName": 2,
+   "images": 6
+  },
+  "R05/room/room_right": {
+   "sha256": "e3ea8dddfcc80abc83b434618b15bde1e11214a1a4da762864a1d9eedd6b8692",
+   "binarySha256": "66c703087fc8b113f219012ed25fc154c5a92211b538e2d775ba60ca05d53324",
+   "structureSha256": "cdaca20ace14721cc13f1a84a2f47b7d59c39351cd98fee8666be18aab8bf1db",
+   "nodes": 9,
+   "animations": 0,
+   "anchorsByNodeName": 2,
+   "images": 6
+  },
+  "R05/room/service_raceway": {
+   "sha256": "8a5d8dcfd9b1170390f71969c5c97a98983b38419906470a6fb58214f319e7bc",
+   "binarySha256": "20c9c4172104fa14fbe84e3ea17460d1c092c2363e5b3e079460cb4c7082c2be",
+   "structureSha256": "ccc1d9f1b2abd6356d2f4fee9c9ca9c9eecee179221573c6dd10fce29ac75ca7",
+   "nodes": 21,
+   "animations": 0,
+   "anchorsByNodeName": 2,
+   "images": 9
+  },
+  "R05/room/shelf": {
+   "sha256": "ac81087bf98d58742dc378d53778ce2419f30d516ac8d411fe951989ad079b5e",
+   "binarySha256": "fa3209200411d3bf007260287d95ac60e8205bfc1bfac9b4730f6ed05b235d01",
+   "structureSha256": "6db2a98c3890fad65a9129b1acca930c0d72cfe1b76e3a9caedf763b3c6db944",
+   "nodes": 9,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 3
+  },
+  "R05/room/shelf_bottle_0": {
+   "sha256": "3103686ad9b73ac2380e7ba417588f2a180b1de6f06a8f6e5b8a51b181139b70",
+   "binarySha256": "c63bf18154038d52d24c227d116a02bdacb6fc1c350b6516f65d00a9ce81dd6e",
+   "structureSha256": "f2728474a37dfbb7ab0545d694dd1bab3c505749ce2639cc073285194f70e467",
+   "nodes": 26,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 6
+  },
+  "R05/room/shelf_bottle_1": {
+   "sha256": "fd077e619d92488e32ebac558e59dbe8178a6488330262380bb204f403d56917",
+   "binarySha256": "c63bf18154038d52d24c227d116a02bdacb6fc1c350b6516f65d00a9ce81dd6e",
+   "structureSha256": "234fdea5fd14ab1e1251e2f899ba59f5688c235c0082f640bf2e5cb0d9833350",
+   "nodes": 26,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 6
+  },
+  "R05/room/shelf_bottle_2": {
+   "sha256": "a0d9a3106b2ce2b9701dd5bf5a2a82c8268423cb70e50b4fe561a8ad735e38a7",
+   "binarySha256": "6097f9761fb47b7882d7c5109aae30bccf33f0f25139d9113bb815ea0da971fd",
+   "structureSha256": "420ab8ecb718f369824ba01ba32d72d28271be5cd154870477a1cce7cb48fa4e",
+   "nodes": 26,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 9
+  },
+  "R05/room/shelf_bottle_3": {
+   "sha256": "d0329063ab8ceb377fe0e4eda908467a0bec880043cde80fa7743ce67596953f",
+   "binarySha256": "d7dda669f1b8ac52d4994800cc45b58a0a824b89341dd5fa91fa276ee679a765",
+   "structureSha256": "23208964c7edde53f07e8ea839f36869d65dcbfca9f068beed13076a869bb4ba",
+   "nodes": 26,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 9
+  },
+  "R05/room/shelf_bottle_4": {
+   "sha256": "7bfe0bdcc6ba29c288b5620d2ba9dad8f63b2d0b0b88e177274dd27add281ebb",
+   "binarySha256": "74aec4a4f25364f60bfa607c9bcf4da984909b458a8005fbcca6787b994aaffa",
+   "structureSha256": "91638ae9ca32abd9ea93ed13c71914277e3ac68e6d0e66d0624ba8f4f7bf4cef",
+   "nodes": 26,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 6
+  },
+  "R05/room/shelf_bottle_5": {
+   "sha256": "8efa5637babcf13a9906f478b550a1eb165d462c40ed47ee273d9b59f38d556f",
+   "binarySha256": "91893a43906dae774f8a3d3e1646215dc64466599cffac5b3de1936fdebe60af",
+   "structureSha256": "dec336aa14101371aa776e55ea6e7aa50c2f4e114f4559a239ea8ab5ff64e702",
+   "nodes": 26,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 9
+  },
+  "R05/room/sink_basin": {
+   "sha256": "8fc3238a24af9743c4bafd621378c4d7bcf37dc1492b6776d4edaaf9fed9c87c",
+   "binarySha256": "68670725db1c3981d93cfc70e4253e90a7f704248b2c7f390840a914f508044c",
+   "structureSha256": "9f971bf40f9b0e6e45d2dcf479c29b36e9ccd6fa1dac1175f51403797bce931f",
+   "nodes": 24,
+   "animations": 0,
+   "anchorsByNodeName": 4,
+   "images": 11
+  },
+  "R05/room/sink_cabinet": {
+   "sha256": "831702a0d3c70fcf68968d7c8efe7b97e246439adca7f1a709f4d21906483e44",
+   "binarySha256": "4dfc325fc49f160ae6bd9f0e4e4a1ce02918abc2d9725adc9f063f5c40bda2b3",
+   "structureSha256": "a22bba3493ea817964f8be6544fa0846d5421fb95c60f0318c7546b1afb739ed",
+   "nodes": 19,
+   "animations": 0,
+   "anchorsByNodeName": 4,
+   "images": 11
+  },
+  "R05/room/stool": {
+   "sha256": "cd9b4a4023581c474afa28a43c536d20a4bd29d0d1e0e5f5a7a68d0b52eb7b84",
+   "binarySha256": "4208b141536b52c36a79c5c7d4ebb6a881d34b7d2c8e040f154a5a7fd5558a98",
+   "structureSha256": "a5f116bcee0c6f9a1f0d1338e9c757d324c2f88d21a483c665962f3e99fe97a1",
+   "nodes": 28,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 12
+  },
+  "R05/room/stop_pendant": {
+   "sha256": "a163a32bf3bc401a8feac37b48d8f0f76be3aed4762b5fe674632fbb30f730df",
+   "binarySha256": "46a3546498bb166af08ff499048ecdb242ea87a7c0a52bf907bd89615a6444fb",
+   "structureSha256": "70ee32c3db56bc3f98874cab6edbe731d9795b9c0c0b9a557bcc49ed2dfbbab7",
+   "nodes": 11,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 10
+  },
+  "R05/room/tall_cabinet": {
+   "sha256": "b56b8f0aac2bf630c1fb3a3c269ac3593e79703adb4c23a2953d5131d8fe8022",
+   "binarySha256": "6da2059ce7da712144a5e1b9b53d8acf82d1b84a239c8db2937dc5edcb8334a4",
+   "structureSha256": "2d02b60c06734d3f54796ac54d761cbff074ddec47987f3cf56da85de67f0407",
+   "nodes": 20,
+   "animations": 0,
+   "anchorsByNodeName": 4,
+   "images": 9
+  },
+  "R05/room/upper_cabinet": {
+   "sha256": "b125fdc8dcc58f4a79ef713c381940619e774a0bb4647990ae2a8b676165349e",
+   "binarySha256": "07d3651e0201859518b4402a07d903e0ec3232fd7a8df29cfc678f3c660957be",
+   "structureSha256": "2a64fdbf8f250a3ef0619b6b4fb74783884cf71df1c184a3b49e2c80bd69cb71",
+   "nodes": 13,
+   "animations": 0,
+   "anchorsByNodeName": 2,
+   "images": 6
+  },
+  "R05/room/wash_backsplash": {
+   "sha256": "690be4b26769a33c3dfd7d59f18b8bcf24e0d5ccaa3b7ffee0afcfb9381a8cbd",
+   "binarySha256": "05074ec2e0cf18fc4657be506ea044f7cbfb61e8fabe86c9bf45599f889cbbb6",
+   "structureSha256": "4420ae89b419d344ce6ac00cb4c28537c58ebf4189adc881485a763dab4b8e54",
+   "nodes": 33,
+   "animations": 0,
+   "anchorsByNodeName": 2,
+   "images": 6
+  },
+  "R05/room/wash_bench_frame": {
+   "sha256": "ff5620825c5896678785749cdb84491c0fd635fcd34bc2c38d66a891e89c93fb",
+   "binarySha256": "804d1c06e653c902ffbddfe2b2a828bece2fe3ebea5b35e99387c09b821daba2",
+   "structureSha256": "c4c06f91f365deb5f34a603ab749d5ae984597fee259568de8e0d8b900991fde",
+   "nodes": 19,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 6
+  },
+  "R05/room/wash_bottle": {
+   "sha256": "363bb7b56fcb6d9f1b0d44b92f32dd1e15b2c3a3260febd782578aaf00288073",
+   "binarySha256": "f5f932a3f1cf397830cd57fd0fced32f938466ad33008c7c539f08be4a4f76cd",
+   "structureSha256": "f257bf66e70a58ca6e3f4927c659a80b1e54660a5526c0a937096060aac91d62",
+   "nodes": 8,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 6
+  },
+  "R05/room/wash_drawers": {
+   "sha256": "6efb30c1817acc2de831c17e48b08d7b8ef50146ed8f8003c027ab2d932d9d1d",
+   "binarySha256": "91c085f493dea1af24267643beb0e64bed6b6a87d9ce83af4cba8f3e14e0de90",
+   "structureSha256": "b5bf4c7796bde9a6e22931b1cce522dbed2208289870e8655790f7117bd70889",
+   "nodes": 28,
+   "animations": 0,
+   "anchorsByNodeName": 5,
+   "images": 11
+  },
+  "R05/room/wash_worktop": {
+   "sha256": "04af173d5c135301e4432c3c930fb07c4d846373d2c588b79e9604e62255443f",
+   "binarySha256": "f6a303e61d7610f479f4c81e19ead2a314de37efa2526098272aa9873cdcf7fe",
+   "structureSha256": "1226a07b7195fd934481e39dfdb3b237614233769b2e9ef4e5269a04e525a69e",
+   "nodes": 6,
+   "animations": 0,
+   "anchorsByNodeName": 3,
+   "images": 5
+  },
+  "R05/device/flex": {
+   "sha256": "fc04b0a072260660b8c856003f09232425d5649132cbe38c64740a28f7d3631e",
+   "binarySha256": "5c6693c0b2bae59bbdf662368ebea10df392c1a39e0e95ee8479ac4ca8bb5adb",
+   "structureSha256": "4290e6cfd3e489643ec1988b558abacab43818ad763d6f071f211e21729f77fc",
+   "nodes": 1962,
+   "animations": 1,
+   "anchorsByNodeName": 1505,
+   "images": 52
+  }
+ },
+ "patchInputSHA256": {
+  "geometry/fix.py": "e2178764c1101e4766bff20813d09876140bc48ba58be73a284ec27bb64546b6",
+  "geometry/fix_plan.json": "c4872c2de5a131998abcda70f976e23405af692cf091f32cbfaf3a943a0dcac3",
+  "materials/bake.py": "dc928d7a208f41a4b32df4a78dcf99487e2e608aa30219eadfee9fd60a3a2d3a",
+  "materials/bake_cavities.py": "d33fa706c3bf3a6432a356b52059107753db7a6ddb298d5acdd482f42865163d",
+  "materials/blender_profile.py": "4a40ef6ac145062df646d6ad023a00f4e3d8e42756d659d8ec765f3bdd75ec89",
+  "materials/board.py": "8c031429273448654be03b5a8820f531b30a83f7457a5a0ccde659d2d402a32e",
+  "materials/cavity.py": "d63d420c0d2a09d3da9ae14fea1ec34243f86342682cb23a2105c16e279b6826",
+  "materials/cavity_bake.json": "b55c7bc03e7dfa69c8cb6180736e9224893e9e1395bd8d57c2468efe5a5f2b9d",
+  "materials/cavity_visibility.npz": "a800cc6f27f172268ea8e79a249636fe8bd17a4be2bc1ff0ed0c3d8cb3dc7804",
+  "materials/surface.py": "7e140dcf73d8ffd6773374c24ae21df7ae764f55ad57000f1d4e6f669c318950",
+  "materials/verify.py": "16f4e16e0b2c03a23c5ce577bf05c425b757bbd9f82a28d954bbb98b9c804d0c",
+  "materials/maps/aluminum_brushed_orm.png": "ef636d2ca72af2ea10365e9b200e3b7a6797aa1e3fe4dd93dca358ba0ff567d2",
+  "materials/maps/bench_resin_normal.png": "2e7ea66dbec2985ffef364cac4f5af2f50aab689f69b53d4201e34e37e74960f",
+  "materials/maps/bench_resin_orm.png": "1079814cccd8166679c9c20da267652353b9ab975f4fbbc7a31063e9c8f108a8",
+  "materials/maps/coat_graphite_normal.png": "647d5a7fee5b788f10f0b454f4cfd507ac2fe3ce72a43421e84f3bbc629bdacd",
+  "materials/maps/coat_graphite_orm.png": "3cf00869a2ab7bd83ad462e44f42447ae5505ff4909df28e0db1310446db3d8e",
+  "materials/maps/coat_light_orm.png": "e2bbce311acd92a9aa9dcccfee29176a54bea809de4bc4dc75888a09a91d7e9d",
+  "materials/maps/deck_machined_normal.png": "61b6172cc0c0e2b46325d83db34651ebc485c1ac2618183a8df190444309b39e",
+  "materials/maps/deck_machined_orm.png": "68e363968f4eb696e0a1a9946e64b644a842cd257ed2131794367aeea2adc72a",
+  "materials/maps/manifest.json": "2440dd11a262aad1dc9f2e2adbce3236fbab9f3bf9791fef07ee029ce8be271e",
+  "materials/maps/tip_pp_orm.png": "41125a14638fa03a38fcf8b115825467dc98a93cadb1262d578db2e174b5bbee"
+ },
+ "fragmentSHA256": "a007312ee3788ccf678676fa406f62ec2fae3f2532e7252970e4acd292c42d5f"
+}

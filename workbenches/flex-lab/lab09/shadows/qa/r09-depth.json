@@ -1,0 +1,304 @@
+{
+  "chromium": "158.0.8127.0",
+  "backend": "SwiftShader WebGL2, PCF",
+  "sampleGrid": [
+    192,
+    192
+  ],
+  "stationaryTwoRedraws": {
+    "window": 0,
+    "rail": 0
+  },
+  "receiverAudit": {
+    "tipBatches": 1,
+    "receivingTipBatches": 1,
+    "atlasInside": 0,
+    "atlasOutside": 98
+  },
+  "captures": {
+    "empty": {
+      "label": "empty",
+      "light": "rail",
+      "passes": {
+        "window": 0,
+        "rail": 0
+      },
+      "size": 192,
+      "calls": 544
+    },
+    "A2": {
+      "label": "A2",
+      "light": "rail",
+      "passes": {
+        "window": 1,
+        "rail": 1
+      },
+      "size": 192,
+      "calls": 2077
+    },
+    "A2-removed": {
+      "label": "A2-removed",
+      "light": "rail",
+      "passes": {
+        "window": 2,
+        "rail": 2
+      },
+      "size": 192,
+      "calls": 1732
+    },
+    "B2": {
+      "label": "B2",
+      "light": "rail",
+      "passes": {
+        "window": 3,
+        "rail": 3
+      },
+      "size": 192,
+      "calls": 2077
+    },
+    "B2-removed": {
+      "label": "B2-removed",
+      "light": "rail",
+      "passes": {
+        "window": 4,
+        "rail": 4
+      },
+      "size": 192,
+      "calls": 1732
+    },
+    "flex-0": {
+      "label": "flex-0",
+      "light": "rail",
+      "passes": {
+        "window": 4,
+        "rail": 4
+      },
+      "size": 192,
+      "calls": 544
+    },
+    "flex-115": {
+      "label": "flex-115",
+      "light": "rail",
+      "passes": {
+        "window": 4,
+        "rail": 4
+      },
+      "size": 192,
+      "calls": 544
+    },
+    "flex-230": {
+      "label": "flex-230",
+      "light": "rail",
+      "passes": {
+        "window": 4,
+        "rail": 4
+      },
+      "size": 192,
+      "calls": 544
+    },
+    "flex-345": {
+      "label": "flex-345",
+      "light": "rail",
+      "passes": {
+        "window": 4,
+        "rail": 4
+      },
+      "size": 192,
+      "calls": 544
+    },
+    "flex-475": {
+      "label": "flex-475",
+      "light": "rail",
+      "passes": {
+        "window": 4,
+        "rail": 4
+      },
+      "size": 192,
+      "calls": 544
+    },
+    "room-0": {
+      "label": "room-0",
+      "light": "window",
+      "passes": {
+        "window": 5,
+        "rail": 4
+      },
+      "size": 192,
+      "calls": 1286
+    },
+    "room-115": {
+      "label": "room-115",
+      "light": "window",
+      "passes": {
+        "window": 6,
+        "rail": 4
+      },
+      "size": 192,
+      "calls": 1286
+    },
+    "room-230": {
+      "label": "room-230",
+      "light": "window",
+      "passes": {
+        "window": 7,
+        "rail": 4
+      },
+      "size": 192,
+      "calls": 1290
+    },
+    "room-345": {
+      "label": "room-345",
+      "light": "window",
+      "passes": {
+        "window": 8,
+        "rail": 4
+      },
+      "size": 192,
+      "calls": 1291
+    },
+    "room-475": {
+      "label": "room-475",
+      "light": "window",
+      "passes": {
+        "window": 9,
+        "rail": 4
+      },
+      "size": 192,
+      "calls": 1291
+    },
+    "stacker-0": {
+      "label": "stacker-0",
+      "light": "window",
+      "passes": {
+        "window": 10,
+        "rail": 5
+      },
+      "size": 192,
+      "calls": 1737
+    },
+    "stacker-0.25": {
+      "label": "stacker-0.25",
+      "light": "window",
+      "passes": {
+        "window": 11,
+        "rail": 6
+      },
+      "size": 192,
+      "calls": 1737
+    },
+    "stacker-0.5": {
+      "label": "stacker-0.5",
+      "light": "window",
+      "passes": {
+        "window": 12,
+        "rail": 7
+      },
+      "size": 192,
+      "calls": 1737
+    },
+    "stacker-0.75": {
+      "label": "stacker-0.75",
+      "light": "window",
+      "passes": {
+        "window": 13,
+        "rail": 8
+      },
+      "size": 192,
+      "calls": 1737
+    },
+    "stacker-1.01": {
+      "label": "stacker-1.01",
+      "light": "window",
+      "passes": {
+        "window": 14,
+        "rail": 9
+      },
+      "size": 192,
+      "calls": 1737
+    }
+  },
+  "depthDifferences": {
+    "empty to A2": {
+      "changed": 111,
+      "changedOver8": 111,
+      "max16": 842
+    },
+    "empty to A2-removed": {
+      "changed": 0,
+      "changedOver8": 0,
+      "max16": 0
+    },
+    "A2 to B2": {
+      "changed": 223,
+      "changedOver8": 223,
+      "max16": 842
+    },
+    "empty to B2-removed": {
+      "changed": 0,
+      "changedOver8": 0,
+      "max16": 0
+    },
+    "flex-0 to flex-115": {
+      "changed": 0,
+      "changedOver8": 0,
+      "max16": 0
+    },
+    "flex-115 to flex-230": {
+      "changed": 0,
+      "changedOver8": 0,
+      "max16": 0
+    },
+    "flex-230 to flex-345": {
+      "changed": 0,
+      "changedOver8": 0,
+      "max16": 0
+    },
+    "flex-345 to flex-475": {
+      "changed": 0,
+      "changedOver8": 0,
+      "max16": 0
+    },
+    "room-0 to room-115": {
+      "changed": 989,
+      "changedOver8": 987,
+      "max16": 28890
+    },
+    "room-115 to room-230": {
+      "changed": 1007,
+      "changedOver8": 1006,
+      "max16": 31635
+    },
+    "room-230 to room-345": {
+      "changed": 969,
+      "changedOver8": 969,
+      "max16": 32246
+    },
+    "room-345 to room-475": {
+      "changed": 614,
+      "changedOver8": 613,
+      "max16": 33998
+    },
+    "stacker-0 to stacker-0.25": {
+      "changed": 7,
+      "changedOver8": 7,
+      "max16": 6224
+    },
+    "stacker-0.25 to stacker-0.5": {
+      "changed": 7,
+      "changedOver8": 7,
+      "max16": 6224
+    },
+    "stacker-0.5 to stacker-0.75": {
+      "changed": 1,
+      "changedOver8": 1,
+      "max16": 5702
+    },
+    "stacker-0.75 to stacker-1.01": {
+      "changed": 2,
+      "changedOver8": 2,
+      "max16": 5702
+    }
+  },
+  "errors": [],
+  "network": []
+}

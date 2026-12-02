@@ -2,6 +2,7 @@ export type Locale = 'zh' | 'en'
 
 export interface AppCopy {
   readonly appSubtitle: string
+  readonly immersiveLab: string
   readonly modes: Record<'inspect' | 'consumable-setup' | 'hardware-setup', string>
   readonly stats: {
     readonly entities: string
@@ -258,6 +259,7 @@ const official = (key: OfficialTermKey, locale: Locale): string => OFFICIAL_I18N
 export const APP_COPY: Record<Locale, AppCopy> = {
   en: {
     appSubtitle: 'Static Configuration Workbench',
+    immersiveLab: 'Enter Flex Lab',
     modes: {
       inspect: official('view', 'en'),
       'consumable-setup': official('labware', 'en'),
@@ -322,6 +324,7 @@ export const APP_COPY: Record<Locale, AppCopy> = {
   },
   zh: {
     appSubtitle: '静态配置工作台',
+    immersiveLab: '进入虚拟实验室',
     modes: {
       inspect: official('view', 'zh'),
       'consumable-setup': official('labware', 'zh'),

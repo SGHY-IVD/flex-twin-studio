@@ -1,0 +1,207 @@
+{
+  "robot": {
+    "idle": [
+      "#f1f5f5"
+    ],
+    "busy": [
+      "#f1f5f5",
+      "pulse"
+    ],
+    "success": [
+      "#23f153",
+      "twice"
+    ],
+    "running": [
+      "#23f153"
+    ],
+    "complete": [
+      "#23f153",
+      "pulse"
+    ],
+    "paused": [
+      "#357bff",
+      "pulse"
+    ],
+    "softwareError": [
+      "#ffd34f"
+    ],
+    "recovery": [
+      "#ffd34f",
+      "pulse"
+    ],
+    "emergency": [
+      "#ff3021",
+      "triple"
+    ],
+    "off": [
+      "#000000"
+    ]
+  },
+  "heater": {
+    "idle": [
+      "#f1f5f5"
+    ],
+    "heating": [
+      "#ff3021",
+      "pulse"
+    ],
+    "hot": [
+      "#ff3021"
+    ],
+    "error": [
+      "#ffae34"
+    ],
+    "hotError": [
+      "#ffae34",
+      "alternate",
+      "#ff382d"
+    ],
+    "off": [
+      "#000000"
+    ]
+  },
+  "cycler": {
+    "idle": [
+      "#f1f5f5"
+    ],
+    "heating": [
+      "#ff3021",
+      "pulse"
+    ],
+    "hot": [
+      "#ff3021"
+    ],
+    "cooling": [
+      "#357bff",
+      "pulse"
+    ],
+    "cold": [
+      "#357bff"
+    ],
+    "error": [
+      "#ff9734",
+      "pulse"
+    ],
+    "off": [
+      "#000000"
+    ]
+  },
+  "temperature": {
+    "idle": [
+      "#f1f5f5"
+    ],
+    "heating": [
+      "#ff3021",
+      "pulse"
+    ],
+    "hot": [
+      "#ff3021"
+    ],
+    "cooling": [
+      "#357bff",
+      "pulse"
+    ],
+    "cold": [
+      "#357bff"
+    ],
+    "off": [
+      "#000000"
+    ]
+  },
+  "reader": {
+    "idle": [
+      "#f1f5f5"
+    ],
+    "selfTest": [
+      "#f1f5f5",
+      "pulse"
+    ],
+    "plate": [
+      "#ffda46",
+      "pulse"
+    ],
+    "read450": [
+      "#357bff"
+    ],
+    "read562": [
+      "#23f153"
+    ],
+    "read600": [
+      "#ff983e"
+    ],
+    "read650": [
+      "#ff3021"
+    ],
+    "error": [
+      "#ff3021",
+      "blink"
+    ],
+    "off": [
+      "#000000"
+    ]
+  },
+  "stacker": {
+    "idle": [
+      "#f1f5f5"
+    ],
+    "busy": [
+      "#f1f5f5",
+      "pulse"
+    ],
+    "running": [
+      "#23f153"
+    ],
+    "attention": [
+      "#357bff",
+      "pulse"
+    ],
+    "error": [
+      "#ff3021",
+      "pulse"
+    ],
+    "off": [
+      "#000000"
+    ]
+  },
+  "vacuum": {
+    "idle": [
+      "#f1f5f5"
+    ],
+    "busy": [
+      "#f1f5f5",
+      "pulse"
+    ],
+    "running": [
+      "#23f153"
+    ],
+    "attention": [
+      "#357bff",
+      "pulse"
+    ],
+    "error": [
+      "#ff3021",
+      "pulse"
+    ],
+    "off": [
+      "#000000"
+    ]
+  },
+  "hepa": {
+    "idle": [
+      "#f1f5f5"
+    ],
+    "on": [
+      "#23f153"
+    ],
+    "completed": [
+      "#23f153",
+      "once"
+    ],
+    "blocked": [
+      "#357bff"
+    ],
+    "off": [
+      "#000000"
+    ]
+  }
+}

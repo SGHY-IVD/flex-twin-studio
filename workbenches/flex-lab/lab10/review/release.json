@@ -1,0 +1,35 @@
+{
+  "Flex_Lab_R10_Offline.zip": {
+    "bytes": 42437233,
+    "sha256": "00766d8fe9894694314854d611169305cad76e9838259663089898b7087c4c10"
+  },
+  "Flex_Lab_R10_Assets.zip": {
+    "bytes": 223422462,
+    "sha256": "101f259ffe257dae1bc73735dcc728e48b7b5b4ae19398fbef58543c4219d415"
+  },
+  "Flex_Lab_R10_Motion_Review.pdf": {
+    "bytes": 1959927,
+    "sha256": "902df4576f6fac3425a16d2b2f05c1208332b6e1a01640bc4eb2735a3bec5532"
+  },
+  "Flex_Lab_R09_R10_Review.zip": {
+    "bytes": 11835925,
+    "sha256": "fd863f8090b26afa55832fc8ea901684d771a6c66eafc66a4a16822cd0219c01"
+  },
+  "Flex_Lab_R10.html": {
+    "bytes": 53909566,
+    "sha256": "d89bee5377f43a81f2a04a894c97c5217c79bd63832ab67a09adfec7d7514072"
+  },
+  "Flex_Lab_R10_Stream.html": {
+    "bytes": 6145579,
+    "sha256": "68b93c6b349e473dc37d612f371167c27998070e00e844b8afcc649ab640c529"
+  },
+  "assets-r10.json": {
+    "bytes": 221715,
+    "sha256": "184fc271a76f5e426c98eb29b0318f3acc3ba3bef00c8d6f920103b034f8ee45"
+  },
+  "archiveVerification": {
+    "standaloneGLBs": 129,
+    "verifiedExtractedFromOfflineHTML": 129,
+    "studioHDRVerified": true
+  }
+}

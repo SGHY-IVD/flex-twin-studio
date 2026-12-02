@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "location": "scenes[scene].extras.fdt_module_motion",
+  "threeJS": "gltf.scene.userData.fdt_module_motion",
+  "runtime": "Track state and active playback per asset instance. A component can play one action at a time. Evaluate requires before starting, apply sets on completion. holdLast retains the final affected local transforms. If playback is cancelled restore the pre-action pose and state. Standard GLB clips also play in independent viewers.",
+  "actionDrivers": {
+    "rule": "Exactly one of clip, transfer, or stateOnly=true. Each can declare requires, sets and targets.",
+    "clip": "Standard native glTF animation. Playback once, held absolute end transforms or return to previous pose.",
+    "transfer": "Instance-local external robot handoff. Resolve sourceAnchor, destinationAnchor, pickupAnchor and payloadAnchor, preserve actual loaded children, and update the object hierarchy only when the transfer succeeds.",
+    "stateOnly": "No geometry moves. Apply semantic state; optional visibility maps affect the specified existing nodes.",
+    "kind": [
+      "powered",
+      "manual",
+      "passive",
+      "external"
+    ]
+  },
+  "example": {
+    "schemaVersion": 1,
+    "initialState": {
+      "latch": "closed"
+    },
+    "actions": [
+      {
+        "id": "hs-latch-open",
+        "label": "打开夹轨",
+        "kind": "powered",
+        "clip": "R10_HS_Latch_Open",
+        "playback": "once",
+        "holdLast": true,
+        "requires": {
+          "latch": "closed"
+        },
+        "sets": {
+          "latch": "open"
+        },
+        "targets": [
+          "LATCH_INBOARD_JAW",
+          "LATCH_OUTBOARD_JAW"
+        ]
+      },
+      {
+        "id": "hs-latch-close",
+        "label": "闭合夹轨",
+        "kind": "powered",
+        "clip": "R10_HS_Latch_Close",
+        "playback": "once",
+        "holdLast": true,
+        "requires": {
+          "latch": "open"
+        },
+        "sets": {
+          "latch": "closed"
+        },
+        "targets": [
+          "LATCH_INBOARD_JAW",
+          "LATCH_OUTBOARD_JAW"
+        ]
+      },
+      {
+        "id": "hs-orbit",
+        "label": "演示轨道振荡",
+        "kind": "powered",
+        "clip": "R10_HS_Orbit",
+        "playback": "once",
+        "holdLast": false,
+        "requires": {
+          "latch": "closed"
+        },
+        "sets": {},
+        "targets": [
+          "SHAKER_PLATFORM"
+        ]
+      }
+    ],
+    "mechanisms": [
+      {
+        "id": "shaker-platform",
+        "kind": "powered",
+        "carrier": "SHAKER_PLATFORM",
+        "diameterMm": 2,
+        "topViewDirection": "clockwise"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "flex-lab-workbench",
+  "version": "0.8.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "python ui/build.py"
+  },
+  "dependencies": {
+    "esbuild": "0.25.12",
+    "three": "0.187.0"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "sourceCatalogCount": 129,
+  "assets": [
+    {
+      "id": "R03/hepa/flex_hepa_uv_module",
+      "actions": [
+        "hepa-power-off",
+        "hepa-power-on",
+        "hepa-cover-remove",
+        "hepa-cover-install",
+        "hepa-h14-remove",
+        "hepa-h14-install",
+        "hepa-prefilter-remove",
+        "hepa-prefilter-install",
+        "hepa-front-bulb-remove",
+        "hepa-front-bulb-install",
+        "hepa-rear-bulb-remove",
+        "hepa-rear-bulb-install"
+      ],
+      "legacyClipCount": 3,
+      "clips": [
+        "HEPA_cover_service",
+        "H14_filter_service",
+        "Prefilter_service",
+        "R10_HEPA_Install_cover",
+        "R10_HEPA_Install_h14",
+        "R10_HEPA_Install_prefilter"
+      ],
+      "reachableStates": 21,
+      "metrics": {}
+    },
+    {
+      "id": "R03/modules/absorbance_reader_v1",
+      "actions": [
+        "reader-open-lid",
+        "reader-close-lid"
+      ],
+      "legacyClipCount": 0,
+      "clips": [],
+      "reachableStates": 2,
+      "metrics": {}
+    },
+    {
+      "id": "R03/modules/flex_heater_shaker_module_v1_left",
+      "actions": [
+        "hs-latch-open",
+        "hs-latch-close",
+        "hs-orbit"
+      ],
+      "legacyClipCount": 0,
+      "clips": [
+        "R10_HS_Latch_Open",
+        "R10_HS_Latch_Close",
+        "R10_HS_Orbit"
+      ],
+      "reachableStates": 2,
+      "metrics": {
+        "orbitDiameterMm": 2,
+        "clockwise": true,
+        "durationS": 1.8,
+        "steadyRpm": 200,
+        "jawStrokeMm": 3
+      }
+    },
+    {
+      "id": "R03/modules/flex_heater_shaker_module_v1_right",
+      "actions": [
+        "hs-latch-open",
+        "hs-latch-close",
+        "hs-orbit"
+      ],
+      "legacyClipCount": 0,
+      "clips": [
+        "R10_HS_Latch_Open",
+        "R10_HS_Latch_Close",
+        "R10_HS_Orbit"
+      ],
+      "reachableStates": 2,
+      "metrics": {
+        "orbitDiameterMm": 2,
+        "clockwise": true,
+        "durationS": 1.8,
+        "steadyRpm": 200,
+        "jawStrokeMm": 3
+      }
+    },
+    {
+      "id": "R03/modules/flex_magnetic_block_v1",
+      "actions": [
+        "mag-bed-load",
+        "mag-bed-release"
+      ],
+      "legacyClipCount": 1,
+      "clips": [
+        "Spring_bed_passive_load",
+        "R10_Mag_Bed_Release"
+      ],
+      "reachableStates": 2,
+      "metrics": {
+        "passiveStrokeMm": 0.5
+      }
+    },
+    {
+      "id": "R03/modules/flex_thermocycler_module_v2",
+      "actions": [
+        "tc-lid-open",
+        "tc-lid-close",
+        "tc-plate-lift"
+      ],
+      "legacyClipCount": 0,
+      "clips": [
+        "R10_TC_Lid_Open",
+        "R10_TC_Lid_Close",
+        "R10_TC_Plate_Lift"
+      ],
+      "reachableStates": 2,
+      "metrics": {
+        "lidOpenAngleXDeg": -90,
+        "sealRetractionMm": 1.4,
+        "fingerLiftMm": 3.5
+      }
+    },
+    {
+      "id": "R03/modules/temperature_module_v2_left",
+      "actions": [
+        "temp-control-heat",
+        "temp-control-cool",
+        "temp-control-off"
+      ],
+      "legacyClipCount": 0,
+      "clips": [],
+      "reachableStates": 3,
+      "metrics": {}
+    },
+    {
+      "id": "R03/modules/temperature_module_v2_right",
+      "actions": [
+        "temp-control-heat",
+        "temp-control-cool",
+        "temp-control-off"
+      ],
+      "legacyClipCount": 0,
+      "clips": [],
+      "reachableStates": 3,
+      "metrics": {}
+    },
+    {
+      "id": "R03/stacker/flex_stacker_gen1",
+      "actions": [
+        "stacker-open-door",
+        "stacker-close-door",
+        "stacker-shuttle-cycle"
+      ],
+      "legacyClipCount": 2,
+      "clips": [
+        "Shuttle_transfer",
+        "Hopper_door",
+        "R10_Stacker_Close_Hopper_Door"
+      ],
+      "reachableStates": 2,
+      "metrics": {}
+    },
+    {
+      "id": "R03/vacuum/QC/vacuum_module_v1",
+      "actions": [
+        "vacuum-start-pump",
+        "vacuum-stop-pump",
+        "vacuum-vent",
+        "vacuum-close-vent",
+        "vacuum-seat-collar",
+        "vacuum-dock-collar"
+      ],
+      "legacyClipCount": 0,
+      "clips": [],
+      "reachableStates": 4,
+      "metrics": {}
+    },
+    {
+      "id": "R03/vacuum/v10.1.0/vacuum_module_v1",
+      "actions": [
+        "vacuum-start-pump",
+        "vacuum-stop-pump",
+        "vacuum-vent",
+        "vacuum-close-vent",
+        "vacuum-seat-collar",
+        "vacuum-dock-collar"
+      ],
+      "legacyClipCount": 0,
+      "clips": [],
+      "reachableStates": 4,
+      "metrics": {}
+    }
+  ],
+  "actionBindings": 46,
+  "moduleAssets": 11,
+  "untouchedCatalogEntries": 118
+}

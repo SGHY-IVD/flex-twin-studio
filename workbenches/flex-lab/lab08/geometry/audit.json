@@ -1,0 +1,73 @@
+{
+  "revision": "R08",
+  "fixPlanSha256": "c4872c2de5a131998abcda70f976e23405af692cf091f32cbfaf3a943a0dcac3",
+  "integrity": {
+    "nodes": 19549,
+    "anchorNamedNodes": 13280,
+    "animationClips": 10,
+    "liveMeshPrimitives": 2796,
+    "checkedGlbs": 129
+  },
+  "editedAssetsIncludingRoom": 41,
+  "skippedEngineeringSurfaceNodes": 13,
+  "catalogueBefore": {
+    "triangles": 4186275,
+    "sameWindingDuplicateTrianglePairs": 528,
+    "horizontalPairGroups": {
+      "contact": 1614,
+      "up": 147,
+      "near": 26
+    }
+  },
+  "catalogueAfter": {
+    "triangles": 4191509,
+    "sameWindingDuplicateTrianglePairs": 0,
+    "horizontalPairGroups": {
+      "contact": 1613,
+      "near": 16
+    }
+  },
+  "parentChildMountsAfter": {
+    "placements": 920,
+    "pairGroups": {
+      "contact": 956
+    }
+  },
+  "rootFixtureMountsAfter": {
+    "placements": 186,
+    "pairGroups": {
+      "contact": 237,
+      "coincident": 4
+    }
+  },
+  "obliqueNonUpwardSampleBefore": {
+    "files": 8,
+    "triangles": 124085,
+    "pairGroups": {
+      "coincident": 25,
+      "near": 3
+    }
+  },
+  "obliqueNonUpwardSampleAfter": {
+    "files": 8,
+    "triangles": 124509,
+    "pairGroups": {
+      "coincident": 2,
+      "near": 3
+    }
+  },
+  "methods": [
+    "All 128 independent catalogue assets plus the installed room. Statistics across files also count duplicated asset instances inside combined GLBs.",
+    "Exact test includes all orientations. Corner coordinates are quantized to 0.0001 mm and orientation is tested. Zero-area faces are ignored.",
+    "Horizontal broad phase covers upward-facing triangles and opposing horizontal contact pairs with each triangle height range <= 0.00025 mm, triangle intersection area >= 0.006 mm2, pair distance <= 0.025 mm. A pair is considered coincident below 0.0003 mm. Aggregate rows are reported above 0.04 mm2. Dy is distance along glTF Y (physical vertical).",
+    "Supplementary non-upward test on eight door, chassis, service-window and tower assets in their authored pose. Candidate normals must agree within 0.05 degree and projected pair overlap must be at least 0.006 mm2, with both triangles within 0.025 mm of one another’s plane. Mirrored relevant geometry is patched inside the robot and room composites too.",
+    "Cross-asset pair audit covers 920 registered child placements including every registered individual tip well. Root-fixture tests cover 186 legal positions on the cleared chassis with visible deck tiles and replacement-panel rules applied. Column steps and device-to-glTF frame use existing assembly recipes.",
+    "Cuts subtract projected overlap from the subordinate triangle and re-triangulate the fixed continuous surface. The glTF attributes interpolate at barycentric coordinates. Semantic work-zone mesh data remains accessible in node.extras.fdt_overlay_mesh."
+  ],
+  "residuals": [
+    "There are 16 non-coincident upward near-plane pairs. They are separated by 0.010–0.020 mm and belong to fixed HEPA tab/rim seats, sensor window rims, reader status light recess and vacuum seal seats. The two ~0.0005 mm resin-adapter engraving conflicts were cut.",
+    "Four top-fixture same-facing pairs are the concealed ends of HEPA guide pins. At local z = -3 mm, each chamfer cap is covered by matching opaque guide shank cross-section; uncovered projected area < 0.000001 mm2 for each. These physical registration surfaces remain intact.",
+    "Two non-upward coincident pairs are the back faces of independent left/right carriage mounts. Each points towards the chassis interior. Perpendicular projected coverage by the opaque carriage in the authored pose is complete, with 0 mm2 unblocked of 8820.00065 mm2 on each side. Three non-upward near-plane groups remain on door glazing trim and the body mesh.",
+    "Scans describe the authored pose and registered single-step mount recipes. Arbitrary multi-body animation sweeps, camera clipping, texture shimmer, transparency sorting, near-coplanar oblique faces outside the eight-asset sample, and features below the stated thresholds require separate checks."
+  ]
+}

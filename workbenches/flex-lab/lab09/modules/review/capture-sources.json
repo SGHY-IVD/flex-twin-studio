@@ -1,0 +1,307 @@
+{
+  "method": "Official source crop in left column. Released GLB geometry, matched R08/R09 cameras in the two right columns. Both use the same neutral studio lighting. Manufacturer optics and lighting are unspecified. Camera poses are approximate relative to the original product illustrations.",
+  "sourceImages": {
+    "real_heater": {
+      "image": "https://insights.opentrons.com/hubfs/HeaterShaker-6-22--03.jpg",
+      "sha256": "3b1e3f9534b4b3d7783f25912fd19dbbc96f0abb1506a622f6dce6cbbdfffbed"
+    },
+    "deep": {
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/237/images/594/DEEPWELL_ADAPTOR__36977.1729268545.1280.1280.png?c=1",
+      "sha256": "2548330dc86e3fce6980ef938395b893f60dbbb11de2e29140f913198bff15df"
+    },
+    "hepa_top": {
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/368/images/838/HEPAUV__99528.1729268552.1280.1280.png?c=1",
+      "sha256": "681529501f3914b442bed5f5d48df3072b40cb29fe591e6e189feb114bc81ac0"
+    },
+    "reader": {
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/383/images/898/PLATEREADER-1__76525.1730225067.1280.1280.png?c=1",
+      "sha256": "91c9c8fe28e24bafda27b868eb338df2d61ee70c542823e28541be2df520892c"
+    },
+    "stacker": {
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/402/images/921/DVT_Plate_Stacker_Module__98089.1737653068.1280.1280__34937.1738872851.1280.1280.png?c=1",
+      "sha256": "4c32ba0a93d09c2e5f8c660baff811acf1dc43461590e53360ae2092b1613443"
+    },
+    "vac_exploded": {
+      "image": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/447/images/995/Pump_For_Web.1151__90648.1786546468.1280.1280.png?c=1",
+      "sha256": "f6b41cace2f205c1a4f0bfe34e135a45af9d12025af13a85329147c0aa9a5dbb"
+    }
+  },
+  "assets": {
+    "R03/modules/flex_heater_shaker_module_v1_left": {
+      "R08": {
+        "glbSha256": "8b7635f512327f7dcd7dee194448b4918caf820da473881f6614de59a62882ee",
+        "imageSha256": "6a67f35ee58d3c832b61abbac766996031855359bf436d4006e065e3eca4f3da",
+        "viewIndex": 0,
+        "frame": {
+          "eye": [
+            0.35294217117229976,
+            0.2972254570888914,
+            0.4891257904200851
+          ],
+          "at": [
+            0.017900005914270878,
+            -0.010225000442005694,
+            -0.0430000014603138
+          ],
+          "half": 0.10070025141469807,
+          "far": 1.4582394236446183
+        },
+        "environmentSha256": null,
+        "browser": null,
+        "rendererSettingsSha256": null
+      },
+      "R09": {
+        "glbSha256": "07525a918f633b0afc75db7f4401e8316ced2cf56e32491237840ab2f1683d38",
+        "imageSha256": "e9a9c7296f183c240de0ba446670196f6ec187d917c9ce09c0d7ab578e04ecc4",
+        "viewIndex": 0,
+        "frame": {
+          "eye": [
+            0.35294217117229976,
+            0.2972254570888914,
+            0.4891257904200851
+          ],
+          "at": [
+            0.017900005914270878,
+            -0.010225000442005694,
+            -0.0430000014603138
+          ],
+          "half": 0.10070025141469807,
+          "far": 1.4582394236446183
+        },
+        "environmentSha256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+        "browser": "158.0.8127.0",
+        "rendererSettingsSha256": "b966eb4c6769f7a1c030901db15f8d0cfad74aa25486e2f4a4bdb748d1acf8a4"
+      }
+    },
+    "R04/shaker/opentrons_96_deep_well_adapter": {
+      "R08": {
+        "glbSha256": "24ad1e4f20ed337cbf24c938b44ec2ede8106d29c93fa87c3fe3f4652293792d",
+        "imageSha256": "c4f84cfc3e00d6847ead20aaac67fcf22802d080c0947901314e0017a09a3614",
+        "viewIndex": 1,
+        "frame": {
+          "eye": [
+            -0.0940638487246542,
+            0.18661482451600878,
+            -0.2791837612471542
+          ],
+          "at": [
+            0.057100001722574234,
+            0.008775000460445881,
+            -0.03909999877214432
+          ],
+          "half": 0.05071212286604485,
+          "far": 0.6975830225701091
+        },
+        "environmentSha256": null,
+        "browser": null,
+        "rendererSettingsSha256": null
+      },
+      "R09": {
+        "glbSha256": "9f003afce65f45ee0821a9db5f2be864f6de3e9c62c341070047900678f625c3",
+        "imageSha256": "2c510ee5c2dabd2a1d71bed6f11e97f21150af8b229282335e7932ec09324727",
+        "viewIndex": 1,
+        "frame": {
+          "eye": [
+            -0.0940638487246542,
+            0.18661482451600878,
+            -0.2791837612471542
+          ],
+          "at": [
+            0.057100001722574234,
+            0.008775000460445881,
+            -0.03909999877214432
+          ],
+          "half": 0.05071212286604485,
+          "far": 0.6975830225701091
+        },
+        "environmentSha256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+        "browser": "158.0.8127.0",
+        "rendererSettingsSha256": "b966eb4c6769f7a1c030901db15f8d0cfad74aa25486e2f4a4bdb748d1acf8a4"
+      }
+    },
+    "R03/hepa/flex_hepa_uv_module": {
+      "R08": {
+        "glbSha256": "81bac711ee4b3a83f0062055ef7bd24c9031faa8f88188b4e6aa8c77e51842d0",
+        "imageSha256": "846a49bd8b452b555700cb164bf7259ef00f234da91ac1e4c5caca876140e897",
+        "viewIndex": 0,
+        "frame": {
+          "eye": [
+            1.2511267807616695,
+            1.2120928156001942,
+            1.9870837106214754
+          ],
+          "at": [
+            0,
+            0.06400000501889735,
+            0
+          ],
+          "half": 0.39498181876558647,
+          "far": 5.445411308989035
+        },
+        "environmentSha256": null,
+        "browser": null,
+        "rendererSettingsSha256": null
+      },
+      "R09": {
+        "glbSha256": "9e9e82eb2964459544732e9701ff89c3ec173451f59289999ab5298f4005b7cd",
+        "imageSha256": "83f437d4a7efbb8bf2315e17996aeda92465ec5c68c896dd191a16f6a4f85c66",
+        "viewIndex": 0,
+        "frame": {
+          "eye": [
+            1.2511267807616695,
+            1.2120928156001942,
+            1.9870837106214754
+          ],
+          "at": [
+            0,
+            0.06400000501889735,
+            0
+          ],
+          "half": 0.39498181876558647,
+          "far": 5.445411308989035
+        },
+        "environmentSha256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+        "browser": "158.0.8127.0",
+        "rendererSettingsSha256": "b966eb4c6769f7a1c030901db15f8d0cfad74aa25486e2f4a4bdb748d1acf8a4"
+      }
+    },
+    "R03/modules/opentrons_flex_lid_absorbance_plate_reader_module": {
+      "R08": {
+        "glbSha256": "d154a90e745a993db9b7361625304c540f0ed5f3ccf1668670fe1dba27d4e36c",
+        "imageSha256": "f2d4ca94e1a33af2b7688324f920d480e82bb34f6254bee1004b223edb9804f8",
+        "viewIndex": 0,
+        "frame": {
+          "eye": [
+            0.292057847608123,
+            0.22960955713527476,
+            0.30532422607627757
+          ],
+          "at": [
+            0.07290000095963478,
+            0.02850000374019146,
+            -0.042750000953674316
+          ],
+          "half": 0.0676389478308528,
+          "far": 0.9538638569201063
+        },
+        "environmentSha256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+        "browser": "158.0.8127.0",
+        "rendererSettingsSha256": "b966eb4c6769f7a1c030901db15f8d0cfad74aa25486e2f4a4bdb748d1acf8a4"
+      },
+      "R09": {
+        "glbSha256": "6fd6e813cfd141bc252dd335a05126bd939d4414a90ffb3aade68fa49b7748c7",
+        "imageSha256": "3665f25359aad99830fe41bbe61642bf2c435fb662d82c31b3b1c2505a8cfada",
+        "viewIndex": 0,
+        "frame": {
+          "eye": [
+            0.292057847608123,
+            0.22960955713527476,
+            0.30532422607627757
+          ],
+          "at": [
+            0.07290000095963478,
+            0.02850000374019146,
+            -0.042750000953674316
+          ],
+          "half": 0.0676389478308528,
+          "far": 0.9538638569201063
+        },
+        "environmentSha256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+        "browser": "158.0.8127.0",
+        "rendererSettingsSha256": "b966eb4c6769f7a1c030901db15f8d0cfad74aa25486e2f4a4bdb748d1acf8a4"
+      }
+    },
+    "R03/stacker/flex_stacker_gen1": {
+      "R08": {
+        "glbSha256": "50616f18f2ae7a6cec149296a69996ca9ee2922f09b07a42fd044d32d378a2ce",
+        "imageSha256": "8de1d44901b37629cf3c7622a9a69a8b975ffcb31de8c61008bdcec934c189c2",
+        "viewIndex": 0,
+        "frame": {
+          "eye": [
+            1.5324361754926135,
+            1.4306455439133328,
+            1.846819175473695
+          ],
+          "at": [
+            0.34255002613645047,
+            0.3387500186217949,
+            -0.04300000291550532
+          ],
+          "half": 0.5434063914811008,
+          "far": 5.178867236914936
+        },
+        "environmentSha256": null,
+        "browser": null,
+        "rendererSettingsSha256": null
+      },
+      "R09": {
+        "glbSha256": "6b2159a2221a45140c7e2cbcc66756027b7e8629f845dfc22a781138f63e5e13",
+        "imageSha256": "31642f776e665f3ff90130a479a9543b2b8630e6f29dc997f6528f265077cb72",
+        "viewIndex": 0,
+        "frame": {
+          "eye": [
+            1.5324361754926135,
+            1.4306455439133328,
+            1.846819175473695
+          ],
+          "at": [
+            0.34255002613645047,
+            0.3387500186217949,
+            -0.04300000291550532
+          ],
+          "half": 0.5434063914811008,
+          "far": 5.178867236914936
+        },
+        "environmentSha256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+        "browser": "158.0.8127.0",
+        "rendererSettingsSha256": "b966eb4c6769f7a1c030901db15f8d0cfad74aa25486e2f4a4bdb748d1acf8a4"
+      }
+    },
+    "R03/vacuum/common/vacuum_control_box": {
+      "R08": {
+        "glbSha256": "6d45bb4ca5193bad0ebea941b458f4902f99beb7bfb51a495d2122bf3ebbf557",
+        "imageSha256": "0571ce537f1e687e6229325c8c4ba576249612024c4171d130c51287e866c5b3",
+        "viewIndex": 0,
+        "frame": {
+          "eye": [
+            0.47200174221803076,
+            0.5721310232348663,
+            0.7496498274402409
+          ],
+          "at": [
+            -1.7289494280703366e-09,
+            0.13900001114234328,
+            -1.1814336176030338e-09
+          ],
+          "half": 0.2095113162274753,
+          "far": 2.0543430720799556
+        },
+        "environmentSha256": null,
+        "browser": null,
+        "rendererSettingsSha256": null
+      },
+      "R09": {
+        "glbSha256": "a816f212e9bc4023543d413f22fa1fe9a490dc0efb62235fd1f687d55b572875",
+        "imageSha256": "69ea0572577a10ee6f526409cfc4bc12bc8e7b27c5d7856b5ce7ab44c83538c7",
+        "viewIndex": 0,
+        "frame": {
+          "eye": [
+            0.47200174221803076,
+            0.5721310232348663,
+            0.7496498274402409
+          ],
+          "at": [
+            -1.7289494280703366e-09,
+            0.13900001114234328,
+            -1.1814336176030338e-09
+          ],
+          "half": 0.2095113162274753,
+          "far": 2.0543430720799556
+        },
+        "environmentSha256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+        "browser": "158.0.8127.0",
+        "rendererSettingsSha256": "b966eb4c6769f7a1c030901db15f8d0cfad74aa25486e2f4a4bdb748d1acf8a4"
+      }
+    }
+  }
+}

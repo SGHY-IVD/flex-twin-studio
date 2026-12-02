@@ -1,0 +1,116 @@
+{
+  "blender": "4.3.2",
+  "samples": 192,
+  "ray_distance_mm": 30.0,
+  "obstruction_half_weight_mm": 11.0,
+  "meshes": [
+    {
+      "geometry": "d97a41905a2443eadc520412",
+      "mesh": "WELL_INTERIORS_MESH",
+      "source": "corning_384_wellplate_112ul_flat.glb",
+      "vertices": 21504,
+      "representative_points": 84,
+      "visibility_p5_p50_p95": [
+        0.027,
+        0.069,
+        0.784
+      ]
+    },
+    {
+      "geometry": "f2ed568c83d287494716fbfe",
+      "mesh": "WELL_INTERIORS_MESH",
+      "source": "nest_96_wellplate_100ul_pcr_full_skirt.glb",
+      "vertices": 66816,
+      "representative_points": 649,
+      "visibility_p5_p50_p95": [
+        0.039,
+        0.086,
+        0.576
+      ]
+    },
+    {
+      "geometry": "ce7f1d141a23662e501078f8",
+      "mesh": "WELL_INTERIORS_MESH",
+      "source": "nest_96_wellplate_200ul_flat.glb",
+      "vertices": 11520,
+      "representative_points": 128,
+      "visibility_p5_p50_p95": [
+        0.114,
+        0.161,
+        0.612
+      ]
+    },
+    {
+      "geometry": "732d73380c608be9978cded1",
+      "mesh": "WELL_INTERIORS_MESH",
+      "source": "nest_96_wellplate_2ml_deep.glb",
+      "vertices": 13688,
+      "representative_points": 136,
+      "visibility_p5_p50_p95": [
+        0.133,
+        0.251,
+        0.678
+      ]
+    },
+    {
+      "geometry": "18473b378edd6b20a52d59b1",
+      "mesh": "WELL_INTERIORS_MESH",
+      "source": "opentrons_96_wellplate_200ul_pcr_full_skirt.glb",
+      "vertices": 66816,
+      "representative_points": 701,
+      "visibility_p5_p50_p95": [
+        0.047,
+        0.082,
+        0.573
+      ]
+    },
+    {
+      "geometry": "969e411901c54094097674fc",
+      "mesh": "Hollow_tip_1000",
+      "source": "flex_filter_tip_1000ul.glb",
+      "vertices": 864,
+      "representative_points": 29,
+      "visibility_p5_p50_p95": [
+        0.098,
+        0.876,
+        1.0
+      ]
+    },
+    {
+      "geometry": "31da9d78a3610e2021239f6b",
+      "mesh": "Hollow_tip_200",
+      "source": "flex_filter_tip_200ul.glb",
+      "vertices": 864,
+      "representative_points": 29,
+      "visibility_p5_p50_p95": [
+        0.039,
+        0.882,
+        1.0
+      ]
+    },
+    {
+      "geometry": "066af9296666cd8d7f20c9a6",
+      "mesh": "Hollow_tip_20",
+      "source": "flex_filter_tip_20ul.glb",
+      "vertices": 1056,
+      "representative_points": 33,
+      "visibility_p5_p50_p95": [
+        0.012,
+        0.882,
+        1.0
+      ]
+    },
+    {
+      "geometry": "4ed496cf932ad14499cf7f08",
+      "mesh": "Hollow_tip_50",
+      "source": "flex_filter_tip_50ul.glb",
+      "vertices": 1056,
+      "representative_points": 33,
+      "visibility_p5_p50_p95": [
+        0.016,
+        0.882,
+        1.0
+      ]
+    }
+  ]
+}

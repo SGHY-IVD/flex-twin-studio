@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flex 实验室 · 全库材质审阅</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182b35;font:15px/1.5 system-ui,"Microsoft YaHei",sans-serif;background:#f4f5f2}h1,h2,h3,p{margin:0}header,main{max-width:1500px;margin:auto;padding:28px 4vw}header{padding-top:38px;padding-bottom:22px;border-bottom:1px solid #cbd3ce}h1{font-size:clamp(25px,4vw,43px);letter-spacing:-.04em;line-height:1.18}header p{margin-top:10px;color:#4e6066}.tools,.pager,.switches,.dialogBar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.tools{margin-bottom:12px}button,input,select{font:inherit;color:inherit}input,select,button{border:1px solid #b8c4c1;background:#fff;border-radius:5px;padding:7px 11px}input[type=search]{min-width:min(100%,290px)}button{cursor:pointer}button:disabled{cursor:default;opacity:.45}button[aria-pressed=true]{color:white;background:#213d47;border-color:#213d47}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #cd773a}label{display:inline-flex;gap:6px;align-items:center}.count{color:#5e726e;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{display:flex;flex-direction:column;border:1px solid #cbd3ce;background:#fff;border-radius:7px;overflow:hidden}.cardHeader,.cardBody{padding:13px 15px}.card h2{font-size:19px;line-height:1.3}.id{font:12px/1.5 ui-monospace,monospace;color:#516a71;overflow-wrap:anywhere;margin-top:4px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#f7f8f6}.imgBtn{display:block;position:relative;border:0;margin:0;padding:0;color:#25353a;border-radius:0;background:#b8babc;min-width:0}.imgBtn img{display:block;width:100%;height:auto}.tag{position:absolute;top:7px;left:7px;padding:1px 6px;font:600 11px/1.7 system-ui;background:#fffffff0;border-radius:3px}.detail{margin-top:auto}.muted{color:#52696b}.pager{justify-content:flex-end;margin:18px 0}.actions{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}.compact{padding:3px 9px;font-size:13px}dialog{width:min(1200px,96vw);max-height:92vh;color:inherit;padding:0;border:1px solid #8c9995;border-radius:7px}dialog::backdrop{background:#0b151ed9}.dialogInner{padding:18px}.dialogBar{justify-content:space-between;margin-bottom:12px}.dialogPair{display:grid;grid-template-columns:1fr 1fr;gap:3px;--scale:1}.zoomPane{overflow:auto;max-height:55vh;background:#b8babc}.zoomPane img{display:block;width:calc(100% * var(--scale));height:auto;max-width:none}.version{font-weight:600;padding:5px 0}.dialogCopy{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.dialogCopy h3{font-size:14px;margin-top:10px;color:#446665}.links{padding-left:20px;max-height:230px;overflow:auto}.links a{color:#14616b;text-decoration-thickness:1px}.empty{padding:30px 0}input[type=range]{padding:0}details{margin-top:10px}summary{cursor:pointer}.context{font-size:13px;color:#52696b}@media(max-width:800px){.grid,.dialogCopy{grid-template-columns:1fr}header,main{padding:18px 14px}.dialogInner{padding:11px}.tag{font-size:10px}}
+</style>
+<header><h1>Flex 实验室 · 全库材质审阅</h1><p>129 个资产，R08 与 R09 两组固定机位对照。点击图像可放大，切换角度可检查背面或底部。</p>
+<details><summary>光照、视角与证据范围</summary><p class="context">每对图片沿用同一台相机、姿态、HDR、曝光及背景。单件采用中性摄影棚光照，材质取自独立 GLB。整室图使用相同的摄影棚渲染设置并保留两个室内机位。交互灯光、接触阴影及室内反射请在离线工作台核验。厂家图像的白平衡、曝光和镜头各异；资料用来判断部件与相对外观，色值仍需标定实拍。</p></details></header>
+<main><section class="tools" aria-label="筛选"><input id="search" type="search" placeholder="搜索资产名称、ID 或型号" aria-label="搜索资产">
+<select id="family" aria-label="资产类别"><option value="">所有类别</option></select><select id="change" aria-label="文件修订"><option value="">所有版本状态</option><option value="yes">GLB 已修订</option><option value="no">GLB 字节相同</option></select>
+<div class="switches" aria-label="审阅机位"><button id="v0" aria-pressed="true">机位 A</button><button id="v1" aria-pressed="false">机位 B</button></div></section>
+<p class="count" id="count" aria-live="polite"></p><div class="grid" id="cards"></div><div class="pager"><button id="prev">上一页</button><span id="pages"></span><button id="next">下一页</button></div></main>
+<dialog id="dialog"><div class="dialogInner"><div class="dialogBar"><div><h2 id="dt"></h2><p class="id" id="di"></p></div><button id="close">关闭</button></div><div class="switches"><button id="a0"></button><button id="a1"></button><label>放大 <input id="zoom" type="range" min="1" max="3" step=".25" value="1"></label></div><div class="dialogPair" id="pair"></div><div class="dialogCopy" id="copy"></div></div></dialog>
+<script id="assets" type="application/json">/*CATALOG*/</script>
+<script>
+const data=JSON.parse(document.querySelector('#assets').textContent),$=s=>document.querySelector(s);
+const familyNames={chute:'废物滑槽',hepa:'HEPA / UV',modules:'模块',plates:'甲板',robot:'主机与工具',stacker:'堆栈',vacuum:'负压',windows:'侧板',core:'孔板',other:'附件与耗材',pipette:'96 通道机头',shaker:'热振适配器',temperature:'温控适配器',tips:'枪头与枪头盒',device:'已装配主机',room:'房间部件',scene:'整室'};
+const scopeNames={'direct-product':'对应产品资料','assembly-or-family':'总成或同系列资料','drawing-only':'技术图','unmatched':'缺少同版资料','scenery':'通用场景设计','assembly-snapshot':'组合快照'};
+const media={'technical-illustration':'技术示意','manufacturer-product-view':'厂家产品图','annotated-product-view':'标注产品图','camera-photograph':'实机照片','manufacturer-product-photograph':'原厂产品照片','manufacturer-render':'厂家渲染','official-library-product-view':'官方耗材库产品图','manufacturer-specification':'原厂规格'};
+const layerNames={chamber:'主机舱体',modules:'模块分件',surface:'通用表面',tips:'枪头与盒体','shadow-receivers':'房间阴影接收面'};
+const mk=(name,txt,cl)=>{const e=document.createElement(name);if(txt!=null)e.textContent=txt;if(cl)e.className=cl;return e;};
+let angle=0,pg=0,selected=null,modalView=0;const pageSize=10;
+for(const [id,name] of Object.entries(familyNames))$('#family').add(new Option(name,id));
+function imageFor(asset,view,version){const img=new Image;img.src='data:image/jpeg;base64,'+asset.images[view][version];img.alt=asset.title+' '+['R08','R09'][version]+' '+asset.viewNames[view];return img;}
+function show(){
+ const q=$('#search').value.trim().toLowerCase(),family=$('#family').value,change=$('#change').value;
+ const rows=data.assets.filter(a=>(!family||family===a.family)&&(!change||(change==='yes')===a.changed)&&[a.id,a.title,a.productGroup].join(' ').toLowerCase().includes(q));
+ const total=Math.max(1,Math.ceil(rows.length/pageSize));pg=Math.min(pg,total-1);
+ $('#count').textContent=rows.length+' 项 · 当前机位 '+(angle?'B':'A');$('#pages').textContent=(pg+1)+' / '+total;$('#prev').disabled=pg<=0;$('#next').disabled=pg>=total-1;
+ const list=$('#cards');list.replaceChildren();if(!rows.length)list.append(mk('p','没有匹配的资产。','empty'));
+ for(const a of rows.slice(pg*pageSize,(pg+1)*pageSize)){
+  const row=mk('article',null,'card'),desc=mk('div',null,'cardHeader');desc.append(mk('h2',a.title),mk('p',a.id,'id'));row.append(desc);
+  const pair=mk('div',null,'pair');
+  for(let v=0;v<2;v++){const b=mk('button',null,'imgBtn');b.setAttribute('aria-label','放大 '+a.title+' '+['R08','R09'][v]);b.append(imageFor(a,angle,v),mk('span',['R08','R09'][v],'tag'));b.onclick=()=>openAsset(a);pair.append(b);}
+  const detail=mk('div',null,'cardBody detail');detail.append(mk('p',a.revisionObservation));const acts=mk('div',null,'actions');acts.append(mk('small',scopeNames[a.evidenceScope]+' · '+a.viewNames[angle],'muted'));
+  const b=mk('button','查看依据','compact');b.onclick=()=>openAsset(a);acts.append(b);detail.append(acts);row.append(pair,detail);list.append(row);
+ }
+ $('#v0').setAttribute('aria-pressed',String(!angle));$('#v1').setAttribute('aria-pressed',String(!!angle));
+}
+function refreshDialog(){
+ const a=selected;$('#dt').textContent=a.title;$('#di').textContent=a.id+' · '+(a.changed?'GLB 已修订':'GLB 字节相同');const p=$('#pair');p.replaceChildren();
+ for(let v=0;v<2;v++){const part=mk('div'),box=mk('div',null,'zoomPane');box.append(imageFor(a,modalView,v));part.append(mk('p',['R08','R09'][v],'version'),box);p.append(part);}
+ for(let i=0;i<2;i++){const b=$('#a'+i);b.textContent=a.viewNames[i];b.setAttribute('aria-pressed',String(i===modalView));}
+ const copy=$('#copy'),left=mk('div'),right=mk('div');copy.replaceChildren();
+ const r=a.revision;
+ const change=r.layers.length?'本件应用'+r.layers.map(k=>layerNames[k]||k).join('、')+'修订。':'本件保留 R08 原文件。';
+ const film='同机位画面中，A 有 '+a.pixelDeltaPercent[0]+'%、B 有 '+a.pixelDeltaPercent[1]+'% 的像素发生可测变化（任一 RGB 通道相差超过 8/255，统计包含背景）。';
+ for(const [h,t] of [['R08 外观审查',a.reviewObservation],['R09 同机位复查',a.revisionObservation],['修订与图像差异',change+' '+film],['下一观察面',a.nextVisualCheck],['附件与活动面',a.motion.attachment]])left.append(mk('h3',h),mk('p',t));
+ const details=mk('details'),tech=mk('summary','GLB 材质与网格数据');details.append(tech,mk('p','R09 有 '+r.materialSlotsUsed+' 个实际绑定材质槽，其中 '+r.changedSlotCount+' 个槽位定义新建或调整。三角面 '+r.trianglesR08+' → '+r.trianglesR09+'。嵌入图像 '+r.embeddedImagesR08+' → '+r.embeddedImagesR09+'，新增或替换内容 '+r.addedOrReplacedImagePayloads+' 项。'));
+ if(r.changedSlotExamples.length)details.append(mk('p','修订槽位示例 '+r.changedSlotExamples.join('、'),'id'));
+ left.append(details);
+ right.append(mk('h3',scopeNames[a.evidenceScope]));
+ if(!a.references.length)right.append(mk('p','具体来源范围与待核实内容见左侧记录。'));
+ else {const links=mk('ul',null,'links');for(const k of a.references){const r=data.references[k],l=mk('li'),aLink=mk('a',(media[r.medium]||r.medium)+' · '+r.publisher+' · '+(r.visibleFace||r.view));aLink.href=r.url;aLink.target='_blank';aLink.rel='noopener';l.append(aLink);if(r.page&&r.page!==r.url){const page=mk('a',' 原文');page.href=r.page;page.target='_blank';page.rel='noopener';l.append(page);}links.append(l);}right.append(links);}
+ copy.append(left,right);
+}
+function openAsset(a){selected=a;modalView=angle;$('#zoom').value='1';$('#pair').style.setProperty('--scale','1');refreshDialog();$('#dialog').showModal();}
+for(const s of ['search','family','change'])$('#'+s).addEventListener(s==='search'?'input':'change',()=>{pg=0;show();});
+for(let i=0;i<2;i++){$('#v'+i).onclick=()=>{angle=i;show();};$('#a'+i).onclick=()=>{modalView=i;refreshDialog();};}
+$('#close').onclick=()=>$('#dialog').close();$('#zoom').oninput=e=>$('#pair').style.setProperty('--scale',e.target.value);
+$('#prev').onclick=()=>{pg--;show();$('#search').scrollIntoView({block:'center'});};$('#next').onclick=()=>{pg++;show();$('#search').scrollIntoView({block:'center'});};
+show();
+</script></html>
