@@ -1,0 +1,187 @@
+{
+  "baseline": "41d112afed5b5129976b343bde13101a6a1e4405",
+  "downloads": {
+    "Flex_Lab_R11_Offline.zip": "3a1f59e216c5a4ea65f0da3430672d068dd311f77559ba669df975e2c902e569",
+    "Flex_Lab_R11_Tools.zip": "8037e5ac5d64d5965f393c4e947221ca5abe3bd98e403d304f32522af136ce40",
+    "Flex_Lab_R11_Visual_Review.pdf": "8302c6f0f38d1750d712556a1dbfb18df8eaabe1697450277076dc988879bbb1"
+  },
+  "models": {
+    "inputFiles": 129,
+    "completed": 129,
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "reciprocalClipPairs": 17,
+    "lampBindings": 14,
+    "embeddedImages": 1802,
+    "clips": 42,
+    "contractActions": 64
+  },
+  "validationWarnings": {
+    "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 2349
+  },
+  "updated": {
+    "R03/robot/flex_gripper": {
+      "sha256": "f42c9d33389a63b4ef273827377753475ce3c69740ae67c793cd520a93380868",
+      "r10Sha256": "2c32a4ee685858e439d5140a2ed54d73d04c42e657d0428fe2c05233aec48a90",
+      "deltaTriangles": 2549,
+      "deltaBytes": 278936,
+      "originalAnchorsChecked": 7,
+      "layers": [
+        "gripper"
+      ]
+    },
+    "R03/robot/flex_pipette_8ch": {
+      "sha256": "114a608607ee18cc4013795c086c91b6f79b47d71296b51c916c7714990c6121",
+      "r10Sha256": "295f0e85e5ccab19e04bd915acbdeb5cd402f48b0147b627c8833d00143381fd",
+      "deltaTriangles": 2142,
+      "deltaBytes": 173136,
+      "originalAnchorsChecked": 12,
+      "layers": [
+        "narrow"
+      ]
+    },
+    "R03/robot/flex_pipette_single": {
+      "sha256": "03d4c371007d35b70ade893b9813baac561bb979f1293f3883c5e9620ae4e9e4",
+      "r10Sha256": "ace4416f35d229f344bdd002032a87258a93181ce4596931ff9718f0ae016c18",
+      "deltaTriangles": 2086,
+      "deltaBytes": 170256,
+      "originalAnchorsChecked": 5,
+      "layers": [
+        "narrow"
+      ]
+    },
+    "R04/pipette/flex_96channel_1000": {
+      "sha256": "5e36b68d0ff0b6097d0713c897d81225f19b36c018948d972d1e9d3d046d5afc",
+      "r10Sha256": "111ee7c071de3e8aaa204a4292690a4a4ac5738cab0fa513da23ba3a2fcbf1a3",
+      "deltaTriangles": 4352,
+      "deltaBytes": 340564,
+      "originalAnchorsChecked": 114,
+      "layers": [
+        "wide"
+      ]
+    },
+    "R04/pipette/flex_96channel_200": {
+      "sha256": "f928901eb133b17184a0aee2ce5f4c20fdf2210ef3b93aeeeb03e47ee627b450",
+      "r10Sha256": "12bc93612bf6a70d700588f43c8770f5546603f1285e95209bfd9caa68938e48",
+      "deltaTriangles": 4352,
+      "deltaBytes": 340884,
+      "originalAnchorsChecked": 114,
+      "layers": [
+        "wide"
+      ]
+    },
+    "R04/pipette/flex_96channel_mounting_plate": {
+      "sha256": "df0796ba9066b7b4ff3bce6b0de19a0aae96862bfd8af5bff678b945c8e859d7",
+      "r10Sha256": "672f4dd9e1fd99bafe03e707dee0772c030315f44314c7eeee0cf113ea1f344e",
+      "deltaTriangles": 392,
+      "deltaBytes": 108272,
+      "originalAnchorsChecked": 9,
+      "layers": [
+        "wide"
+      ]
+    },
+    "R05/device/flex": {
+      "sha256": "081c22980f1a7af8396603dde284d4b0481346b189b677dddf72137876d18c3f",
+      "r10Sha256": "7e2e2e3166e88f776a6b3dbd5747835d18df99efabb3dc910cafef59aa306afc",
+      "deltaTriangles": 7293,
+      "deltaBytes": 727244,
+      "originalAnchorsChecked": 1505,
+      "layers": [
+        "wide",
+        "gripper"
+      ]
+    },
+    "room": {
+      "sha256": "52c105cffad576a992d6e70fc8703f86d9706f82c2727640ebb1af391973ee89",
+      "r10Sha256": "b31d12695fcea0ee0342fcd7bd6bf7462eb248d01905e7cf4ea18905ca898056",
+      "deltaTriangles": 7293,
+      "deltaBytes": 727512,
+      "originalAnchorsChecked": 1601,
+      "layers": [
+        "wide",
+        "gripper"
+      ]
+    }
+  },
+  "unchangedModels": 121,
+  "offline": {
+    "reconstructedMatch": 129,
+    "htmlSha256": "f8c555eafa9eb9c26469a88ed5608dc72161a09246406e622bcb7b529000e254",
+    "browser": "143.0.7499.0",
+    "exports": {
+      "R03/robot/flex_gripper": {
+        "download": "R03_robot_flex_gripper_R11.glb",
+        "sha256": "f42c9d33389a63b4ef273827377753475ce3c69740ae67c793cd520a93380868"
+      },
+      "R03/robot/flex_pipette_8ch": {
+        "download": "R03_robot_flex_pipette_8ch_R11.glb",
+        "sha256": "114a608607ee18cc4013795c086c91b6f79b47d71296b51c916c7714990c6121"
+      },
+      "R03/robot/flex_pipette_single": {
+        "download": "R03_robot_flex_pipette_single_R11.glb",
+        "sha256": "03d4c371007d35b70ade893b9813baac561bb979f1293f3883c5e9620ae4e9e4"
+      },
+      "R04/pipette/flex_96channel_1000": {
+        "download": "R04_pipette_flex_96channel_1000_R11.glb",
+        "sha256": "5e36b68d0ff0b6097d0713c897d81225f19b36c018948d972d1e9d3d046d5afc"
+      },
+      "R04/pipette/flex_96channel_200": {
+        "download": "R04_pipette_flex_96channel_200_R11.glb",
+        "sha256": "f928901eb133b17184a0aee2ce5f4c20fdf2210ef3b93aeeeb03e47ee627b450"
+      },
+      "R04/pipette/flex_96channel_mounting_plate": {
+        "download": "R04_pipette_flex_96channel_mounting_plate_R11.glb",
+        "sha256": "df0796ba9066b7b4ff3bce6b0de19a0aae96862bfd8af5bff678b945c8e859d7"
+      }
+    },
+    "tips": {
+      "Eight-channel tip attachment and ejection": {
+        "picked": {
+          "total": 8,
+          "attached": 8
+        },
+        "ejected": {
+          "total": 8,
+          "attached": 0
+        }
+      }
+    },
+    "gripper": {
+      "Gripper contact gap opens and closes": {
+        "endpointsMm": [
+          59.00000408291817,
+          89.99999985098839,
+          59.00000408291817
+        ],
+        "states": [
+          "closed",
+          "open",
+          "closed"
+        ]
+      }
+    },
+    "networkRequests": [],
+    "errors": []
+  },
+  "stream": {
+    "htmlSha256": "36ad98000b2471fac9d104e5f115ebd1054e2b5c85bf84cb829ac5d9e7ed9613",
+    "manifestSha256": "45071e73139bffa8d3a1b743e7b494e96ca6202efd41c0bba85983481b457386",
+    "startupGLBs": 7,
+    "inspection": {
+      "assetId": "R03/robot/flex_pipette_8ch",
+      "catalogSelectionGLBRequests": 0,
+      "previewGLBGETs": [
+        "R03/robot/flex_pipette_8ch"
+      ],
+      "sha256": "114a608607ee18cc4013795c086c91b6f79b47d71296b51c916c7714990c6121",
+      "previewReady": true
+    },
+    "pageErrors": [],
+    "networkErrors": []
+  },
+  "review": {
+    "captureAssets": 6,
+    "viewsPerAssetPerVersion": 4,
+    "capturesAcrossR10AndR11": 48
+  }
+}

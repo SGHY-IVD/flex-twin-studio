@@ -1,0 +1,334 @@
+{
+  "single": {
+    "sourceProductPngSize": [
+      1280,
+      1280
+    ],
+    "directFrontURL": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/257/images/834/Single-2__10035.1729268556.1280.1280.png?c=1",
+    "frontFastenerCentresXY": [
+      [
+        587,
+        424
+      ],
+      [
+        587,
+        673
+      ]
+    ],
+    "materialReview": {
+      "sourceShell": {
+        "rectXYXY": [
+          610,
+          590,
+          666,
+          615
+        ],
+        "medianRGB": [
+          37,
+          37,
+          37
+        ]
+      },
+      "sourceLabelBlank": {
+        "rectXYXY": [
+          602,
+          806,
+          610,
+          819
+        ],
+        "medianRGB": [
+          42,
+          42,
+          42
+        ]
+      },
+      "renderShell": {
+        "rectXYXY": [
+          260,
+          60,
+          275,
+          90
+        ],
+        "medianRGB": [
+          42,
+          42,
+          42
+        ]
+      },
+      "renderLabelBlank": {
+        "rectXYXY": [
+          78,
+          195,
+          88,
+          209
+        ],
+        "medianRGB": [
+          44,
+          44,
+          43
+        ]
+      }
+    },
+    "sampleMethod": "Median per sRGB channel in homogeneous, unprinted rectangles; studio illumination and tone mapping vary between sources."
+  },
+  "eight": {
+    "sourceProductPngSize": [
+      1280,
+      1280
+    ],
+    "directFrontURL": "https://cdn11.bigcommerce.com/s-zmwgbev7rb/products/258/images/831/Eight-2__63550.1729268557.1280.1280.png?c=1",
+    "frontFastenerCentresXY": [
+      [
+        587,
+        424
+      ],
+      [
+        587,
+        673
+      ]
+    ],
+    "materialReview": {
+      "sourceShell": {
+        "rectXYXY": [
+          610,
+          590,
+          666,
+          615
+        ],
+        "medianRGB": [
+          40,
+          40,
+          40
+        ]
+      },
+      "sourceLabelBlank": {
+        "rectXYXY": [
+          602,
+          806,
+          610,
+          819
+        ],
+        "medianRGB": [
+          42,
+          42,
+          42
+        ]
+      },
+      "renderShell": {
+        "rectXYXY": [
+          260,
+          60,
+          275,
+          90
+        ],
+        "medianRGB": [
+          42,
+          42,
+          42
+        ]
+      },
+      "renderLabelBlank": {
+        "rectXYXY": [
+          78,
+          195,
+          88,
+          209
+        ],
+        "medianRGB": [
+          44,
+          44,
+          43
+        ]
+      }
+    },
+    "sampleMethod": "Median per sRGB channel in homogeneous, unprinted rectangles; studio illumination and tone mapping vary between sources."
+  },
+  "rearEvidence": {
+    "specimen": "Flex 8-Channel 50 µL. Both 1000 µL housings use this related-family fit.",
+    "url": "https://www.ebay.com/itm/236774194027",
+    "imageURL": "https://i.ebayimg.com/images/g/WmsAAeSwiJ5p6h~l/s-l1600.webp",
+    "boundsPxIn413x550": [
+      [
+        92.5,
+        18.5
+      ],
+      [
+        165.5,
+        24
+      ],
+      [
+        191.5,
+        533.8
+      ],
+      [
+        116.4,
+        546.6
+      ]
+    ],
+    "guideCentrePx": [
+      [
+        118.7,
+        192.4
+      ],
+      [
+        127.6,
+        342.9
+      ]
+    ],
+    "fastenerCentrePx": [
+      [
+        165.8,
+        189.9
+      ],
+      [
+        172.3,
+        311.7
+      ]
+    ],
+    "portCentrePx": [
+      156.7,
+      244
+    ],
+    "localModelGuideXYmm": [
+      [
+        -1.2,
+        -0.2
+      ],
+      [
+        -1.2,
+        -105
+      ]
+    ],
+    "localModelPortCentreXYmm": [
+      -24.3,
+      -36.7
+    ],
+    "limit": "Perspective-corrected visual fit registered to the photographed fasteners. No pinout, machining tolerances or metrology."
+  },
+  "detailedCAD": {
+    "pinnedSource": "cb3227a0901b52ef7c737ffb530ec492110332c5",
+    "referencedPlaceholdersFileBytes": [
+      0,
+      0
+    ]
+  },
+  "rays": {
+    "method": "Intersect the first front-facing rendered triangle along local +Z (rear) or -Z (front) through the unanimated canonical R11 instrument. All positions in mm.",
+    "flex_pipette_8ch": {
+      "backPanel": {
+        "xyMm": [
+          -9,
+          -57
+        ],
+        "surfaceZMm": 0.42
+      },
+      "upperGuideFloor": {
+        "xyMm": [
+          -1.2,
+          -0.2
+        ],
+        "surfaceZMm": 4.37
+      },
+      "lowerGuideFloor": {
+        "xyMm": [
+          -1.2,
+          -105
+        ],
+        "surfaceZMm": 4.37
+      },
+      "rearFastenerCenter": {
+        "xyMm": [
+          -32,
+          1.5
+        ],
+        "surfaceZMm": 1.16
+      },
+      "contactCarrier": {
+        "xyMm": [
+          -24.3,
+          -36.7
+        ],
+        "surfaceZMm": 1.5115
+      },
+      "frontPanel": {
+        "xyMm": [
+          -15,
+          -61
+        ],
+        "surfaceZMm": 94.75
+      },
+      "frontScrewHexCenter": {
+        "xyMm": [
+          -32,
+          1.5
+        ],
+        "surfaceZMm": 93.85
+      },
+      "nameplate": {
+        "xyMm": [
+          -14,
+          -142
+        ],
+        "surfaceZMm": 94.81
+      }
+    },
+    "flex_pipette_single": {
+      "backPanel": {
+        "xyMm": [
+          -9,
+          -57
+        ],
+        "surfaceZMm": 0.42
+      },
+      "upperGuideFloor": {
+        "xyMm": [
+          -1.2,
+          -0.2
+        ],
+        "surfaceZMm": 4.37
+      },
+      "lowerGuideFloor": {
+        "xyMm": [
+          -1.2,
+          -105
+        ],
+        "surfaceZMm": 4.37
+      },
+      "rearFastenerCenter": {
+        "xyMm": [
+          -32,
+          1.5
+        ],
+        "surfaceZMm": 1.16
+      },
+      "contactCarrier": {
+        "xyMm": [
+          -24.3,
+          -36.7
+        ],
+        "surfaceZMm": 1.5115
+      },
+      "frontPanel": {
+        "xyMm": [
+          -15,
+          -61
+        ],
+        "surfaceZMm": 63.75
+      },
+      "frontScrewHexCenter": {
+        "xyMm": [
+          -32,
+          1.5
+        ],
+        "surfaceZMm": 62.85
+      },
+      "nameplate": {
+        "xyMm": [
+          -14,
+          -142
+        ],
+        "surfaceZMm": 63.81
+      }
+    }
+  }
+}
