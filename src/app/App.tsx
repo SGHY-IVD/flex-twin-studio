@@ -119,6 +119,7 @@ export function App(): JSX.Element {
   return (
     <main className="app-shell">
       <RenderCanvas
+        unavailableMessage={copy.viewportUnavailable}
         registry={flexRegistry}
         viewportCenter={FLEX_RENDER_VIEWPORT.center}
         world={world}

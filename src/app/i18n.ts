@@ -2,6 +2,7 @@ export type Locale = 'zh' | 'en'
 
 export interface AppCopy {
   readonly appSubtitle: string
+  readonly viewportUnavailable: string
   readonly immersiveLab: string
   readonly modes: Record<'inspect' | 'consumable-setup' | 'hardware-setup', string>
   readonly stats: {
@@ -259,6 +260,7 @@ const official = (key: OfficialTermKey, locale: Locale): string => OFFICIAL_I18N
 export const APP_COPY: Record<Locale, AppCopy> = {
   en: {
     appSubtitle: 'Static Configuration Workbench',
+    viewportUnavailable: 'The 3D view could not start. Check that WebGL 2 and graphics acceleration are available.',
     immersiveLab: 'Enter Flex Lab',
     modes: {
       inspect: official('view', 'en'),
@@ -324,6 +326,7 @@ export const APP_COPY: Record<Locale, AppCopy> = {
   },
   zh: {
     appSubtitle: '静态配置工作台',
+    viewportUnavailable: '三维视图启动失败。请检查浏览器是否支持 WebGL 2，并已开启图形加速。',
     immersiveLab: '进入虚拟实验室',
     modes: {
       inspect: official('view', 'zh'),

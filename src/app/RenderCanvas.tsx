@@ -1,10 +1,11 @@
-import { useEffect, useMemo, useRef } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import type { InspectableTargetInfo, Material, Registry, WorldState } from '../kernel'
 import type { Vector3 } from '../kernel'
 import { projectWorldToRender } from '../kernel'
 import { RenderEcsThreeAdapter, ThreeSceneRuntime } from '../runtime/three'
 
 interface RenderCanvasProps {
+  readonly unavailableMessage: string
   readonly registry: Registry
   readonly world: WorldState
   readonly viewportCenter: Vector3
@@ -15,6 +16,7 @@ interface RenderCanvasProps {
 }
 
 export function RenderCanvas({
+  unavailableMessage,
   registry,
   world,
   viewportCenter,
@@ -23,6 +25,7 @@ export function RenderCanvas({
   getAnchorProxyMaterial,
   onInspectableSelect,
 }: RenderCanvasProps): JSX.Element {
+  const [unavailable, setUnavailable] = useState(false)
   const containerRef = useRef<HTMLDivElement>(null)
   const runtimeRef = useRef<ThreeSceneRuntime | null>(null)
   const adapterRef = useRef<RenderEcsThreeAdapter | null>(null)
@@ -43,11 +46,19 @@ export function RenderCanvas({
   useEffect(() => {
     const container = containerRef.current
     if (container == null) return
-    const runtime = new ThreeSceneRuntime({
-      container,
-      hdriUrl: `${import.meta.env.BASE_URL}hdri/studio.hdr`,
-      onSelectionChange: info => onInspectableSelectRef.current(info),
-    })
+    let runtime: ThreeSceneRuntime
+    try {
+      runtime = new ThreeSceneRuntime({
+        container,
+        hdriUrl: `${import.meta.env.BASE_URL}hdri/studio.hdr`,
+        onSelectionChange: info => onInspectableSelectRef.current(info),
+      })
+    } catch (error) {
+      console.error('Could not initialize the 3D viewport', error)
+      setUnavailable(true)
+      return
+    }
+    setUnavailable(false)
     const adapter = new RenderEcsThreeAdapter({ root: runtime.root, registry, viewportCenter })
     runtimeRef.current = runtime
     adapterRef.current = adapter
@@ -63,5 +74,9 @@ export function RenderCanvas({
     adapterRef.current?.reconcile(snapshot)
   }, [snapshot])
 
-  return <div ref={containerRef} className="render-canvas" />
+  return (
+    <div ref={containerRef} className="render-canvas">
+      {unavailable && <p className="viewport-unavailable" role="status">{unavailableMessage}</p>}
+    </div>
+  )
 }
