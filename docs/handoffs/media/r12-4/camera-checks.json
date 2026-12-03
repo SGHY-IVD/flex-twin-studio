@@ -1,0 +1,277 @@
+[
+  {
+    "case": "a1",
+    "eye": [
+      0.05273007814002906,
+      0.1982945772942886,
+      -0.37858278949288476
+    ],
+    "target": [
+      0.018,
+      -0.006,
+      -0.446
+    ],
+    "dir": [
+      0.17,
+      1,
+      0.33
+    ],
+    "span": 0.185,
+    "exposure": 0.84,
+    "width": 850,
+    "height": 520,
+    "asset": "R03/robot/flex_robot_base_deck_rim_r02",
+    "before_png_sha256": "e57ae38fde8121430f22d2e34df951e78e8dc6fb24db201e9849c7c6acba021b",
+    "after_png_sha256": "2ab95cc1d02fd2eeee2aba441c09f6b7e98be1d2ce8a6f07f95332a251e0d246"
+  },
+  {
+    "case": "cover",
+    "eye": [
+      0.32467763177961845,
+      0.0649355263559237,
+      0.17207914484319778
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "dir": [
+      1,
+      0.2,
+      0.53
+    ],
+    "span": 0.214,
+    "exposure": 0.84,
+    "width": 850,
+    "height": 520,
+    "asset": "R03/windows/flex_stacker_window_access_cover",
+    "before_png_sha256": "7ee21b70a9f858594bebec79e1c75a492c2c5f7ddedee7f745a6466dcc7b65db",
+    "after_png_sha256": "2ebc1b020b8dda9da23c5f74f11ee5cef66ea0abc5d89d0abfed7b26bcdd9eb0"
+  },
+  {
+    "case": "frame",
+    "eye": [
+      0.24413894833838914,
+      0.4696842382396899,
+      -0.08899157091048993
+    ],
+    "target": [
+      0.227,
+      -0.02,
+      -0.231
+    ],
+    "dir": [
+      0.035,
+      1,
+      0.29
+    ],
+    "span": 0.65,
+    "exposure": 0.84,
+    "width": 850,
+    "height": 520,
+    "asset": "R03/robot/flex_robot_base_deck_rim_r02",
+    "before_png_sha256": "96acdb2ac70bed5b49d0e9de749ca8c30f85fd4a8f387a5c615a2e62048fd8af",
+    "after_png_sha256": "e3ba3792a5187837a7276e117e31c6a68cc06a6138be8de9da5728a3ab7df392"
+  },
+  {
+    "case": "heater",
+    "eye": [
+      0.13298968148463747,
+      0.18404508750532572,
+      0.25645229553291005
+    ],
+    "target": [
+      0.018,
+      -0.01,
+      -0.043
+    ],
+    "dir": [
+      0.48,
+      0.81,
+      1.25
+    ],
+    "span": 0.215,
+    "exposure": 0.84,
+    "width": 850,
+    "height": 520,
+    "asset": "R03/modules/flex_heater_shaker_module_v1_left",
+    "before_png_sha256": "df66f9d79348ab6e8af7582fff851cd4dfda06de58a6fbe299fc3f0ea65fdb41",
+    "after_png_sha256": "5ae68d948296a01ac6fd4ef25d1e98ca4253ed5d2bb82d60f5f2219981a3e9a6"
+  },
+  {
+    "case": "panel",
+    "eye": [
+      0.6220632911357982,
+      0.22364759493629577,
+      -0.16402860759555635
+    ],
+    "target": [
+      0,
+      0.149,
+      -0.276
+    ],
+    "dir": [
+      1,
+      0.12,
+      0.18
+    ],
+    "span": 0.365,
+    "exposure": 0.84,
+    "width": 850,
+    "height": 520,
+    "asset": "R03/windows/flex_stacker_right_lower_window",
+    "before_png_sha256": "0a841a150361d4ba4f7cff00eeacb08d01dd9995fe72057cd579adf930477837",
+    "after_png_sha256": "0d8b2f2aaa2c052e5b955b268da34237411586ac3052ab7053b0332e773bf49a"
+  },
+  {
+    "case": "pipette",
+    "eye": [
+      -0.36970999556403,
+      -0.01967736912146894,
+      0.705097360249529
+    ],
+    "target": [
+      -0.013,
+      -0.076,
+      0.048
+    ],
+    "dir": [
+      -0.95,
+      0.15,
+      1.75
+    ],
+    "span": 0.43,
+    "exposure": 0.84,
+    "width": 520,
+    "height": 690,
+    "asset": "R03/robot/flex_pipette_8ch",
+    "before_png_sha256": "1232f3c49c6f92f1422253619c227aade32353880e63516d1db2d539684dea94",
+    "after_png_sha256": "43a8b6d64743352110caefda5267c7429689f30d159d089941ab9b4cfc2fb8ab"
+  },
+  {
+    "case": "side-angle",
+    "eye": [
+      1.6640074195850048,
+      1.3529220774838013,
+      -0.8863756966406974
+    ],
+    "target": [
+      0.975,
+      1.16,
+      -1.286
+    ],
+    "dir": [
+      1,
+      0.28,
+      0.58
+    ],
+    "span": 0.47,
+    "exposure": 0.84,
+    "width": 850,
+    "height": 520,
+    "asset": "room",
+    "before_png_sha256": "79a99287c19917007232a62f0a9cdeda4e27406872f723be6039549308e30801",
+    "after_png_sha256": "67efeb7cbb932509dbfb88175aad07717dc4e451cde66d09c947c2bac2310f75"
+  },
+  {
+    "case": "side-face",
+    "eye": [
+      1.66881536068635,
+      1.2146907680343175,
+      -1.2235566175382284
+    ],
+    "target": [
+      0.975,
+      1.18,
+      -1.286
+    ],
+    "dir": [
+      1,
+      0.05,
+      0.09
+    ],
+    "span": 0.4,
+    "exposure": 0.84,
+    "width": 850,
+    "height": 520,
+    "asset": "room",
+    "before_png_sha256": "585904db0f9d5c92c5da5c4f3b23e2facafba6fcb45c622665822b81f9ec1bae",
+    "after_png_sha256": "e290d748a6c1f82bc832dae7a92d012d583486865c8396d42a813b357fca4364"
+  },
+  {
+    "case": "single",
+    "eye": [
+      0.35209669923160164,
+      -0.06209467285114342,
+      0.7037929931871116
+    ],
+    "target": [
+      -0.013,
+      -0.074,
+      0.049
+    ],
+    "dir": [
+      0.92,
+      0.03,
+      1.65
+    ],
+    "span": 0.43,
+    "exposure": 0.84,
+    "width": 520,
+    "height": 690,
+    "asset": "R03/robot/flex_pipette_single",
+    "before_png_sha256": "4a27079aca3530e915fca508da81fe0b89a8c89f3e912520256c6826efa67351",
+    "after_png_sha256": "7ccc0b167527cf1717f8a6cd7796e2ac49b1e2f083df8c9ebd244e606ca4aaeb"
+  },
+  {
+    "case": "standard",
+    "eye": [
+      0.12296714556710463,
+      0.17850705814448906,
+      0.23556027491433496
+    ],
+    "target": [
+      0.016,
+      -0.002,
+      -0.043
+    ],
+    "dir": [
+      0.48,
+      0.81,
+      1.25
+    ],
+    "span": 0.2,
+    "exposure": 0.84,
+    "width": 850,
+    "height": 520,
+    "asset": "R03/plates/flex_deck_tile_col_1",
+    "before_png_sha256": "d18b8e3b0a55fc28a3fea709c04f1d18d7794828e4ba605594e16702871102f6",
+    "after_png_sha256": "7aa802628007e223a1761ef238bb36a9470ea5772a73a38ce210c2b838fc1405"
+  },
+  {
+    "case": "temperature",
+    "eye": [
+      0.11733597505992019,
+      0.22387945791361535,
+      0.33027076838520886
+    ],
+    "target": [
+      -0.026,
+      -0.018,
+      -0.043
+    ],
+    "dir": [
+      0.48,
+      0.81,
+      1.25
+    ],
+    "span": 0.268,
+    "exposure": 0.84,
+    "width": 850,
+    "height": 520,
+    "asset": "R03/modules/temperature_module_v2_left",
+    "before_png_sha256": "33d667f81c6c0c88faedc8a7ae7ba49d585ddd3d4e13596f279e3132f96786c4",
+    "after_png_sha256": "67da369d4335db65de88de20f779b051d33433309481179bd5c365656d52afb9"
+  }
+]

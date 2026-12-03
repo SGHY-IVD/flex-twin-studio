@@ -1,0 +1,55 @@
+{
+  "placements": 51,
+  "frameTriangles": 12448,
+  "seatingContacts": [
+    {
+      "asset": "R03/modules/temperature_module_v2_left",
+      "slot": "D1",
+      "node": "CADDY_DECK_SOCKET_HEADS_R12",
+      "contactHeightMM": 0.0
+    },
+    {
+      "asset": "R03/modules/temperature_module_v2_left",
+      "slot": "C1",
+      "node": "CADDY_DECK_SOCKET_HEADS_R12",
+      "contactHeightMM": 0.0
+    },
+    {
+      "asset": "R03/modules/temperature_module_v2_left",
+      "slot": "B1",
+      "node": "CADDY_DECK_SOCKET_HEADS_R12",
+      "contactHeightMM": 0.0
+    },
+    {
+      "asset": "R03/modules/temperature_module_v2_left",
+      "slot": "A1",
+      "node": "CADDY_DECK_SOCKET_HEADS_R12",
+      "contactHeightMM": 0.0
+    },
+    {
+      "asset": "R03/modules/temperature_module_v2_right",
+      "slot": "D3",
+      "node": "CADDY_DECK_SOCKET_HEADS_R12",
+      "contactHeightMM": 0.0
+    },
+    {
+      "asset": "R03/modules/temperature_module_v2_right",
+      "slot": "C3",
+      "node": "CADDY_DECK_SOCKET_HEADS_R12",
+      "contactHeightMM": 0.0
+    },
+    {
+      "asset": "R03/modules/temperature_module_v2_right",
+      "slot": "B3",
+      "node": "CADDY_DECK_SOCKET_HEADS_R12",
+      "contactHeightMM": 0.0
+    },
+    {
+      "asset": "R03/modules/temperature_module_v2_right",
+      "slot": "A3",
+      "node": "CADDY_DECK_SOCKET_HEADS_R12",
+      "contactHeightMM": 0.0
+    }
+  ],
+  "intersections": []
+}

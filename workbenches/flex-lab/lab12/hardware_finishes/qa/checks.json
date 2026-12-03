@@ -1,0 +1,12 @@
+{
+  "reviewedGLBs": 129,
+  "changedByHardwareLayer": 28,
+  "changedPrimitivesByFinish": {
+    "silver": 70,
+    "black": 69,
+    "handle": 9,
+    "deck": 73
+  },
+  "geometryAndAnimation": "same nodes, clips and triangle membership in every input GLB",
+  "secondPassIdentical": true
+}

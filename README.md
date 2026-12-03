@@ -1,5 +1,7 @@
 # FLEX Twin Studio
 
+当前开发交接（R12.4）｜[阶段进度、离线复现与接手说明](docs/handoffs/FLEX_LAB_R12_4.md)
+
 FLEX Twin Studio is a clean-room digital-twin framework and static configuration workbench for Opentrons FLEX.
 
 Web demo target: `https://sghy-ivd.github.io/flex-twin-studio/`

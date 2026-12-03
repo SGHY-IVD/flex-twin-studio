@@ -298,6 +298,25 @@ def release_files(out, index):
     )
 
 
+def renderer_overlays():
+    from lab12.panels.prepare import prepare as panel_controls
+    from lab12.door.prepare import prepare as door_rig
+    from lab12.supports.prepare import prepare as supports_runtime
+    from lab12.lighting.prepare import prepare as lighting
+
+    from lab12.windows.prepare import prepare as view_windows
+    from lab12.startup.prepare import prepare as startup
+    from lab12.arrival.prepare import prepare as arrival
+    from lab12.arrival_lights.prepare import prepare as arrival_lights
+    from lab12.deck_config.backend import prepare as deck_config
+    from lab12.deck_hud.prepare import prepare as deck_hud
+    from lab12.deck_cue.prepare import prepare as deck_cue
+    from lab12.touch.prepare import prepare as touch_controls
+
+    return [door_rig, panel_controls, supports_runtime, lighting, view_windows, startup,
+            arrival, arrival_lights, deck_config, deck_hud, deck_cue, touch_controls]
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--base", type=Path, default=LAB / "lab11/out")
@@ -352,24 +371,7 @@ def main():
         )
     if a.models_only:
         return
-    from lab12.panels.prepare import prepare as panel_controls
-    from lab12.door.prepare import prepare as door_rig
-    from lab12.supports.prepare import prepare as supports_runtime
-    from lab12.lighting.prepare import prepare as lighting
-
-    from lab12.windows.prepare import prepare as view_windows
-    from lab12.startup.prepare import prepare as startup
-    from lab12.arrival.prepare import prepare as arrival
-    from lab12.arrival_lights.prepare import prepare as arrival_lights
-    from lab12.deck_config.backend import prepare as deck_config
-    from lab12.deck_hud.prepare import prepare as deck_hud
-    from lab12.deck_cue.prepare import prepare as deck_cue
-    from lab12.touch.prepare import prepare as touch_controls
-
-    stage = prepare_stage(
-        out, [door_rig, panel_controls, supports_runtime, lighting, view_windows, startup,
-              arrival, arrival_lights, deck_config, deck_hud, deck_cue, touch_controls]
-    )
+    stage = prepare_stage(out, renderer_overlays())
     fill_catalog(stage, index["assets"])
     hdr = base / "studio.hdr"
     if sha(hdr.read_bytes()) != index["studioHDRSha256"]:

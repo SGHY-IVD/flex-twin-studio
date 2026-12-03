@@ -1,0 +1,36 @@
+{
+  "title": "Flex 实验室 · 装配工作台 R12.4",
+  "catalog": 128,
+  "drawCalls": 2838,
+  "mode": "walk",
+  "placed": 8,
+  "three": "187",
+  "entry": "Flex_Lab_R12.html",
+  "sha256": "cba28325fd493a2b57ba1598ea223c78f5cfffe77ad9d521e0b0a4a0e38050a2",
+  "offline": true,
+  "deckDialogOpenedAndClosed": true,
+  "coverAndFrameStates": {
+    "initial": {
+      "frame": true,
+      "cover": true,
+      "thermocycler": false
+    },
+    "installed": {
+      "frame": true,
+      "cover": false,
+      "thermocycler": true
+    },
+    "afterReload": {
+      "frame": true,
+      "cover": false,
+      "thermocycler": true
+    },
+    "removed": {
+      "frame": true,
+      "cover": true,
+      "thermocycler": false
+    }
+  },
+  "externalRequests": [],
+  "pageErrors": []
+}
