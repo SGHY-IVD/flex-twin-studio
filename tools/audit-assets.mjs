@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 import fs from 'node:fs'
+import { createHash } from 'node:crypto'
+import { isDeepStrictEqual } from 'node:util'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { materialSlotSet } from './material-archetypes.mjs'
@@ -12,6 +14,10 @@ const quiet = args.has('--quiet')
 const semanticPrefixes = ['models/robots/', 'models/tools/', 'models/deck/']
 const allowedMaterialSlots = materialSlotSet()
 
+const stageRoot = path.join(repoRoot, 'workbenches/flex-lab/lab12')
+const deck = JSON.parse(fs.readFileSync(path.join(stageRoot, 'stage-assets.json'), 'utf8')).groups.deckFixtures
+const stageOnly = args.has('--deck-stage')
+
 const report = audit()
 if (json) console.log(JSON.stringify(report, null, 2))
 else print(report)
@@ -20,7 +26,7 @@ process.exitCode = report.errors.length === 0 ? 0 : 1
 function audit() {
   const errors = []
   const warnings = []
-  const assets = readAssets(errors).sort((a, b) => a.key.localeCompare(b.key))
+  const assets = readAssets(errors).filter(asset => !stageOnly || Object.hasOwn(deck.applicationAliases, asset.uri)).sort((a, b) => a.key.localeCompare(b.key))
   const registeredUris = new Set(assets.flatMap(asset => asset.uri == null ? [] : [asset.uri]))
   const seenKeys = new Set()
 
@@ -44,10 +50,15 @@ function audit() {
     }
 
     validateRoot(asset, glb, errors)
-    validateNames(asset, glb, strict ? errors : warnings)
+    if (Object.hasOwn(deck.applicationAliases, asset.uri)) validateStageAlias(asset, glb, absolute, errors)
+    else validateNames(asset, glb, strict ? errors : warnings)
   }
 
+  for (const uri of Object.keys(deck.applicationAliases)) {
+    if (!registeredUris.has(uri)) errors.push(makeIssue('registry', { key: '<stage>', uri }, 'Published deck alias is absent from device manifest.'))
+  }
   for (const uri of listModelGlbs()) {
+    if (stageOnly && !Object.hasOwn(deck.applicationAliases, uri)) continue
     if (!registeredUris.has(uri)) {
       const target = strict ? errors : warnings
       target.push(makeIssue('registry', { key: '<unregistered>', uri }, `GLB is not registered in a device asset manifest: assets/${uri}`))
@@ -55,6 +66,30 @@ function audit() {
   }
 
   return { strict, registeredAssets: assets.length, registeredGlbs: registeredUris.size, modelGlbs: listModelGlbs().length, errors, warnings }
+}
+
+// Accepted fixtures preserve public node/material identifiers used by downstream animations and palettes.
+// Validate the entire alias against its approved LOD, including binary data, before accepting those names.
+function validateStageAlias(asset, glb, absolute, errors) {
+  const name = deck.applicationAliases[asset.uri]
+  const source = path.join(stageRoot, 'deck_assets/GLB', name)
+  try {
+    const bytes = fs.readFileSync(source)
+    const hash = createHash('sha256').update(bytes).digest('hex')
+    if (hash !== deck.approval.productSHA256[name]) throw Error('Source differs from approved product')
+    const expected = readGlbJson(source)
+    const root = expected.nodes[expected.scenes[expected.scene].nodes[0]]
+    const children = root.children
+    root.children = [expected.nodes.length]
+    expected.nodes.push({ name: 'REGISTERED_TILE_ASSEMBLY', translation: [.004212, 0, -.005212], children })
+    const actual = fs.readFileSync(absolute)
+    const binChunk = buffer => buffer.subarray(20 + buffer.readUInt32LE(12))
+    if (!isDeepStrictEqual(expected, glb) || !binChunk(bytes).equals(binChunk(actual))) {
+      throw Error('Model differs from the registered LOD1 or its application placement')
+    }
+  } catch (error) {
+    errors.push(makeIssue('stage', asset, error.message))
+  }
 }
 
 function readAssets(errors) {

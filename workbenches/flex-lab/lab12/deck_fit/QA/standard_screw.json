@@ -1,0 +1,44 @@
+{
+  "units": "mm",
+  "host": {
+    "Flex_Bare_Host_LOD0": {
+      "brushedSeatTriangles": 2085
+    },
+    "Flex_Bare_Host_LOD1": {
+      "brushedSeatTriangles": 2085
+    }
+  },
+  "caddy": {
+    "Flex_Heater_Shaker_GEN1_LOD0": {
+      "tip": -16.98,
+      "headTop": -1.45
+    },
+    "Flex_Heater_Shaker_GEN1_LOD1": {
+      "tip": -16.98,
+      "headTop": -1.45
+    },
+    "Flex_Temperature_GEN2_LOD0": {
+      "tip": -16.98,
+      "headTop": -1.45
+    },
+    "Flex_Temperature_GEN2_LOD1": {
+      "tip": -16.98,
+      "headTop": -1.45
+    },
+    "Flex_Heater_Shaker_GEN1_Caddy_LOD0": {
+      "tip": -16.98,
+      "headTop": -1.45
+    },
+    "Flex_Heater_Shaker_GEN1_Caddy_LOD1": {
+      "tip": -16.98,
+      "headTop": -1.45
+    }
+  },
+  "screw": {
+    "headBearing": -4.98,
+    "underHeadLength": 12,
+    "socketDepth": 2.15,
+    "receiverExit": -15.2,
+    "tipBeyondReceiver": 1.78
+  }
+}

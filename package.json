@@ -12,6 +12,7 @@
     "build": "tsc -b && vite build && vite build --config vite.main.config.ts",
     "preview:web": "node tools/preview-dist.cjs",
     "test": "node tools/run-tests.mjs",
+    "assets:verify:stage": "python3 workbenches/flex-lab/lab12/acceptance/check.py",
     "assets:inspect": "node tools/inspect-assets.mjs",
     "assets:inspect:write": "node tools/inspect-assets.mjs --write",
     "assets:anchors": "node tools/generate-anchor-catalog.mjs",

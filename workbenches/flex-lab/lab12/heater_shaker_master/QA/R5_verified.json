@@ -1,0 +1,32 @@
+{
+  "nodes": 126,
+  "meshObjects": 92,
+  "triangles": 151792,
+  "nativeActionChannels": 5,
+  "morphObjects": [
+    "CADDY_SWITCH_ACTUATOR_MESH",
+    "CADDY_SWITCH_CONTACT_FOOT_R12",
+    "CADDY_SWITCH_LEVER_MESH",
+    "R125_CADDY_POWER_SYMBOL"
+  ],
+  "linkedLibrary": {
+    "Flex_Temperature_Materials.blend": "//Flex_Temperature_Materials.blend"
+  },
+  "appearance": {
+    "packedImages": 16,
+    "materialPaletteBindings": 42,
+    "primitiveMaterialSlots": 137,
+    "variantBindings": 68
+  },
+  "maxErrorByField": {
+    "POSITION": 0,
+    "NORMAL": 0,
+    "TEXCOORD_0": 0,
+    "TEXCOORD_1": 0,
+    "morph POSITION": 0,
+    "morph NORMAL": 0,
+    "action time (s)": 0,
+    "action values": 0,
+    "object local transform": 4.0292738034963804e-09
+  }
+}

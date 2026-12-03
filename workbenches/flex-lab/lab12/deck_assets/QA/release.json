@@ -1,0 +1,989 @@
+{
+  "units": "mm",
+  "assets": {
+    "Flex_Wide_Tile_Col1": {
+      "authoring": "Blender/Flex_Wide_Tile_Col1.blend",
+      "sourceSHA256": "2653bbf5035c99a7b2b11f53803a811bea35a7df1299c28a64860deadccf8496",
+      "products": [
+        {
+          "path": "GLB/Flex_Wide_Tile_Col1_LOD0.glb",
+          "bytes": 908032,
+          "sha256": "2d0a2ce456cafb973855d6e0bfaaa06b9c73ee6cbab31e4cd564c44958054968",
+          "triangles": 22750,
+          "primitives": 13
+        },
+        {
+          "path": "GLB/Flex_Wide_Tile_Col1_LOD1.glb",
+          "bytes": 672972,
+          "sha256": "8796de2269975f4293fea1e4131c8c36e84170a07ed725d759c97328033550a6",
+          "triangles": 17279,
+          "primitives": 13
+        }
+      ]
+    },
+    "Flex_Short_Tile_Col2": {
+      "authoring": "Blender/Flex_Short_Tile_Col2.blend",
+      "sourceSHA256": "b20b5c57cbf74d38340705be4d40e033e7c4a8416d0e2506756e7b496be093e9",
+      "products": [
+        {
+          "path": "GLB/Flex_Short_Tile_Col2_LOD0.glb",
+          "bytes": 948436,
+          "sha256": "b172aa79b629efd60230d6548a2d8e2eac011c0b7d185faa0d780aaadec01caa",
+          "triangles": 23896,
+          "primitives": 13
+        },
+        {
+          "path": "GLB/Flex_Short_Tile_Col2_LOD1.glb",
+          "bytes": 707452,
+          "sha256": "72e7178666caf5365835e7cee831c5063d3b8f92046253d3c17032d027615247",
+          "triangles": 18234,
+          "primitives": 13
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col3": {
+      "authoring": "Blender/Flex_Wide_Tile_Col3.blend",
+      "sourceSHA256": "db72ac1d53f693097245c9410f8469f8efbe279c4ee6bda9e0d899b41c928f6c",
+      "products": [
+        {
+          "path": "GLB/Flex_Wide_Tile_Col3_LOD0.glb",
+          "bytes": 909428,
+          "sha256": "8818cf8fa1a88d73cfa1b88586cc4feffbfb8158bf4edce5604d9f1141b9a91e",
+          "triangles": 22762,
+          "primitives": 13
+        },
+        {
+          "path": "GLB/Flex_Wide_Tile_Col3_LOD1.glb",
+          "bytes": 673608,
+          "sha256": "aa6ed4066629fe0f45b80a480d74c0c9e52e1d438898f1ff01d47cbf8c14d661",
+          "triangles": 17284,
+          "primitives": 13
+        }
+      ]
+    },
+    "Flex_A1_Expansion_Cover": {
+      "authoring": "Blender/Flex_A1_Expansion_Cover.blend",
+      "sourceSHA256": "67d0297bc54e392a8a3b65e245d988efdb8c994243d852e7a2345266e2dc7123",
+      "products": [
+        {
+          "path": "GLB/Flex_A1_Expansion_Cover_LOD0.glb",
+          "bytes": 153080,
+          "sha256": "b89ab5f278216c2723fa6902c2de4fd9d8eb7191820305f6b3565f2ff756c1d3",
+          "triangles": 5524,
+          "primitives": 3
+        },
+        {
+          "path": "GLB/Flex_A1_Expansion_Cover_LOD1.glb",
+          "bytes": 106160,
+          "sha256": "06d349962f67908ac484f8371f4a6537d654daf245585c1174a5bd59295f9e84",
+          "triangles": 2390,
+          "primitives": 3
+        }
+      ]
+    }
+  },
+  "placements": {
+    "LOD0": [
+      {
+        "slot": "D1",
+        "col": 1,
+        "translationM": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          -101.75,
+          145.25
+        ]
+      },
+      {
+        "slot": "C1",
+        "col": 1,
+        "translationM": [
+          0.0,
+          0.0,
+          -0.107
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          -101.75,
+          145.25
+        ]
+      },
+      {
+        "slot": "B1",
+        "col": 1,
+        "translationM": [
+          0.0,
+          0.0,
+          -0.214
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          -101.75,
+          145.25
+        ]
+      },
+      {
+        "slot": "A1",
+        "col": 1,
+        "translationM": [
+          0.0,
+          0.0,
+          -0.321
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          -101.75,
+          145.25
+        ]
+      },
+      {
+        "slot": "D2",
+        "col": 2,
+        "translationM": [
+          0.164,
+          0.0,
+          -0.0
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          147.0,
+          309.0
+        ]
+      },
+      {
+        "slot": "C2",
+        "col": 2,
+        "translationM": [
+          0.164,
+          0.0,
+          -0.107
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          147.0,
+          309.0
+        ]
+      },
+      {
+        "slot": "B2",
+        "col": 2,
+        "translationM": [
+          0.164,
+          0.0,
+          -0.214
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          147.0,
+          309.0
+        ]
+      },
+      {
+        "slot": "A2",
+        "col": 2,
+        "translationM": [
+          0.164,
+          0.0,
+          -0.321
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          147.0,
+          309.0
+        ]
+      },
+      {
+        "slot": "D3",
+        "col": 3,
+        "translationM": [
+          0.328,
+          0.0,
+          -0.0
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          310.75,
+          557.75
+        ]
+      },
+      {
+        "slot": "C3",
+        "col": 3,
+        "translationM": [
+          0.328,
+          0.0,
+          -0.107
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          310.75,
+          557.75
+        ]
+      },
+      {
+        "slot": "B3",
+        "col": 3,
+        "translationM": [
+          0.328,
+          0.0,
+          -0.214
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          310.75,
+          557.75
+        ]
+      },
+      {
+        "slot": "A3",
+        "col": 3,
+        "translationM": [
+          0.328,
+          0.0,
+          -0.321
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          310.75,
+          557.75
+        ]
+      }
+    ],
+    "LOD1": [
+      {
+        "slot": "D1",
+        "col": 1,
+        "translationM": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          -101.75,
+          145.25
+        ]
+      },
+      {
+        "slot": "C1",
+        "col": 1,
+        "translationM": [
+          0.0,
+          0.0,
+          -0.107
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          -101.75,
+          145.25
+        ]
+      },
+      {
+        "slot": "B1",
+        "col": 1,
+        "translationM": [
+          0.0,
+          0.0,
+          -0.214
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          -101.75,
+          145.25
+        ]
+      },
+      {
+        "slot": "A1",
+        "col": 1,
+        "translationM": [
+          0.0,
+          0.0,
+          -0.321
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          -101.75,
+          145.25
+        ]
+      },
+      {
+        "slot": "D2",
+        "col": 2,
+        "translationM": [
+          0.164,
+          0.0,
+          -0.0
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          147.0,
+          309.0
+        ]
+      },
+      {
+        "slot": "C2",
+        "col": 2,
+        "translationM": [
+          0.164,
+          0.0,
+          -0.107
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          147.0,
+          309.0
+        ]
+      },
+      {
+        "slot": "B2",
+        "col": 2,
+        "translationM": [
+          0.164,
+          0.0,
+          -0.214
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          147.0,
+          309.0
+        ]
+      },
+      {
+        "slot": "A2",
+        "col": 2,
+        "translationM": [
+          0.164,
+          0.0,
+          -0.321
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          147.0,
+          309.0
+        ]
+      },
+      {
+        "slot": "D3",
+        "col": 3,
+        "translationM": [
+          0.328,
+          0.0,
+          -0.0
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          310.75,
+          557.75
+        ]
+      },
+      {
+        "slot": "C3",
+        "col": 3,
+        "translationM": [
+          0.328,
+          0.0,
+          -0.107
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          310.75,
+          557.75
+        ]
+      },
+      {
+        "slot": "B3",
+        "col": 3,
+        "translationM": [
+          0.328,
+          0.0,
+          -0.214
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          310.75,
+          557.75
+        ]
+      },
+      {
+        "slot": "A3",
+        "col": 3,
+        "translationM": [
+          0.328,
+          0.0,
+          -0.321
+        ],
+        "maxWorkspaceErrorMm": 6.079673767089844e-06,
+        "xRangeMm": [
+          310.75,
+          557.75
+        ]
+      }
+    ]
+  },
+  "mounts": {
+    "Flex_Wide_Tile_Col1_LOD0/hostLOD0/D1": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": -97.0,
+          "zMm": -43.0,
+          "axisOffsetMm": 1.3e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 140.5,
+          "zMm": -43.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col1_LOD0/hostLOD0/C1": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": -97.0,
+          "zMm": -150.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 140.5,
+          "zMm": -150.0,
+          "axisOffsetMm": 1.5e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col1_LOD0/hostLOD0/B1": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": -97.0,
+          "zMm": -257.0,
+          "axisOffsetMm": 1.3e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 140.5,
+          "zMm": -257.0,
+          "axisOffsetMm": 1.5e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col1_LOD0/hostLOD0/A1": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": -97.0,
+          "zMm": -364.0,
+          "axisOffsetMm": 1.3e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 140.5,
+          "zMm": -364.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Short_Tile_Col2_LOD0/hostLOD0/D2": {
+      "outerLengthMm": 162.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 151.5,
+          "zMm": -43.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 304.5,
+          "zMm": -43.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Short_Tile_Col2_LOD0/hostLOD0/C2": {
+      "outerLengthMm": 162.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 151.5,
+          "zMm": -150.0,
+          "axisOffsetMm": 1.5e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 304.5,
+          "zMm": -150.0,
+          "axisOffsetMm": 1.5e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Short_Tile_Col2_LOD0/hostLOD0/B2": {
+      "outerLengthMm": 162.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 151.5,
+          "zMm": -257.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 304.5,
+          "zMm": -257.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Short_Tile_Col2_LOD0/hostLOD0/A2": {
+      "outerLengthMm": 162.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 151.5,
+          "zMm": -364.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 304.5,
+          "zMm": -364.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col3_LOD0/hostLOD0/D3": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 315.5,
+          "zMm": -43.0,
+          "axisOffsetMm": 1.7e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 553.0,
+          "zMm": -43.0,
+          "axisOffsetMm": 2.1e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col3_LOD0/hostLOD0/C3": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 315.5,
+          "zMm": -150.0,
+          "axisOffsetMm": 1.8e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 553.0,
+          "zMm": -150.0,
+          "axisOffsetMm": 2.2e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col3_LOD0/hostLOD0/B3": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 315.5,
+          "zMm": -257.0,
+          "axisOffsetMm": 1.7e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 553.0,
+          "zMm": -257.0,
+          "axisOffsetMm": 2.1e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col3_LOD0/hostLOD0/A3": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 315.5,
+          "zMm": -364.0,
+          "axisOffsetMm": 1.7e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 553.0,
+          "zMm": -364.0,
+          "axisOffsetMm": 2.1e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col1_LOD1/hostLOD1/D1": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": -97.0,
+          "zMm": -43.0,
+          "axisOffsetMm": 1.3e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 140.5,
+          "zMm": -43.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col1_LOD1/hostLOD1/C1": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": -97.0,
+          "zMm": -150.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 140.5,
+          "zMm": -150.0,
+          "axisOffsetMm": 1.5e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col1_LOD1/hostLOD1/B1": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": -97.0,
+          "zMm": -257.0,
+          "axisOffsetMm": 1.3e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 140.5,
+          "zMm": -257.0,
+          "axisOffsetMm": 1.5e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col1_LOD1/hostLOD1/A1": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": -97.0,
+          "zMm": -364.0,
+          "axisOffsetMm": 1.3e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 140.5,
+          "zMm": -364.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Short_Tile_Col2_LOD1/hostLOD1/D2": {
+      "outerLengthMm": 162.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 151.5,
+          "zMm": -43.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 304.5,
+          "zMm": -43.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Short_Tile_Col2_LOD1/hostLOD1/C2": {
+      "outerLengthMm": 162.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 151.5,
+          "zMm": -150.0,
+          "axisOffsetMm": 1.5e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 304.5,
+          "zMm": -150.0,
+          "axisOffsetMm": 1.5e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Short_Tile_Col2_LOD1/hostLOD1/B2": {
+      "outerLengthMm": 162.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 151.5,
+          "zMm": -257.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 304.5,
+          "zMm": -257.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Short_Tile_Col2_LOD1/hostLOD1/A2": {
+      "outerLengthMm": 162.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 151.5,
+          "zMm": -364.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 304.5,
+          "zMm": -364.0,
+          "axisOffsetMm": 1.4e-05,
+          "projectedBearingWidthMm": 9.0,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col3_LOD1/hostLOD1/D3": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 315.5,
+          "zMm": -43.0,
+          "axisOffsetMm": 1.7e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 553.0,
+          "zMm": -43.0,
+          "axisOffsetMm": 2.1e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col3_LOD1/hostLOD1/C3": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 315.5,
+          "zMm": -150.0,
+          "axisOffsetMm": 1.8e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 553.0,
+          "zMm": -150.0,
+          "axisOffsetMm": 2.2e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col3_LOD1/hostLOD1/B3": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 315.5,
+          "zMm": -257.0,
+          "axisOffsetMm": 1.7e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 553.0,
+          "zMm": -257.0,
+          "axisOffsetMm": 2.1e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    },
+    "Flex_Wide_Tile_Col3_LOD1/hostLOD1/A3": {
+      "outerLengthMm": 247.0,
+      "endsByIncreasingX": [
+        {
+          "xMm": 315.5,
+          "zMm": -364.0,
+          "axisOffsetMm": 1.7e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        },
+        {
+          "xMm": 553.0,
+          "zMm": -364.0,
+          "axisOffsetMm": 2.1e-05,
+          "projectedBearingWidthMm": 9.25,
+          "deckHeightMm": 0.0,
+          "bearingDepthMm": 6.0,
+          "verticalGapMm": 0.20000000000000018
+        }
+      ]
+    }
+  },
+  "dependencies": {
+    "workbenches/flex-lab/lab12/deck_assets/Blender/Flex_Deck_Finishes.blend": "ea68972d397f33a7f8f9f7b768b8aa352eafe596c82789bf97c359a292cc03c2",
+    "workbenches/flex-lab/lab12/caddies/Flex_Deck_Socket_Head.glb": "caf494d5f4c529438e07463b0416897cdd2d47233bd4fe9bc224efb11a1a0232",
+    "assets/material-archetypes/flex-paint-palettes.json": "03ad4bebfff506846710fa8cf6f9dc3b656187a49ddeb8530152fac4569d1319",
+    "shared-data/deck/definitions/5/ot3_standard.json": "5cd5198d5321751470152b3486b99baef522c9741cb0a3878857e0f1f84d2683",
+    "workbenches/flex-lab/lab12/bare_host/QA/receiver-pattern.json": "210598930e0de3c4d5cb5aa95bac7447ce31797b4a5d14b26eddde1aec0ab5a9",
+    "workbenches/flex-lab/lab12/frame_alignment/measured-profiles.json": "4ba01a514050b9980da0031fe2be3dcb32133e75015c7eee027d7b27d4165139"
+  }
+}

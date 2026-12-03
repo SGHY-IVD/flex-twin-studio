@@ -1,0 +1,164 @@
+{
+  "Flex_Wide_Tile_Col1": {
+    "bytes": 1181584,
+    "trianglesInstanced": 22758,
+    "geometryToHost": [
+      {
+        "slot": "D1",
+        "hostLOD": 0,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "C1",
+        "hostLOD": 0,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "B1",
+        "hostLOD": 0,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "A1",
+        "hostLOD": 0,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "D1",
+        "hostLOD": 1,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "C1",
+        "hostLOD": 1,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "B1",
+        "hostLOD": 1,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "A1",
+        "hostLOD": 1,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      }
+    ]
+  },
+  "Flex_Short_Tile_Col2": {
+    "bytes": 1230736,
+    "trianglesInstanced": 23899,
+    "geometryToHost": [
+      {
+        "slot": "D2",
+        "hostLOD": 0,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "C2",
+        "hostLOD": 0,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "B2",
+        "hostLOD": 0,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "A2",
+        "hostLOD": 0,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "D2",
+        "hostLOD": 1,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "C2",
+        "hostLOD": 1,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "B2",
+        "hostLOD": 1,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "A2",
+        "hostLOD": 1,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      }
+    ]
+  },
+  "Flex_Wide_Tile_Col3": {
+    "bytes": 1490720,
+    "trianglesInstanced": 22762,
+    "geometryToHost": [
+      {
+        "slot": "D3",
+        "hostLOD": 0,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "C3",
+        "hostLOD": 0,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "B3",
+        "hostLOD": 0,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "A3",
+        "hostLOD": 0,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "D3",
+        "hostLOD": 1,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "C3",
+        "hostLOD": 1,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "B3",
+        "hostLOD": 1,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      },
+      {
+        "slot": "A3",
+        "hostLOD": 1,
+        "underframeMeshClearanceMm": 0.0795,
+        "maxWorkAreaErrorMm": 6e-06
+      }
+    ]
+  }
+}

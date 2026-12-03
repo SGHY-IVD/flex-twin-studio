@@ -1,68 +1,1382 @@
 {
   "schemaVersion": 1,
   "generatedBy": "tools/generate-anchor-catalog.mjs",
-  "generatedAt": "2026-06-20T12:24:10.747Z",
+  "generatedAt": "2026-12-03T20:41:54.962Z",
   "sourceRoot": "assets/models",
   "assets": [
     {
       "uri": "models/deck/flex_deck_tile_col_1.glb",
       "profile": "deck",
       "rootNodeName": "FLEX_DECK_TILE_COL_1",
-      "source": "unavailable",
-      "assetMetadata": {},
-      "anchorGroups": [],
+      "source": "glb-extras",
+      "assetMetadata": {
+        "fdt_anchor_schema_version": 2,
+        "fdt_asset_kind": "fixture",
+        "fdt_authoring_status": "visual-review",
+        "fdt_column": "all four rows within the selected column",
+        "fdt_fixture_ids": "singleLeftSlot,magneticBlockV1",
+        "fdt_material_archetype": "deck-fixture",
+        "fdt_material_revision": "R06",
+        "fdt_official_source": "opentrons@v10.1.0/shared-data/deck/definitions/5/ot3_standard.json",
+        "fdt_placement": "cutout-local X right, Y rear, Z up; native meters",
+        "fdt_position_mm": "0,0,0",
+        "fdt_role": "Standard left deck plate",
+        "fdt_source": "project-defined",
+        "fdt_template_version": "R03",
+        "fdt_visual_model_key": "Flex_Wide_Tile_Col1",
+        "fdt_visual_model_version": 1
+      },
+      "anchorGroups": [
+        {
+          "name": "ADDRESSABLE_AREA_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 5,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "CUTOUT_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 1,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "FRAME_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 1,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "MODULE_PLACEMENT_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 5,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "STAGING_OR_TRASH_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 0,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "TILE_REPLACEMENT_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 1,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        }
+      ],
       "summary": {
-        "anchorCount": 0,
-        "anchorGroupCount": 0,
-        "frameAnchorCount": 0,
+        "anchorCount": 13,
+        "anchorGroupCount": 6,
+        "frameAnchorCount": 1,
         "wellAnchorCount": 0,
         "stackAnchorCount": 0,
         "gripperAnchorCount": 0,
-        "explicitPositionCount": 0,
+        "explicitPositionCount": 13,
         "generatedFromOfficialData": false,
         "missingRequiredGroups": []
       },
-      "anchors": []
+      "anchors": [
+        {
+          "id": "addressable:area:work:slot:center",
+          "nodeName": "WORK_SLOT_CENTER_ANCHOR",
+          "role": "slot_extent",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 64,
+            "y": 43,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample D1",
+            "fdt_position_mm": "64,43,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D1",
+            "fdt_target_key_template": "{row}1",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleLeftSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D1"
+        },
+        {
+          "id": "addressable:area:work:slot:front:right",
+          "nodeName": "WORK_SLOT_FRONT_RIGHT_ANCHOR",
+          "role": "slot_extent",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 128,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample D1",
+            "fdt_position_mm": "128,0,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D1",
+            "fdt_target_key_template": "{row}1",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleLeftSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D1"
+        },
+        {
+          "id": "addressable:area:work:slot:opposite:corner",
+          "nodeName": "WORK_SLOT_OPPOSITE_CORNER_ANCHOR",
+          "role": "slot_limits",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 128,
+            "y": 86,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot_limits",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "offset + boundingBox; sample D1",
+            "fdt_position_mm": "128,86,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D1",
+            "fdt_target_key_template": "{row}1",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleLeftSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D1"
+        },
+        {
+          "id": "addressable:area:work:slot:origin",
+          "nodeName": "WORK_SLOT_ORIGIN_ANCHOR",
+          "role": "slot",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot",
+            "fdt_source": "official-shared-data",
+            "fdt_evidence": "official-deck-definition-v5",
+            "fdt_definition": "locations.addressableAreas[].offsetFromCutoutFixture; sample D1",
+            "fdt_position_mm": "0,0,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D1",
+            "fdt_target_key_template": "{row}1",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleLeftSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D1"
+        },
+        {
+          "id": "addressable:area:work:slot:rear:left",
+          "nodeName": "WORK_SLOT_REAR_LEFT_ANCHOR",
+          "role": "slot_extent",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 86,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample D1",
+            "fdt_position_mm": "0,86,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D1",
+            "fdt_target_key_template": "{row}1",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleLeftSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D1"
+        },
+        {
+          "id": "cutout:deck:mount",
+          "nodeName": "DECK_MOUNT_ANCHOR",
+          "role": "installation_origin",
+          "group": "CUTOUT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "installation_origin",
+            "fdt_source": "official-shared-data",
+            "fdt_evidence": "official-deck-definition-v5",
+            "fdt_definition": "locations.cutouts position plus plate-local zero",
+            "fdt_position_mm": "0,0,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "cutout",
+            "fdt_target_key_template": "cutout{row}1",
+            "fdt_units": "meters_from_mm"
+          },
+          "targetKind": "cutout"
+        },
+        {
+          "id": "frame:asset:origin",
+          "nodeName": "ASSET_ORIGIN_ANCHOR",
+          "role": "asset_origin",
+          "group": "FRAME_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_source": "asset-root",
+            "fdt_role": "asset_origin",
+            "fdt_position_mm": "0.00000,0.00000,0.00000"
+          }
+        },
+        {
+          "id": "module:placement:magnetic:block:center",
+          "nodeName": "MAGNETIC_BLOCK_CENTER_ANCHOR",
+          "role": "magneticBlock_extent",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 64,
+            "y": 43,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample magneticBlockV1D1",
+            "fdt_position_mm": "64,43,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D1",
+            "fdt_target_key_template": "magneticBlockV1{row}1",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D1"
+        },
+        {
+          "id": "module:placement:magnetic:block:front:right",
+          "nodeName": "MAGNETIC_BLOCK_FRONT_RIGHT_ANCHOR",
+          "role": "magneticBlock_extent",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 128,
+            "y": 0,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample magneticBlockV1D1",
+            "fdt_position_mm": "128,0,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D1",
+            "fdt_target_key_template": "magneticBlockV1{row}1",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D1"
+        },
+        {
+          "id": "module:placement:magnetic:block:opposite:corner",
+          "nodeName": "MAGNETIC_BLOCK_OPPOSITE_CORNER_ANCHOR",
+          "role": "magneticBlock_limits",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 128,
+            "y": 86,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock_limits",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "offset + boundingBox; sample magneticBlockV1D1",
+            "fdt_position_mm": "128,86,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D1",
+            "fdt_target_key_template": "magneticBlockV1{row}1",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D1"
+        },
+        {
+          "id": "module:placement:magnetic:block:origin",
+          "nodeName": "MAGNETIC_BLOCK_ORIGIN_ANCHOR",
+          "role": "magneticBlock",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock",
+            "fdt_source": "official-shared-data",
+            "fdt_evidence": "official-deck-definition-v5",
+            "fdt_definition": "locations.addressableAreas[].offsetFromCutoutFixture; sample magneticBlockV1D1",
+            "fdt_position_mm": "0,0,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D1",
+            "fdt_target_key_template": "magneticBlockV1{row}1",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D1"
+        },
+        {
+          "id": "module:placement:magnetic:block:rear:left",
+          "nodeName": "MAGNETIC_BLOCK_REAR_LEFT_ANCHOR",
+          "role": "magneticBlock_extent",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 86,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample magneticBlockV1D1",
+            "fdt_position_mm": "0,86,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D1",
+            "fdt_target_key_template": "magneticBlockV1{row}1",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D1"
+        },
+        {
+          "id": "tile:replacement:tile:replacement",
+          "nodeName": "TILE_REPLACEMENT_ANCHOR",
+          "role": "swap_cutout",
+          "group": "TILE_REPLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "swap_cutout",
+            "fdt_source": "official-shared-data",
+            "fdt_evidence": "official-deck-definition-v5",
+            "fdt_definition": "cutoutFixtures[].mayMountTo; replacement root",
+            "fdt_position_mm": "0,0,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "cutout",
+            "fdt_target_key_template": "cutout{row}1",
+            "fdt_units": "meters_from_mm"
+          },
+          "targetKind": "cutout"
+        }
+      ]
     },
     {
       "uri": "models/deck/flex_deck_tile_col_2.glb",
       "profile": "deck",
       "rootNodeName": "FLEX_DECK_TILE_COL_2",
-      "source": "unavailable",
-      "assetMetadata": {},
-      "anchorGroups": [],
+      "source": "glb-extras",
+      "assetMetadata": {
+        "fdt_anchor_schema_version": 2,
+        "fdt_asset_kind": "fixture",
+        "fdt_authoring_status": "visual-review",
+        "fdt_column": "all four rows within the selected column",
+        "fdt_fixture_ids": "singleCenterSlot,magneticBlockV1",
+        "fdt_material_archetype": "deck-fixture",
+        "fdt_material_revision": "R06",
+        "fdt_official_source": "opentrons@v10.1.0/shared-data/deck/definitions/5/ot3_standard.json",
+        "fdt_placement": "cutout-local X right, Y rear, Z up; native meters",
+        "fdt_position_mm": "0,0,0",
+        "fdt_role": "Standard center deck plate",
+        "fdt_source": "project-defined",
+        "fdt_template_version": "R03",
+        "fdt_visual_model_key": "Flex_Short_Tile_Col2",
+        "fdt_visual_model_version": 1
+      },
+      "anchorGroups": [
+        {
+          "name": "ADDRESSABLE_AREA_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 5,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "CUTOUT_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 1,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "FRAME_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 1,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "MODULE_PLACEMENT_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 5,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "STAGING_OR_TRASH_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 0,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "TILE_REPLACEMENT_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 1,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        }
+      ],
       "summary": {
-        "anchorCount": 0,
-        "anchorGroupCount": 0,
-        "frameAnchorCount": 0,
+        "anchorCount": 13,
+        "anchorGroupCount": 6,
+        "frameAnchorCount": 1,
         "wellAnchorCount": 0,
         "stackAnchorCount": 0,
         "gripperAnchorCount": 0,
-        "explicitPositionCount": 0,
+        "explicitPositionCount": 13,
         "generatedFromOfficialData": false,
         "missingRequiredGroups": []
       },
-      "anchors": []
+      "anchors": [
+        {
+          "id": "addressable:area:work:slot:center",
+          "nodeName": "WORK_SLOT_CENTER_ANCHOR",
+          "role": "slot_extent",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 64,
+            "y": 43,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample D2",
+            "fdt_position_mm": "64,43,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D2",
+            "fdt_target_key_template": "{row}2",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleCenterSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D2"
+        },
+        {
+          "id": "addressable:area:work:slot:front:right",
+          "nodeName": "WORK_SLOT_FRONT_RIGHT_ANCHOR",
+          "role": "slot_extent",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 128,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample D2",
+            "fdt_position_mm": "128,0,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D2",
+            "fdt_target_key_template": "{row}2",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleCenterSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D2"
+        },
+        {
+          "id": "addressable:area:work:slot:opposite:corner",
+          "nodeName": "WORK_SLOT_OPPOSITE_CORNER_ANCHOR",
+          "role": "slot_limits",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 128,
+            "y": 86,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot_limits",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "offset + boundingBox; sample D2",
+            "fdt_position_mm": "128,86,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D2",
+            "fdt_target_key_template": "{row}2",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleCenterSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D2"
+        },
+        {
+          "id": "addressable:area:work:slot:origin",
+          "nodeName": "WORK_SLOT_ORIGIN_ANCHOR",
+          "role": "slot",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot",
+            "fdt_source": "official-shared-data",
+            "fdt_evidence": "official-deck-definition-v5",
+            "fdt_definition": "locations.addressableAreas[].offsetFromCutoutFixture; sample D2",
+            "fdt_position_mm": "0,0,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D2",
+            "fdt_target_key_template": "{row}2",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleCenterSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D2"
+        },
+        {
+          "id": "addressable:area:work:slot:rear:left",
+          "nodeName": "WORK_SLOT_REAR_LEFT_ANCHOR",
+          "role": "slot_extent",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 86,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample D2",
+            "fdt_position_mm": "0,86,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D2",
+            "fdt_target_key_template": "{row}2",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleCenterSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D2"
+        },
+        {
+          "id": "cutout:deck:mount",
+          "nodeName": "DECK_MOUNT_ANCHOR",
+          "role": "installation_origin",
+          "group": "CUTOUT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "installation_origin",
+            "fdt_source": "official-shared-data",
+            "fdt_evidence": "official-deck-definition-v5",
+            "fdt_definition": "locations.cutouts position plus plate-local zero",
+            "fdt_position_mm": "0,0,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "cutout",
+            "fdt_target_key_template": "cutout{row}2",
+            "fdt_units": "meters_from_mm"
+          },
+          "targetKind": "cutout"
+        },
+        {
+          "id": "frame:asset:origin",
+          "nodeName": "ASSET_ORIGIN_ANCHOR",
+          "role": "asset_origin",
+          "group": "FRAME_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_source": "asset-root",
+            "fdt_role": "asset_origin",
+            "fdt_position_mm": "0.00000,0.00000,0.00000"
+          }
+        },
+        {
+          "id": "module:placement:magnetic:block:center",
+          "nodeName": "MAGNETIC_BLOCK_CENTER_ANCHOR",
+          "role": "magneticBlock_extent",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 64,
+            "y": 43,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample magneticBlockV1D2",
+            "fdt_position_mm": "64,43,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D2",
+            "fdt_target_key_template": "magneticBlockV1{row}2",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D2"
+        },
+        {
+          "id": "module:placement:magnetic:block:front:right",
+          "nodeName": "MAGNETIC_BLOCK_FRONT_RIGHT_ANCHOR",
+          "role": "magneticBlock_extent",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 128,
+            "y": 0,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample magneticBlockV1D2",
+            "fdt_position_mm": "128,0,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D2",
+            "fdt_target_key_template": "magneticBlockV1{row}2",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D2"
+        },
+        {
+          "id": "module:placement:magnetic:block:opposite:corner",
+          "nodeName": "MAGNETIC_BLOCK_OPPOSITE_CORNER_ANCHOR",
+          "role": "magneticBlock_limits",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 128,
+            "y": 86,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock_limits",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "offset + boundingBox; sample magneticBlockV1D2",
+            "fdt_position_mm": "128,86,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D2",
+            "fdt_target_key_template": "magneticBlockV1{row}2",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D2"
+        },
+        {
+          "id": "module:placement:magnetic:block:origin",
+          "nodeName": "MAGNETIC_BLOCK_ORIGIN_ANCHOR",
+          "role": "magneticBlock",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock",
+            "fdt_source": "official-shared-data",
+            "fdt_evidence": "official-deck-definition-v5",
+            "fdt_definition": "locations.addressableAreas[].offsetFromCutoutFixture; sample magneticBlockV1D2",
+            "fdt_position_mm": "0,0,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D2",
+            "fdt_target_key_template": "magneticBlockV1{row}2",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D2"
+        },
+        {
+          "id": "module:placement:magnetic:block:rear:left",
+          "nodeName": "MAGNETIC_BLOCK_REAR_LEFT_ANCHOR",
+          "role": "magneticBlock_extent",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 86,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample magneticBlockV1D2",
+            "fdt_position_mm": "0,86,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D2",
+            "fdt_target_key_template": "magneticBlockV1{row}2",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D2"
+        },
+        {
+          "id": "tile:replacement:tile:replacement",
+          "nodeName": "TILE_REPLACEMENT_ANCHOR",
+          "role": "swap_cutout",
+          "group": "TILE_REPLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "swap_cutout",
+            "fdt_source": "official-shared-data",
+            "fdt_evidence": "official-deck-definition-v5",
+            "fdt_definition": "cutoutFixtures[].mayMountTo; replacement root",
+            "fdt_position_mm": "0,0,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "cutout",
+            "fdt_target_key_template": "cutout{row}2",
+            "fdt_units": "meters_from_mm"
+          },
+          "targetKind": "cutout"
+        }
+      ]
     },
     {
       "uri": "models/deck/flex_deck_tile_col_3.glb",
       "profile": "deck",
       "rootNodeName": "FLEX_DECK_TILE_COL_3",
-      "source": "unavailable",
-      "assetMetadata": {},
-      "anchorGroups": [],
+      "source": "glb-extras",
+      "assetMetadata": {
+        "fdt_anchor_schema_version": 2,
+        "fdt_asset_kind": "fixture",
+        "fdt_authoring_status": "visual-review",
+        "fdt_column": "all four rows within the selected column",
+        "fdt_fixture_ids": "singleRightSlot,magneticBlockV1",
+        "fdt_material_archetype": "deck-fixture",
+        "fdt_material_revision": "R06",
+        "fdt_official_source": "opentrons@v10.1.0/shared-data/deck/definitions/5/ot3_standard.json",
+        "fdt_placement": "cutout-local X right, Y rear, Z up; native meters",
+        "fdt_position_mm": "0,0,0",
+        "fdt_role": "Standard right deck plate",
+        "fdt_source": "project-defined",
+        "fdt_template_version": "R03",
+        "fdt_visual_model_key": "Flex_Wide_Tile_Col3",
+        "fdt_visual_model_version": 1
+      },
+      "anchorGroups": [
+        {
+          "name": "ADDRESSABLE_AREA_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 5,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "CUTOUT_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 1,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "FRAME_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 1,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "MODULE_PLACEMENT_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 5,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "STAGING_OR_TRASH_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 0,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        },
+        {
+          "name": "TILE_REPLACEMENT_ANCHORS",
+          "role": "anchor_group",
+          "source": "project-defined",
+          "anchorCount": 1,
+          "extras": {
+            "fdt_role": "anchor_group",
+            "fdt_source": "project-defined"
+          }
+        }
+      ],
       "summary": {
-        "anchorCount": 0,
-        "anchorGroupCount": 0,
-        "frameAnchorCount": 0,
+        "anchorCount": 13,
+        "anchorGroupCount": 6,
+        "frameAnchorCount": 1,
         "wellAnchorCount": 0,
         "stackAnchorCount": 0,
         "gripperAnchorCount": 0,
-        "explicitPositionCount": 0,
+        "explicitPositionCount": 13,
         "generatedFromOfficialData": false,
         "missingRequiredGroups": []
       },
-      "anchors": []
+      "anchors": [
+        {
+          "id": "addressable:area:work:slot:center",
+          "nodeName": "WORK_SLOT_CENTER_ANCHOR",
+          "role": "slot_extent",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 64,
+            "y": 43,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample D3",
+            "fdt_position_mm": "64,43,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D3",
+            "fdt_target_key_template": "{row}3",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleRightSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D3"
+        },
+        {
+          "id": "addressable:area:work:slot:front:right",
+          "nodeName": "WORK_SLOT_FRONT_RIGHT_ANCHOR",
+          "role": "slot_extent",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 128,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample D3",
+            "fdt_position_mm": "128,0,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D3",
+            "fdt_target_key_template": "{row}3",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleRightSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D3"
+        },
+        {
+          "id": "addressable:area:work:slot:opposite:corner",
+          "nodeName": "WORK_SLOT_OPPOSITE_CORNER_ANCHOR",
+          "role": "slot_limits",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 128,
+            "y": 86,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot_limits",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "offset + boundingBox; sample D3",
+            "fdt_position_mm": "128,86,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D3",
+            "fdt_target_key_template": "{row}3",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleRightSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D3"
+        },
+        {
+          "id": "addressable:area:work:slot:origin",
+          "nodeName": "WORK_SLOT_ORIGIN_ANCHOR",
+          "role": "slot",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot",
+            "fdt_source": "official-shared-data",
+            "fdt_evidence": "official-deck-definition-v5",
+            "fdt_definition": "locations.addressableAreas[].offsetFromCutoutFixture; sample D3",
+            "fdt_position_mm": "0,0,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D3",
+            "fdt_target_key_template": "{row}3",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleRightSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D3"
+        },
+        {
+          "id": "addressable:area:work:slot:rear:left",
+          "nodeName": "WORK_SLOT_REAR_LEFT_ANCHOR",
+          "role": "slot_extent",
+          "group": "ADDRESSABLE_AREA_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 86,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "slot_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample D3",
+            "fdt_position_mm": "0,86,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "D3",
+            "fdt_target_key_template": "{row}3",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "singleRightSlot"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "D3"
+        },
+        {
+          "id": "cutout:deck:mount",
+          "nodeName": "DECK_MOUNT_ANCHOR",
+          "role": "installation_origin",
+          "group": "CUTOUT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "installation_origin",
+            "fdt_source": "official-shared-data",
+            "fdt_evidence": "official-deck-definition-v5",
+            "fdt_definition": "locations.cutouts position plus plate-local zero",
+            "fdt_position_mm": "0,0,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "cutout",
+            "fdt_target_key_template": "cutout{row}3",
+            "fdt_units": "meters_from_mm"
+          },
+          "targetKind": "cutout"
+        },
+        {
+          "id": "frame:asset:origin",
+          "nodeName": "ASSET_ORIGIN_ANCHOR",
+          "role": "asset_origin",
+          "group": "FRAME_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_source": "asset-root",
+            "fdt_role": "asset_origin",
+            "fdt_position_mm": "0.00000,0.00000,0.00000"
+          }
+        },
+        {
+          "id": "module:placement:magnetic:block:center",
+          "nodeName": "MAGNETIC_BLOCK_CENTER_ANCHOR",
+          "role": "magneticBlock_extent",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 64,
+            "y": 43,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample magneticBlockV1D3",
+            "fdt_position_mm": "64,43,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D3",
+            "fdt_target_key_template": "magneticBlockV1{row}3",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D3"
+        },
+        {
+          "id": "module:placement:magnetic:block:front:right",
+          "nodeName": "MAGNETIC_BLOCK_FRONT_RIGHT_ANCHOR",
+          "role": "magneticBlock_extent",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 128,
+            "y": 0,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample magneticBlockV1D3",
+            "fdt_position_mm": "128,0,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D3",
+            "fdt_target_key_template": "magneticBlockV1{row}3",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D3"
+        },
+        {
+          "id": "module:placement:magnetic:block:opposite:corner",
+          "nodeName": "MAGNETIC_BLOCK_OPPOSITE_CORNER_ANCHOR",
+          "role": "magneticBlock_limits",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 128,
+            "y": 86,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock_limits",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "offset + boundingBox; sample magneticBlockV1D3",
+            "fdt_position_mm": "128,86,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D3",
+            "fdt_target_key_template": "magneticBlockV1{row}3",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D3"
+        },
+        {
+          "id": "module:placement:magnetic:block:origin",
+          "nodeName": "MAGNETIC_BLOCK_ORIGIN_ANCHOR",
+          "role": "magneticBlock",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock",
+            "fdt_source": "official-shared-data",
+            "fdt_evidence": "official-deck-definition-v5",
+            "fdt_definition": "locations.addressableAreas[].offsetFromCutoutFixture; sample magneticBlockV1D3",
+            "fdt_position_mm": "0,0,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D3",
+            "fdt_target_key_template": "magneticBlockV1{row}3",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D3"
+        },
+        {
+          "id": "module:placement:magnetic:block:rear:left",
+          "nodeName": "MAGNETIC_BLOCK_REAR_LEFT_ANCHOR",
+          "role": "magneticBlock_extent",
+          "group": "MODULE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 86,
+            "z": 38
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "magneticBlock_extent",
+            "fdt_source": "official-derived-helper",
+            "fdt_evidence": "derived-from-official",
+            "fdt_definition": "interpolated official offset + boundingBox; sample magneticBlockV1D3",
+            "fdt_position_mm": "0,86,38",
+            "fdt_target_owner": "magnetic block",
+            "fdt_reference_only": true,
+            "fdt_target_kind": "addressable-area",
+            "fdt_target_key": "magneticBlockV1D3",
+            "fdt_target_key_template": "magneticBlockV1{row}3",
+            "fdt_units": "meters_from_mm",
+            "fdt_available_when": "magneticBlockV1"
+          },
+          "targetKind": "addressable-area",
+          "targetKey": "magneticBlockV1D3"
+        },
+        {
+          "id": "tile:replacement:tile:replacement",
+          "nodeName": "TILE_REPLACEMENT_ANCHOR",
+          "role": "swap_cutout",
+          "group": "TILE_REPLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "swap_cutout",
+            "fdt_source": "official-shared-data",
+            "fdt_evidence": "official-deck-definition-v5",
+            "fdt_definition": "cutoutFixtures[].mayMountTo; replacement root",
+            "fdt_position_mm": "0,0,0",
+            "fdt_target_owner": "plate",
+            "fdt_reference_only": false,
+            "fdt_target_kind": "cutout",
+            "fdt_target_key_template": "cutout{row}3",
+            "fdt_units": "meters_from_mm"
+          },
+          "targetKind": "cutout"
+        }
+      ]
     },
     {
       "uri": "models/deck/flex_staging_area_right_slot.glb",

@@ -107,6 +107,30 @@ def linear_rgba(color):
     return [*(linear_channel(c) for c in bytes.fromhex(color[1:])), 1]
 
 
+def factory_black(doc, binary):
+    """Use the same physical UV grain as the printed A1 cover on default black paint."""
+    from lab10.enclosure.geometry import append_view
+    from lab12.hardware_finishes.black_powder import LOOK, TILE
+    materials=[m for m in doc.get('materials',[]) if m.get('name')=='MAT_FLEX_PAINT_BLACK'
+               and 'metallicRoughnessTexture' in m.get('pbrMetallicRoughness',{})]
+    if not materials:
+        return doc,binary
+    data=bytearray(binary)
+    images=doc.setdefault('images',[])
+    textures=doc.setdefault('textures',[])
+    textures.append({'source':len(images)})
+    images.append({'name':TILE.stem,'mimeType':'image/png','bufferView':append_view(doc,data,TILE.read_bytes())})
+    for mat in materials:
+        previous=mat['pbrMetallicRoughness']['metallicRoughnessTexture']
+        mat['pbrMetallicRoughness']={'baseColorTexture':{**previous,'index':len(textures)-1},
+                                     'roughnessFactor':LOOK['roughness'],'metallicFactor':LOOK['metalness']}
+        mat.get('extensions',{}).pop('KHR_materials_clearcoat',None)
+        if not mat.get('extensions'):
+            mat.pop('extensions',None)
+    doc['buffers'][0]['byteLength']=len(data)
+    return doc,data
+
+
 def variant_bindings(doc, default):
     factory = doc["materials"][default]
     token_id = factory["extras"]["fdt_material_token"]
@@ -173,11 +197,11 @@ def apply(doc, binary, asset_id):
             pr.setdefault("extras", {})["fdt_material_slot"] = painted_slot(asset_id, names.get(i, ""))
             pr.setdefault("extensions", {})["KHR_materials_variants"] = mappings
     if tile is None:
-        return doc, binary
+        return factory_black(doc, binary)
     if "KHR_materials_variants" in doc.get("extensions", {}):
         raise ValueError(f"{asset_id}: merge new palettes with existing variant names before rebuilding")
     doc.setdefault("extensions", {})["KHR_materials_variants"] = {
         "variants": [{"name":v["label"], "extras":{"fdt_palette_id":v["id"]}} for v in VARIANTS]}
     doc.setdefault("extensionsUsed", []).append("KHR_materials_variants")
     doc["buffers"][0]["byteLength"] = len(data)
-    return doc, bytes(data)
+    return factory_black(doc, data)

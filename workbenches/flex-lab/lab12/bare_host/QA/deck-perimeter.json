@@ -1,0 +1,44 @@
+{
+  "LOD0": {
+    "sampleCount": 35,
+    "minimumGapMm": 0.8,
+    "maximumGapMm": 0.8,
+    "clearanceToCoverMm": 0.7996,
+    "clearanceToPCRMm": 1.4,
+    "tileToRimMm": {
+      "D1": 0.7997,
+      "C1": 0.8,
+      "B1": 0.8,
+      "A1": 0.8,
+      "D2": 0.8,
+      "C2": null,
+      "B2": null,
+      "A2": 0.8,
+      "D3": 0.7996,
+      "C3": 0.8,
+      "B3": 0.8,
+      "A3": 0.7996
+    }
+  },
+  "LOD1": {
+    "sampleCount": 35,
+    "minimumGapMm": 0.8,
+    "maximumGapMm": 0.8,
+    "clearanceToCoverMm": 0.7996,
+    "clearanceToPCRMm": 1.4,
+    "tileToRimMm": {
+      "D1": 0.7997,
+      "C1": 0.8,
+      "B1": 0.8,
+      "A1": 0.8,
+      "D2": 0.8,
+      "C2": null,
+      "B2": null,
+      "A2": 0.8,
+      "D3": 0.7996,
+      "C3": 0.8,
+      "B3": 0.8,
+      "A3": 0.7996
+    }
+  }
+}

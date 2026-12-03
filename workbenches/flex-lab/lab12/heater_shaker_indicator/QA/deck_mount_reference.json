@@ -1,0 +1,82 @@
+{
+  "dimensionsMm": {
+    "throughDiameter": 6,
+    "mouthWidth": 10,
+    "seatDepth": 5,
+    "headDiameter": 8.04,
+    "headBelowTop": 1.45
+  },
+  "axesAndMeasurements": {
+    "Heater-Shaker LOD0": [
+      {
+        "xMm": -97.0,
+        "zMm": -43.0
+      },
+      {
+        "xMm": 140.5,
+        "zMm": -43.0
+      }
+    ],
+    "Temperature LOD0": [
+      {
+        "xMm": -97.0,
+        "zMm": -43.0
+      },
+      {
+        "xMm": 140.5,
+        "zMm": -43.0
+      }
+    ],
+    "Heater-Shaker LOD1": [
+      {
+        "xMm": -97.0,
+        "zMm": -43.0
+      },
+      {
+        "xMm": 140.5,
+        "zMm": -43.0
+      }
+    ],
+    "Temperature LOD1": [
+      {
+        "xMm": -97.0,
+        "zMm": -43.0
+      },
+      {
+        "xMm": 140.5,
+        "zMm": -43.0
+      }
+    ],
+    "Standard tile column 1": [
+      {
+        "xMm": -97.0,
+        "zMm": -43.0
+      },
+      {
+        "xMm": 140.5,
+        "zMm": -43.0
+      }
+    ],
+    "Standard tile column 2": [
+      {
+        "xMm": -12.5,
+        "zMm": -43.0
+      },
+      {
+        "xMm": 140.5,
+        "zMm": -43.0
+      }
+    ],
+    "Standard tile column 3": [
+      {
+        "xMm": -12.5,
+        "zMm": -43.0
+      },
+      {
+        "xMm": 225.0,
+        "zMm": -43.0
+      }
+    ]
+  },
+  "fitVerification": "../../deck_fit/QA/fit.json"
+}

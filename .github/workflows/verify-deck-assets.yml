@@ -1,0 +1,39 @@
+name: Verify Flex deck assets
+
+on:
+  pull_request:
+    paths:
+      - 'workbenches/flex-lab/**'
+      - 'assets/generated/**'
+      - 'assets/material-archetypes/**'
+      - 'assets/models/deck/**'
+      - 'shared-data/deck/**'
+      - 'src/devices/flex/**'
+      - 'package.json'
+      - 'tools/**'
+      - '.github/workflows/verify-deck-assets.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    container: debian:trixie
+    timeout-minutes: 25
+    steps:
+      - name: Install the authoring runtime
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends git ca-certificates blender python3-venv python3-scipy libgeos-dev nodejs
+      - uses: actions/checkout@v4
+      - name: Set up the verifier
+        run: |
+          python3 -m venv /tmp/flex-qa
+          /tmp/flex-qa/bin/pip install numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
+          blender --version | head -1 | grep -F 'Blender 4.3.2'
+      - name: Rebuild and check the approved assets
+        run: /tmp/flex-qa/bin/python workbenches/flex-lab/lab12/acceptance/check.py
+      - name: Reproduce known regressions
+        run: /tmp/flex-qa/bin/python workbenches/flex-lab/lab12/acceptance/test_drift.py

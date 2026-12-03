@@ -1,10 +1,5 @@
 # Flex 甲板与双模块装配开发交接 · 2026-12-04
 
-> **远端交接状态 · 部分交付**  
-> 此快照包含 R12.5 基线和开发交接记录。本阶段完整、已在干净检出验收的快照为本地提交 `f025c71d21c558948f351b9e880f3f714b839fa1`，文件树为 `cb58bf851a64f533ed49fb08dacf5043b285e999`。公开推送部分甲板模型时受到审批限制。下文的装配预览、运行命令、源码与验收链接对应完整快照。请先取得项目所有者持有的 `Flex_Deck_Assembly_Handoff.bundle`，然后在已有 R12.4 基线的克隆中检出该快照，再继续修改。
->
-> 本地检出可运行 `git fetch /path/to/Flex_Deck_Assembly_Handoff.bundle refs/heads/handoff/flex-deck-assembly` 和 `git switch --detach FETCH_HEAD`。可用 `git rev-parse HEAD^{tree}` 核对上述文件树。
-
 本阶段可直接查看一台装配好的 Flex。B1 为热振荡 GEN1，C1 为温控 GEN2，两件均含 caddy。其余 10 个槽位按列安装长、短普通甲板，A1 后方装可拆黑色盖板。该布局用于展示已制作的资产。世界坐标与安装位由同一份 Flex deck 定义驱动。
 
 ![整机与两个模块装回甲板后的外观](media/deck-assembly/Flex_Assembly_Preview.jpg)

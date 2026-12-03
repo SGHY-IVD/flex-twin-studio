@@ -1,0 +1,26 @@
+{
+  "Flex_Wide_Tile_Col1": {
+    "previousProductSHA256": "dd25d0e71b6f1193f64d35bce509981438fd0bec4b923f9eef0afd9578c6d8b9",
+    "retainedNodeCount": 29,
+    "maxNodeTranslationDifferenceMm": 5.841255201755047e-06,
+    "maximumBidirectionalVertexDistanceMm": 6.324555333578926e-06
+  },
+  "Flex_Short_Tile_Col2": {
+    "previousProductSHA256": "4e72b232db91d1fd94f6af84303b5a268b62bb74b3fa7f867a6ca9c26c8858ae",
+    "retainedNodeCount": 29,
+    "maxNodeTranslationDifferenceMm": 5.841255201755047e-06,
+    "maximumBidirectionalVertexDistanceMm": 6.324555333578926e-06
+  },
+  "Flex_Wide_Tile_Col3": {
+    "previousProductSHA256": "37c6c5765dfc790f7e34e475e193e5775831ee929f6f9c03051b8952eab2f552",
+    "retainedNodeCount": 29,
+    "maxNodeTranslationDifferenceMm": 5.960464483090178e-06,
+    "maximumBidirectionalVertexDistanceMm": 6.324555333578926e-06
+  },
+  "Flex_A1_Expansion_Cover": {
+    "previousProductSHA256": "b929191c36a8082ce5748141154eb16c39fbbc07d820c23c06078b16696a61bd",
+    "retainedNodeCount": 3,
+    "maxNodeTranslationDifferenceMm": 0.0,
+    "maximumBidirectionalVertexDistanceMm": 2.126029165200291e-05
+  }
+}

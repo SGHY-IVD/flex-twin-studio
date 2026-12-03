@@ -1,0 +1,75 @@
+{
+  "stage": "deck-fixtures",
+  "revision": 2,
+  "groups": {
+    "deckFixtures": {
+      "status": "accepted-stage-baseline",
+      "productRecord": "deck_assets/QA/release.json",
+      "migrationRecord": "deck_assets/QA/migration.json",
+      "guide": "deck_assets/README.md",
+      "baseline": "R1",
+      "approval": {
+        "scope": "Three ordinary tile variants and the removable A1 cover, both released LODs",
+        "basis": "User approved recording the delivered R1 set as the current baseline.",
+        "productSHA256": {
+          "Flex_Wide_Tile_Col1_LOD0.glb": "2d0a2ce456cafb973855d6e0bfaaa06b9c73ee6cbab31e4cd564c44958054968",
+          "Flex_Wide_Tile_Col1_LOD1.glb": "8796de2269975f4293fea1e4131c8c36e84170a07ed725d759c97328033550a6",
+          "Flex_Short_Tile_Col2_LOD0.glb": "b172aa79b629efd60230d6548a2d8e2eac011c0b7d185faa0d780aaadec01caa",
+          "Flex_Short_Tile_Col2_LOD1.glb": "72e7178666caf5365835e7cee831c5063d3b8f92046253d3c17032d027615247",
+          "Flex_Wide_Tile_Col3_LOD0.glb": "8818cf8fa1a88d73cfa1b88586cc4feffbfb8158bf4edce5604d9f1141b9a91e",
+          "Flex_Wide_Tile_Col3_LOD1.glb": "aa6ed4066629fe0f45b80a480d74c0c9e52e1d438898f1ff01d47cbf8c14d661",
+          "Flex_A1_Expansion_Cover_LOD0.glb": "b89ab5f278216c2723fa6902c2de4fd9d8eb7191820305f6b3565f2ff756c1d3",
+          "Flex_A1_Expansion_Cover_LOD1.glb": "06d349962f67908ac484f8371f4a6537d654daf245585c1174a5bd59295f9e84"
+        }
+      },
+      "applicationAliases": {
+        "models/deck/flex_deck_tile_col_1.glb": "Flex_Wide_Tile_Col1_LOD1.glb",
+        "models/deck/flex_deck_tile_col_2.glb": "Flex_Short_Tile_Col2_LOD1.glb",
+        "models/deck/flex_deck_tile_col_3.glb": "Flex_Wide_Tile_Col3_LOD1.glb"
+      }
+    },
+    "flexHost": {
+      "externalAppearanceStatus": "deferred",
+      "assemblyInterfaceStatus": "verified-reference",
+      "reference": "bare_host/README.md",
+      "checks": [
+        "bare_host/QA/receiver-pattern.json",
+        "bare_host/QA/deck-perimeter.json",
+        "bare_host/QA/a1-cover.json"
+      ]
+    },
+    "temperatureModule": {
+      "role": "existing-reference",
+      "fit": "deck_fit/QA/official_coordinates.json",
+      "products": [
+        "deck_fit/GLB/Flex_Temperature_GEN2_LOD0.glb",
+        "deck_fit/GLB/Flex_Temperature_GEN2_LOD1.glb"
+      ],
+      "authoringStatus": "archived-V1-native; current-editable-LOD0-recovered-from-published-mesh",
+      "rebuild": "temperature_gen2/build.py",
+      "guide": "temperature_gen2/README.md",
+      "nativeVerification": "temperature_gen2/QA/native.json",
+      "currentEditable": "temperature_gen2/Blender/Temperature_GEN2_Registered.blend",
+      "historicalSources": [
+        "temperature_gen2/History/temperature_module_v2.blend",
+        "temperature_gen2/History/temperature_module_v2_right.blend"
+      ]
+    },
+    "heaterShakerModule": {
+      "role": "existing-reference",
+      "authoring": "heater_shaker_indicator/AUTHORING.md",
+      "fit": "deck_fit/QA/official_coordinates.json",
+      "productRecord": "heater_shaker_indicator/QA/files.json",
+      "productChecks": [
+        "heater_shaker_indicator/QA/caddy-LOD0.json",
+        "heater_shaker_indicator/QA/caddy-LOD1.json"
+      ],
+      "authoringStatus": "verified-current-native-LOD0",
+      "nativeVerification": "heater_shaker_indicator/QA/native_verified.json"
+    }
+  },
+  "acceptance": {
+    "command": "npm run assets:verify:stage",
+    "report": "acceptance/current.json"
+  }
+}

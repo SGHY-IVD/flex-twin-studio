@@ -1,0 +1,38 @@
+{
+  "caddySurfaceSamples": 458401,
+  "deckBaseline": "R1",
+  "deckProducts": 8,
+  "deckPlacements": 24,
+  "moduleWorkspaceCases": 32,
+  "officialDeckBlob": "d05d04bbb5d49ec1baa654617a7ebcaf2ddcb255",
+  "installationCases": 56,
+  "maxMountErrorMm": 0.000105,
+  "maxModuleCornerErrorMm": 6.079673767089844e-06,
+  "verifiedReceiversPerHostLOD": 26,
+  "hostInterface": {
+    "LOD0": {
+      "rimSegments": 42,
+      "brushedTriangles": 2085,
+      "targetGapMm": 0.8
+    },
+    "LOD1": {
+      "rimSegments": 42,
+      "brushedTriangles": 2085,
+      "targetGapMm": 0.8
+    }
+  },
+  "rebuiltProducts": {
+    "deck": 8,
+    "temperature": 2,
+    "heaterShakerIncludingParts": 6
+  },
+  "temperatureNative": {
+    "nodes": 122,
+    "triangles": 165753,
+    "packedSourceImages": 16,
+    "maxLocalVertexErrorMm": 0.0,
+    "origin": "recovered from registered LOD0"
+  },
+  "heaterShakerNative": 5,
+  "hostAppearance": "deferred"
+}

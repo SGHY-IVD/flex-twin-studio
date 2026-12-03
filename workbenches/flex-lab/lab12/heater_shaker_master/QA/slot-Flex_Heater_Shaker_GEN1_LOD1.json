@@ -1,0 +1,30 @@
+{
+  "INBOARD/SHAKER_CARRIER": {
+    "min": 1.545140111327015,
+    "closed": 1.545140111327015,
+    "open": 3.6589114344607006,
+    "continuous_lower_bound": 1.5138262653751031,
+    "minAngle": 0.0
+  },
+  "OUTBOARD/SHAKER_CARRIER": {
+    "min": 1.1500034015625715,
+    "closed": 1.1500034015625715,
+    "open": 3.5573909725065076,
+    "continuous_lower_bound": 1.109841988921083,
+    "minAngle": 0.0
+  },
+  "INBOARD/SHAKER": {
+    "min": 0.6861144051188616,
+    "closed": 0.6861144051188616,
+    "open": 4.297946873616125,
+    "continuous_lower_bound": 0.6548005591669499,
+    "minAngle": 0.0
+  },
+  "OUTBOARD/SHAKER": {
+    "min": 0.6082788943352806,
+    "closed": 0.6082788943352806,
+    "open": 4.44628837759084,
+    "continuous_lower_bound": 0.5681174816937922,
+    "minAngle": 0.0
+  }
+}

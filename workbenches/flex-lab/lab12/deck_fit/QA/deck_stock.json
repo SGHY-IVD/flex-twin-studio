@@ -1,0 +1,80 @@
+{
+  "flex_stacker_waste_chute_deck_plate": {
+    "source": "R12.5",
+    "plateTopMm": 0.0,
+    "baseMm": -6.0,
+    "undersideFlatTriangles": 366
+  },
+  "flex_staging_area_right_slot": {
+    "source": "R12.5",
+    "plateTopMm": 0.0,
+    "baseMm": -6.0,
+    "undersideFlatTriangles": 47
+  },
+  "flex_waste_chute_deck_plate": {
+    "source": "R12.5",
+    "plateTopMm": 0.0,
+    "baseMm": -6.0,
+    "undersideFlatTriangles": 154
+  },
+  "flex_deck_tile_col_1": {
+    "source": "R12.5",
+    "plateTopMm": 0.0,
+    "baseMm": -6.0,
+    "undersideFlatTriangles": 260
+  },
+  "flex_waste_chute_staging_deck_plate": {
+    "source": "R12.5",
+    "plateTopMm": 0.0,
+    "baseMm": -6.0,
+    "undersideFlatTriangles": 94
+  },
+  "flex_stacker_deck_plate": {
+    "source": "R12.5",
+    "plateTopMm": 0.0,
+    "baseMm": -6.0,
+    "undersideFlatTriangles": 270
+  },
+  "flex_deck_tile_col_3": {
+    "source": "R12.5",
+    "plateTopMm": 0.0,
+    "baseMm": -6.0,
+    "undersideFlatTriangles": 260
+  },
+  "flex_deck_tile_col_2": {
+    "source": "R12.5",
+    "plateTopMm": 0.0,
+    "baseMm": -6.0,
+    "undersideFlatTriangles": 260
+  },
+  "Flex_Temperature_GEN2_LOD1.glb": {
+    "baseMm": -6.0,
+    "plateTopMm": 0.0,
+    "longRailSections": 82
+  },
+  "Flex_Wide_Tile_Col1.glb": {
+    "baseMm": -6.0,
+    "plateTopMm": 0.0,
+    "longRailSections": 0
+  },
+  "Flex_Temperature_GEN2_LOD0.glb": {
+    "baseMm": -6.0,
+    "plateTopMm": 0.0,
+    "longRailSections": 82
+  },
+  "Flex_Wide_Tile_Col3.glb": {
+    "baseMm": -6.0,
+    "plateTopMm": 0.0,
+    "longRailSections": 0
+  },
+  "Flex_Heater_Shaker_GEN1_LOD0.glb": {
+    "baseMm": -6.0,
+    "plateTopMm": 0.0,
+    "longRailSections": 82
+  },
+  "Flex_Heater_Shaker_GEN1_LOD1.glb": {
+    "baseMm": -6.0,
+    "plateTopMm": 0.0,
+    "longRailSections": 82
+  }
+}

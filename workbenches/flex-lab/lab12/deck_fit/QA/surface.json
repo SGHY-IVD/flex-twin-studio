@@ -1,0 +1,110 @@
+{
+  "samplePitchMm": 0.4,
+  "edgeInsetInGridCells": 2,
+  "models": {
+    "Flex_Heater_Shaker_GEN1_LOD0.glb": {
+      "top": [
+        {
+          "planeBeforeFitMm": 0.0,
+          "sampleCount": 71148,
+          "missed": 0
+        },
+        {
+          "planeBeforeFitMm": -5.0,
+          "sampleCount": 279,
+          "missed": 0
+        }
+      ],
+      "underside": [
+        {
+          "planeBeforeFitMm": -3.2,
+          "sampleCount": 0,
+          "missed": 0
+        },
+        {
+          "planeBeforeFitMm": -6.0,
+          "sampleCount": 71994,
+          "missed": 0
+        }
+      ]
+    },
+    "Flex_Heater_Shaker_GEN1_LOD1.glb": {
+      "top": [
+        {
+          "planeBeforeFitMm": 0.0,
+          "sampleCount": 71148,
+          "missed": 0
+        },
+        {
+          "planeBeforeFitMm": -5.0,
+          "sampleCount": 279,
+          "missed": 0
+        }
+      ],
+      "underside": [
+        {
+          "planeBeforeFitMm": -3.2,
+          "sampleCount": 0,
+          "missed": 0
+        },
+        {
+          "planeBeforeFitMm": -6.0,
+          "sampleCount": 71994,
+          "missed": 0
+        }
+      ]
+    },
+    "Flex_Temperature_GEN2_LOD0.glb": {
+      "top": [
+        {
+          "planeBeforeFitMm": 0.0,
+          "sampleCount": 42211,
+          "missed": 0
+        },
+        {
+          "planeBeforeFitMm": -5.0,
+          "sampleCount": 269,
+          "missed": 0
+        }
+      ],
+      "underside": [
+        {
+          "planeBeforeFitMm": -3.2,
+          "sampleCount": 0,
+          "missed": 0
+        },
+        {
+          "planeBeforeFitMm": -6.0,
+          "sampleCount": 43916,
+          "missed": 0
+        }
+      ]
+    },
+    "Flex_Temperature_GEN2_LOD1.glb": {
+      "top": [
+        {
+          "planeBeforeFitMm": 0.0,
+          "sampleCount": 42146,
+          "missed": 0
+        },
+        {
+          "planeBeforeFitMm": -5.0,
+          "sampleCount": 269,
+          "missed": 0
+        }
+      ],
+      "underside": [
+        {
+          "planeBeforeFitMm": -3.2,
+          "sampleCount": 0,
+          "missed": 0
+        },
+        {
+          "planeBeforeFitMm": -6.0,
+          "sampleCount": 42748,
+          "missed": 0
+        }
+      ]
+    }
+  }
+}

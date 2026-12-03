@@ -270,3 +270,5 @@ The anchor audit checks generated official-data assets for required anchor group
 ## Current Migration Note
 
 Some existing FLEX assets still contain historical Blender material names such as `Car Paint`, `???`, or `??.001`. These are tolerated by the default audit so the app remains usable during migration. They are intentionally reported by strict audit and should be renamed as the assets are re-authored.
+
+当前甲板、A1 盖板与两款模块的装配验收从仓库根目录运行 `npm run assets:verify:stage`。该命令同时检查正式输出、应用入口和已登记的坐标。见 [阶段验收](../workbenches/flex-lab/lab12/acceptance/README.md)。

@@ -267,3 +267,5 @@ Agents should not bypass another boundary by hand-writing generated output. If a
 - Do not commit manually exported GLB files when the scripted Blender export is available.
 - Do not let renderer code decide whether an asset is valid for a slot, mount, or stack.
 
+
+当前甲板、A1 盖板与两款模块的装配验收从仓库根目录运行 `npm run assets:verify:stage`。该命令同时检查正式输出、应用入口和已登记的坐标。见 [阶段验收](../workbenches/flex-lab/lab12/acceptance/README.md)。

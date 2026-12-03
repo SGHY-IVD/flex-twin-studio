@@ -1,0 +1,78 @@
+{
+  "sha256": "40480342913a1251267c021c6afb9e497ecfd79a395988bd2c5c86cf22c6cd09",
+  "nodes": 127,
+  "middleEndXMm": 138.64892,
+  "postEarEdgeXMm": [
+    142.72823,
+    142.72818
+  ],
+  "centerToStopMarginMm": 0.6789201930445472,
+  "unchangedMaterials": 42,
+  "unchangedImages": 16,
+  "identicalAnimationChannels": 5,
+  "postSections": {
+    "CADDY_STANDOFF_03_MESH": {
+      "axisXMm": 138.9,
+      "axisZMm": 0.8,
+      "radiiAtYMinus25Minus11_3Minus6_9Mm": [
+        2.6499999999999915,
+        2.6499999999999915,
+        2.1499999999999915
+      ],
+      "topYMm": -6.000000983476639,
+      "bottomCounterboreFloorYMm": -51.635
+    },
+    "CADDY_STANDOFF_04_MESH": {
+      "axisXMm": 138.9,
+      "axisZMm": -86.8,
+      "radiiAtYMinus25Minus11_3Minus6_9Mm": [
+        2.6499999999999915,
+        2.6499999999999915,
+        2.1499999999999915
+      ],
+      "topYMm": -6.000000983476639,
+      "bottomCounterboreFloorYMm": -51.635
+    }
+  },
+  "deckMounts": [
+    {
+      "axisXMm": -97.0,
+      "axisZMm": -43,
+      "boreMm": 6,
+      "mouthMm": 10,
+      "seatDepthMm": 5,
+      "headDiameterMm": 8.04
+    },
+    {
+      "axisXMm": 140.5,
+      "axisZMm": -43,
+      "boreMm": 6,
+      "mouthMm": 10,
+      "seatDepthMm": 5,
+      "headDiameterMm": 8.04
+    }
+  ],
+  "caddySurfaceAreas": {
+    "CADDY_LOWER_TRAY_MESH": {
+      "triangles": 4578,
+      "minimumAreaMm2": 8.326672684688674e-09
+    },
+    "CADDY_TOP_FRAME_MESH": {
+      "triangles": 17897,
+      "minimumAreaMm2": 4.145029836347013e-09
+    },
+    "CADDY_STANDOFF_03_MESH": {
+      "triangles": 3036,
+      "minimumAreaMm2": 0.0003181125994946351
+    },
+    "CADDY_STANDOFF_04_MESH": {
+      "triangles": 3020,
+      "minimumAreaMm2": 0.0003180630922590623
+    },
+    "CADDY_DECK_SCREW_POSX_OPTIONAL": {
+      "triangles": 2304,
+      "minimumAreaMm2": 0.007314520872922579
+    }
+  },
+  "standaloneCaddyNodes": 40
+}

@@ -3,6 +3,7 @@
 from math import cos, pi, sin
 import numpy as np
 from lab11.wide.geometry import Faces, holes, values
+from lab12.caddies.deck_mount import standard_screw
 
 ASSETS = {
     f"R03/modules/{model}_{side}"
@@ -11,6 +12,7 @@ ASSETS = {
 }
 # Common deck coordinates from the Temperature Module's two screw-axis datums.
 # Handed modules are already posed by their source parent transforms.
+LEGACY_HEATER_DRIVE_DEPTH = 1.07  # R11 migration input; registered products take the shared bolt.
 CENTRES_MM = [(-107.0, -43.0), (140.0, -43.0)]
 MARK = "fdt_caddy_fasteners_r12"
 
@@ -101,19 +103,19 @@ def seat(faces, x, z):
 
 
 def screw(faces, x, z, heater):
-    top = -0.42 if heater else -1.45
-    # The Temperature Module has a cylindrical pocket with its bearing face 5 mm down.
-    radius = 3.72 if heater else 4.02
-    bearing = -1.76 if heater else -4.98
-    shoulder = 2.59 if heater else radius
+    if not heater:
+        return standard_screw(faces, x, z)
+    # Legacy R11/R12 Heater-Shaker pilot for the original conical seat.
+    # The fitted master replaces this seat and screw together.
+    top, radius, bearing, shoulder = -.42, 3.72, -1.76, 2.59
     underside = ring(x, z, shoulder, bearing)
     cap = ring(x, z, radius, top - 0.18)
     crown = ring(x, z, radius - 0.20, top)
     mouth = ring(x, z, 1.59, top, True)
     throat = ring(x, z, 1.45, top - 0.13, True)  # 2.51 mm across opposite flats
-    floor = ring(x, z, 1.45, top - 1.07, True)
+    floor = ring(x, z, 1.45, top - LEGACY_HEATER_DRIVE_DEPTH, True)
     shank = ring(x, z, 2.04, bearing)
-    bottom = ring(x, z, 2.04, -3.65 if heater else -6.35)
+    bottom = ring(x, z, 2.04, -3.65)
     for a, b in (
         (bottom, shank),
         (shank, underside),

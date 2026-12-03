@@ -1,0 +1,19 @@
+{
+  "unit": "mm",
+  "sheet": [
+    247,
+    78.5,
+    1
+  ],
+  "holePitch": 237.5,
+  "widthSource": "midpoint of 78–79 mm field estimate",
+  "coverTopY": -5.0,
+  "hostRimToCoverMin": 0.8,
+  "revisedRimToThermocyclerMin": 1.4,
+  "screw": "Flex_Deck_Socket_Head.glb",
+  "checkedHostLods": [
+    0,
+    1
+  ],
+  "material": "flex.paint.black"
+}

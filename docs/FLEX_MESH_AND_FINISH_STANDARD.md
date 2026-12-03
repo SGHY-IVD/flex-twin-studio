@@ -43,8 +43,21 @@ GLB 原生默认材质为实物银黑。另两套预设通过 `KHR_materials_var
 2. 导出实物默认 GLB，再从同一网格生成颜色变体。比较所有旧锚点的世界矩阵、动作的完整父链和关键帧数值。核对变体共用 UV、图像、索引、金属度、粗糙度和清漆。
 3. 用同相机、同曝光、同 HDR 的前后图比较色阶与表面，再进真实工作台测试整机、单件、安装后和恢复配色。Khronos 校验、回归脚本与物理安装检查随版本记录。[材质与变体回归](../workbenches/flex-lab/lab12/refine125/qa/verify_surfaces.py) · [工作台换色回归](../workbenches/flex-lab/lab12/refine125/qa/verify_picker.py)
 
+## 主机、可换装配与两档 LOD
+
+- 空主机包含机身固定件、承托横梁、门窗和工具挂座。可拆甲板、扩展盖、caddy 与模块各有独立资产，由装配层引用。移除某件后可从外部看到的壳体、支承面和孔内壁也要完成。
+- 安装螺钉由标准件定义决定外形，每处安装位置由承载零件原点和局部孔轴决定。分别核对甲板外缘、下部入槽包络、横梁承接高度、孔距和耗材工作面。左右两个紧固位置应在同一次刚体配准后同时对轴。记录 CAD 版本、模块方向及残差，实拍缺少尺度时保留待核尺寸。
+- 两档从同一可编辑原件导出。LOD0 保留能改变近景轮廓、孔深与遮挡的结构；LOD1 可简化轮廓变化较小的网格与微纹理。两档共享安装基准、功能节点、运动枢轴、动作名与终点。铭牌、状态窗和配合面用相同视角单独检查。
+- 每次发布同时记录两档 GLB 字节数、按实例展开的三角面数与图元数。同相机和灯光检查外观；用导出网格复核孔口及机件间隙。具体应用根据实际加载耗时和帧耗时选择档位。[空主机构建和验收](../workbenches/flex-lab/lab12/bare_host/README.md)
+
 ## 借鉴的制作实践
 
 Epic 的椅子实例示例用同一父材质派生多种外观，并由作者明确哪些参数可覆盖。这里把涂装颜色开放给预设，把漆面粗糙度、颗粒尺度和铭牌留在制作数据中。[Unreal Engine 材质实例](https://dev.epicgames.com/documentation/en-us/unreal-engine/instanced-materials-in-unreal-engine)
 
 OpenUSD 的 UsdShade 支持在单个 prim 或集合上绑定材质。这里用已有的部件槽识别面，再让不同资产的槽共享同一个表面标识。Khronos 的 glTF 变体负责把预设带进可交付模型。这条路径直接使用现有 GLB 工作台。[OpenUSD 材质绑定](https://openusd.org/release/api/class_usd_shade_material_binding_a_p_i.html) · [Khronos glTF](https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_variants/README.md)
+
+## 宽甲板与模块托架的装配
+
+共用安装几何和受支持的坐标系见 workbenches/flex-lab/lab12/deck_fit/README.md。资产导出后用该目录的 verify.py 同时复核两端孔轴、板顶标高和实际承托面。普通板实测外长与 CAD 孔距分别维护，整体包围盒含提耳时应单独记录。功能坐标和夹爪动作单独校验。
+
+甲板和模块 caddy 上框的完整板料名义厚 6.0 mm，见 workbenches/flex-lab/lab12/caddies/deck_mount.py。表面细节精修须复核官方 cutout 与 addressable area，并从导出的承载面采样；渲染外形与装配间隙调整不得平移操作坐标。

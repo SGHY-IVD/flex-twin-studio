@@ -1,0 +1,22 @@
+{
+  "meshObjectsReplaced": [
+    "LATCH_INBOARD_PIN_01_MESH",
+    "LATCH_INBOARD_PIN_02_MESH",
+    "LATCH_INBOARD_RAIL_MESH",
+    "SHAKER_CARRIER_MESH",
+    "SHAKER_MOVING_PLATFORM_RIM",
+    "SHAKER_INBOARD_JAW_NECK"
+  ],
+  "actionsUpdated": [
+    [
+      "R10_HS_Latch_Open",
+      "LATCH_INBOARD_JAW"
+    ],
+    [
+      "R10_HS_Latch_Close",
+      "LATCH_INBOARD_JAW"
+    ]
+  ],
+  "objects": 126,
+  "sharedLibrary": "Flex_Temperature_Materials.blend"
+}

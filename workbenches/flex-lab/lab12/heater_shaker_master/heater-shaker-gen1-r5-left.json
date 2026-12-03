@@ -1,0 +1,86 @@
+{
+  "assetId": "flex-heater-shaker-gen1-left",
+  "revision": "R5",
+  "previousRevision": "R4",
+  "fixtureOrientation": "left",
+  "interface": {
+    "version": 2,
+    "reference": "Released R4 assembly hierarchy, rest transforms, anchor groups, action IDs, targets, state transitions, interpolation and input key times. The nameplate-side opening quaternion output changes to preserve the physical full-open pose after the closed mesh was seated.",
+    "hierarchyAndRestTransformSha256": "b2fc5dc9da6c063ef358db8d174dc7b42f66597c11c70b9f0a14fc9f1df84ab6",
+    "nodes": 126,
+    "anchorNodesAndGroups": 22
+  },
+  "productInputs": {
+    "Inputs/HS_GEN1_R4_LOD0.glb": "96cbad1416bac7062827fa620e96607581703e90e7b225574a79a1d544cbd07b",
+    "Inputs/HS_GEN1_R4_LOD1.glb": "c310cc61e8806088eac6a96f649685744a7450d0db74ddbef33ff932a13e3f91"
+  },
+  "fitReferences": {
+    "Inputs/nest_96_wellplate_100ul_pcr_full_skirt.glb": "b1ed5bb816f3b3c94b4bd98196abc4edce80e82489c90d2f7e84712fc582e196",
+    "Inputs/opentrons_96_pcr_adapter.glb": "105a51b156ae6ac5090ae951e48b850bb4f5285bc633a6048c13d7049d989e98"
+  },
+  "authoring": {
+    "editableLOD0": "Blender/Heater_Shaker_GEN1_R5_Master.blend",
+    "sha256": "863f3497e3a4a5d1c0e2f5002b2837d53e34ddf56584fd2f039335b88a0b3506",
+    "derivation": "Recovered R3 native Blender objects and linked materials, reconciled against the accepted R4 and R5 LOD0 geometry, shape keys and actions.",
+    "historicalR3MasterSha256": "ba951d97f3eb703501f170a105d6b056025e7c373b5f379a52ec74c6c9f04dcd",
+    "linkedLibrary": "Blender/Flex_Temperature_Materials.blend",
+    "linkedLibrarySha256": "61a606c9c6f6da070213dcc7b1911c036e40726d8d35607d77bbad6c1d770596",
+    "productRecipe": "python Sources/build_release.py",
+    "rebuilds": "Signed R4 products to two R5 assemblies, four standalone parts and the offline review."
+  },
+  "modelFit": {
+    "referencePlateOriginMeters": [
+      0,
+      0.02185,
+      0
+    ],
+    "referenceAdapterOriginMeters": [
+      0.0085,
+      0.01895,
+      -0.0055
+    ],
+    "axis": "Local glTF +Z at the original jaw pivots",
+    "closedOffsetFromR4Degrees": {
+      "nameplate": -3.603417852,
+      "interface": 0.0
+    },
+    "physicalFullOpenFromR4Degrees": {
+      "nameplate": -18.4707789735985,
+      "interface": 19.18708936678013
+    },
+    "inboardOpenOutputFromR5ClosedDegrees": -14.8673611215985,
+    "units": "Nominal project mesh estimates."
+  },
+  "products": {
+    "GLB/Flex_Heater_Shaker_GEN1_LOD0.glb": {
+      "sha256": "7915b6b126de99913e47d7e2d2325aba03665ac93c53398532b9af8b1d09b470",
+      "bytes": 7726648,
+      "instancedTriangles": 151792
+    },
+    "GLB/Flex_Heater_Shaker_GEN1_Module_LOD0.glb": {
+      "sha256": "411060eb67e64f049879b28e800fa9f564812ab425f39918282dd1126690d9ce",
+      "bytes": 5016360,
+      "instancedTriangles": 84988
+    },
+    "GLB/Flex_Heater_Shaker_GEN1_Caddy_LOD0.glb": {
+      "sha256": "4801b48dcef79b71c89c9b4942d2d1fcb50e8981f6cf03fc0506c13827a55c1b",
+      "bytes": 4689660,
+      "instancedTriangles": 66804
+    },
+    "GLB/Flex_Heater_Shaker_GEN1_LOD1.glb": {
+      "sha256": "f341594cde4e903b791e2a8c23df96fc92e2ada56dd3791705dd4ca81f07f643",
+      "bytes": 4960560,
+      "instancedTriangles": 122684
+    },
+    "GLB/Flex_Heater_Shaker_GEN1_Module_LOD1.glb": {
+      "sha256": "fb01a5ab06e11d132c55d7daae578a818ad0e4fe9d879497780ef59ae8a5641c",
+      "bytes": 2987220,
+      "instancedTriangles": 72628
+    },
+    "GLB/Flex_Heater_Shaker_GEN1_Caddy_LOD1.glb": {
+      "sha256": "cdaf95ba19a8bc7ccde0b401de040a350df1a3ab8fb984aeb84bda0fc58c1798",
+      "bytes": 2485784,
+      "instancedTriangles": 50056
+    }
+  }
+}

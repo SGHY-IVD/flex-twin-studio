@@ -8,7 +8,8 @@ import numpy as np
 from lab10.build import rest_anchors
 from lab11.wide.geometry import values
 from lab12.identity.check import load
-from .surface import ASSETS, CENTRES_MM
+from .surface import ASSETS, CENTRES_MM, LEGACY_HEATER_DRIVE_DEPTH
+from .deck_mount import DRIVE_DEPTH
 
 
 def triangles(doc, binary, node):
@@ -55,7 +56,7 @@ def compare(src, dst):
             assert (
                 crown is not None
                 and floor is not None
-                and abs(crown - floor - 1.07) < 0.002
+                and abs(crown - floor - (LEGACY_HEATER_DRIVE_DEPTH if heater else DRIVE_DEPTH)) < 0.002
             )
             # At 1.38 mm the +X ray is inside the drive, the +Z ray hits the
             # hexagonal mouth. This distinguishes actual flats from a round pit.

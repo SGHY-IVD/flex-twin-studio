@@ -1,0 +1,26 @@
+{
+  "Flex_Heater_Shaker_GEN1_Caddy_LOD0.glb": {
+    "bytes": 4617624,
+    "sha256": "6a72368bae9ec5dae7ef6b942f820b930d4071ba4d3caf3c455faaf858bdacfc"
+  },
+  "Flex_Heater_Shaker_GEN1_Caddy_LOD1.glb": {
+    "bytes": 2605872,
+    "sha256": "760e1bbaff599a9fcc5aee2338a072fbb9ffcb38cd3e15c71a4c4319b2461fa0"
+  },
+  "Flex_Heater_Shaker_GEN1_LOD0.glb": {
+    "bytes": 7943912,
+    "sha256": "45868daa81d503be3064e4156df6c3251197f49d80297e3a157453ea685a7276"
+  },
+  "Flex_Heater_Shaker_GEN1_LOD1.glb": {
+    "bytes": 5386552,
+    "sha256": "40480342913a1251267c021c6afb9e497ecfd79a395988bd2c5c86cf22c6cd09"
+  },
+  "Flex_Heater_Shaker_GEN1_Module_LOD0.glb": {
+    "bytes": 5235168,
+    "sha256": "59a1e85865c9c2fb515d41cc9bcdf020a9a96c6e73d3eaa05b2667781acb1275"
+  },
+  "Flex_Heater_Shaker_GEN1_Module_LOD1.glb": {
+    "bytes": 3222640,
+    "sha256": "63af4500b468a46a7b455b483ea9b2690a9a1be5affa4c69e8e9a46c0f59658c"
+  }
+}

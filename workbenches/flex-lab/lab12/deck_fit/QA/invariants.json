@@ -1,0 +1,38 @@
+{
+  "sourceOfficialBlob": "d05d04bbb5d49ec1baa654617a7ebcaf2ddcb255",
+  "cases": 32,
+  "maxWorkspaceCornerErrorMm": 6.079673767089844e-06,
+  "maxReceiverCenterErrorMm": 0.000105,
+  "nominalStockMm": 6.0,
+  "physicalDeckTopMm": 0.0,
+  "hostBearingMm": -6.2,
+  "modelVerticalGapMm": 0.2,
+  "caddyInstallation": "Registered static pose at nominal deck top; casing clear of upper rail and screw.",
+  "upstreamDifferencesOutsideCurrentAssets": {
+    "vacuumModuleV1A3": {
+      "project": [
+        0,
+        0,
+        19
+      ],
+      "upstream": [
+        0.3,
+        0,
+        18.75
+      ]
+    },
+    "vacuumModuleV1DockA4": {
+      "project": [
+        164,
+        0,
+        20
+      ],
+      "upstream": [
+        162,
+        0,
+        20
+      ],
+      "upstreamDockEstimate": true
+    }
+  }
+}

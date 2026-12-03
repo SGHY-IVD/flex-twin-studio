@@ -1,0 +1,27 @@
+{
+  "exports": {
+    "LOD0": {
+      "bytes": 4842072,
+      "triangles": 71492,
+      "uniqueTriangles": 68684,
+      "primitivesInstanced": 71,
+      "nodes": 63,
+      "textures": 17
+    },
+    "LOD1": {
+      "bytes": 3934700,
+      "triangles": 61333,
+      "uniqueTriangles": 59401,
+      "primitivesInstanced": 71,
+      "nodes": 63,
+      "textures": 17
+    }
+  },
+  "deckAnchors": 12,
+  "verifiedReceiverSitesPerLOD": 26,
+  "checkedDoorRotationTracks": 4,
+  "D1": {
+    "hostAxesDistanceMm": 237.5,
+    "insertFitReport": "../deck_fit/QA/fit.json"
+  }
+}

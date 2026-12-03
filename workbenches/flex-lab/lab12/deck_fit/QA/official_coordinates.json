@@ -1,0 +1,652 @@
+{
+  "officialDeck": "Opentrons/opentrons:shared-data/deck/definitions/5/ot3_standard.json",
+  "blobSHA1": "d05d04bbb5d49ec1baa654617a7ebcaf2ddcb255",
+  "deckCornerRelativeToRobotMm": [
+    -204.31,
+    -76.59,
+    0
+  ],
+  "hostCutoutsPerLOD": 12,
+  "cases": [
+    {
+      "lod": 0,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutD1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        0.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutC1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        107.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutB1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        214.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutA1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        321.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutD3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        0.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutC3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        107.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutB3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        214.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutA3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        321.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutD1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutC1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        107.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutB1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        214.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutA1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        321.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutD3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        0.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutC3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        107.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutB3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        214.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 0,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutA3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        321.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutD1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        0.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutC1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        107.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutB1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        214.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutA1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        321.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutD3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        0.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutC3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        107.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutB3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        214.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "heaterShakerModuleV1",
+      "cutout": "cutoutA3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        321.0,
+        18.95
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        18.95,
+        18.95,
+        18.95
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutD1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutC1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        107.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutB1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        214.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutA1",
+      "workspaceOriginDeviceMm": [
+        0.0,
+        321.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutD3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        0.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutC3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        107.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutB3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        214.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "lod": 1,
+      "fixture": "temperatureModuleV2",
+      "cutout": "cutoutA3",
+      "workspaceOriginDeviceMm": [
+        328.0,
+        321.0,
+        9.0
+      ],
+      "workspaceWidthDepthMm": [
+        128.0,
+        86.0
+      ],
+      "maxCornerErrorMm": 6.079673767089844e-06,
+      "meshLandingsMm": [
+        9.0,
+        9.0,
+        9.0
+      ]
+    }
+  ]
+}

@@ -4,7 +4,8 @@
   "label": "Flex 表面材质",
   "tokens": [
     {"id":"flex.paint.silver","label":"银色细纹喷漆","family":"paint","semanticKind":"visual","appearance":{"color":"#C0C2C2","metalness":0.32,"roughness":0.49,"clearcoat":0.075,"clearcoatRoughness":0.50}},
-    {"id":"flex.paint.black","label":"黑色细纹喷漆","family":"paint","semanticKind":"visual","appearance":{"color":"#343638","metalness":0.12,"roughness":0.52,"clearcoat":0.075,"clearcoatRoughness":0.50}},
+    {"id":"flex.paint.black","label":"黑色细纹喷漆","family":"paint","semanticKind":"visual","appearance":{"color":"#2E3031","metalness":0.14,"roughness":0.62,"clearcoat":0.0,"clearcoatRoughness":0.50,"grainTileMm":16.0}},
+    {"id":"flex.metal.brushed_insert","label":"定向拉丝金属嵌件","family":"metal","semanticKind":"visual","appearance":{"color":"#D3D1CA","metalness":0.97,"roughness":0.39}},
     {"id":"flex.surface.print","label":"铭牌与面板印刷","family":"label","semanticKind":"visual","appearance":{}},
     {"id":"flex.surface.contact","label":"导电触点与镀层","family":"metal","semanticKind":"visual","appearance":{}},
     {"id":"flex.surface.insulator","label":"接口绝缘体","family":"plastic","semanticKind":"visual","appearance":{}},
@@ -14,6 +15,7 @@
   ],
   "bindings": [
     {"materialName":"MAT_FLEX_PAINT_SILVER","tokenId":"flex.paint.silver","source":"asset-material-name"},
+    {"materialName":"MAT_FLEX_BRUSHED_METAL_INSERT","tokenId":"flex.metal.brushed_insert","source":"asset-material-name"},
     {"materialName":"MAT_FLEX_PAINT_BLACK","tokenId":"flex.paint.black","source":"asset-material-name"}
   ]
 }

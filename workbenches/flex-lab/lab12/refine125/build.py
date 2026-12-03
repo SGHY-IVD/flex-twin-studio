@@ -103,6 +103,7 @@ def embedded_labware(doc, binary, pack):
 
 
 def layers():
+    from lab12.frame_alignment.cover import upgrade as expansion_cover
     from lab12.refine125.auxiliary.surface import apply as auxiliary
     from lab12.refine125.chassis.surface import apply as chassis
     from lab12.refine125.host.surface import apply as host
@@ -110,7 +111,7 @@ def layers():
     from lab12.refine125.thermal.surface import apply as thermal
     from lab12.refine125.thermocycler.surface import apply as cycler
     return [("chassis", chassis), ("host", host), ("thermal", thermal), ("thermocycler", cycler),
-            ("stacker", stacker), ("auxiliary", auxiliary), ("paint", paint.apply)]
+            ("stacker", stacker), ("auxiliary", auxiliary), ("paint", paint.apply), ("A1Cover", expansion_cover)]
 
 
 def revise(source, out):

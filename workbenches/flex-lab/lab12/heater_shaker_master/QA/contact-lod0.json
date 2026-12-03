@@ -1,0 +1,113 @@
+{
+  "assemblySha256": "7915b6b126de99913e47d7e2d2325aba03665ac93c53398532b9af8b1d09b470",
+  "baselineSha256": "96cbad1416bac7062827fa620e96607581703e90e7b225574a79a1d544cbd07b",
+  "plateSha256": "b1ed5bb816f3b3c94b4bd98196abc4edce80e82489c90d2f7e84712fc582e196",
+  "adapterSha256": "105a51b156ae6ac5090ae951e48b850bb4f5285bc633a6048c13d7049d989e98",
+  "adapterOriginMm": [
+    8.5,
+    18.950002,
+    -5.5
+  ],
+  "plateOriginMm": [
+    0.0,
+    21.850002,
+    0.0
+  ],
+  "wingContactToleranceMm": 0.01,
+  "jaws": {
+    "INBOARD": {
+      "axisMm": [
+        131.4,
+        4.5,
+        -43.0
+      ],
+      "openDegrees": -14.867361018864326,
+      "loadedStopDegrees": 0.0,
+      "contact": {
+        "nearZ0": {
+          "jawMm": [
+            127.7673694,
+            27.4123631,
+            -1.5100613
+          ],
+          "plateMm": [
+            127.7599931,
+            27.4123631,
+            -1.5100613
+          ],
+          "gapMm": 0.0073763,
+          "individualStopDegrees": 0.018446027893237436,
+          "individualPhysicalDegreesFromR4": -3.5849718242245623
+        },
+        "nearZMinus86": {
+          "jawMm": [
+            127.7599931,
+            27.4128276,
+            -84.5393911
+          ],
+          "plateMm": [
+            127.7599931,
+            27.4128276,
+            -84.5393911
+          ],
+          "gapMm": 0.0,
+          "individualStopDegrees": 0.0,
+          "individualPhysicalDegreesFromR4": -3.6034178521177997
+        }
+      },
+      "centerGapAtYZMm": {
+        "24,-54": 1.2208,
+        "24,-43": 1.2208,
+        "24,-32": 1.2208,
+        "28.19,-54": 1.484664,
+        "28.19,-43": 1.484664,
+        "28.19,-32": 1.484664,
+        "31.3,-54": 1.680515,
+        "31.3,-43": 1.680515,
+        "31.3,-32": 1.680515
+      },
+      "sweptPlateMinMm": 0.0,
+      "strictlyBeforeStopMinMm": 0.0029728,
+      "sweptAdapterMinMm": 8.2599912,
+      "baselinePhysicalStopDegrees": -3.6034178521177997,
+      "baselinePhysicalOpenDegrees": -18.4707789114981,
+      "fullOpenVertexMaxErrorMm": 9e-07
+    },
+    "OUTBOARD": {
+      "axisMm": [
+        -2.6,
+        4.5,
+        -43.0
+      ],
+      "openDegrees": 19.18708887536495,
+      "loadedStopDegrees": 0.0,
+      "contact": {
+        "straightCheek": {
+          "representativePlateAndJawMm": [
+            0.0,
+            28.19,
+            -43.0
+          ],
+          "gapMm": 0.0
+        }
+      },
+      "centerGapAtYZMm": {
+        "24,-54": 0.0,
+        "24,-43": 0.0,
+        "24,-32": 0.0,
+        "28.19,-54": 0.0,
+        "28.19,-43": 0.0,
+        "28.19,-32": 0.0,
+        "31.3,-54": 0.0,
+        "31.3,-43": 0.0,
+        "31.3,-32": 0.0
+      },
+      "sweptPlateMinMm": 0.0,
+      "strictlyBeforeStopMinMm": 0.0023459,
+      "sweptAdapterMinMm": 8.5000005,
+      "baselinePhysicalStopDegrees": 0.0,
+      "baselinePhysicalOpenDegrees": 19.18708887536495,
+      "fullOpenVertexMaxErrorMm": 0.0
+    }
+  }
+}
