@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "default": "factory",
+  "palettes": [
+    {"id":"factory","label":"实物银黑","colors":{}},
+    {"id":"ink","label":"墨蓝与石墨","colors":{"flex.paint.silver":"#465E74","flex.paint.black":"#29343E"}},
+    {"id":"sand","label":"暖砂与炭黑","colors":{"flex.paint.silver":"#C9B79B","flex.paint.black":"#423F3B"}}
+  ]
+}

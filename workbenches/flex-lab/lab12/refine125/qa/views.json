@@ -1,0 +1,17 @@
+[
+  {"key":"frame","asset":"R03/robot/flex_robot_base_deck_rim_r02","only":"R124_DECK_UNDERFRAME","center":[0.228,-0.0337,-0.2535],"dir":[0.45,0.92,0.74],"span":0.77},
+  {"key":"deck","asset":"R03/plates/flex_deck_tile_col_2","center":[0.064,0.002,-0.043],"dir":[0.38,0.85,0.88],"span":0.130},
+  {"key":"rear","asset":"R03/robot/flex_robot_base_deck_rim_r02","center":[-0.075,0.177,-0.606],"dir":[-0.15,0.10,-1],"span":0.275},
+  {"key":"mount","asset":"R03/robot/flex_robot_base_deck_rim_r02","only":"CARRIAGE_X","center":[0.475,0.50,-0.435],"dir":[0.10,-0.03,1],"span":0.240},
+  {"key":"temperature","asset":"R03/modules/temperature_module_v2_left","center":[-0.018,0.001,-0.043],"dir":[-0.35,1.14,0.58],"span":0.173},
+  {"key":"cycler","asset":"R03/modules/flex_thermocycler_module_v2","center":[0.033,-0.010,-0.161],"dir":[-0.58,1.15,-0.91],"span":0.293},
+  {"key":"shaker","asset":"R03/modules/flex_heater_shaker_module_v1_left","center":[0.009,0.002,-0.044],"dir":[-0.61,0.8,0.55],"span":0.182},
+  {"key":"magnetic","asset":"R03/modules/flex_magnetic_block_v1","center":[0.064,0.024,-0.043],"dir":[0.45,0.9,0.75],"span":0.133},
+  {"key":"reader","asset":"R03/modules/absorbance_reader_v1","center":[0.076,-0.001,-0.043],"dir":[0.34,0.95,0.68],"span":0.159},
+  {"key":"hepa","asset":"R03/hepa/flex_hepa_uv_module","center":[0.05,0.062,0.03],"dir":[0.40,0.77,0.94],"span":0.74},
+  {"key":"hub","asset":"R03/stacker/flex_stacker_power_data_hub","center":[0.075,0.034,-0.017],"dir":[0.12,0.26,1],"span":0.118},
+  {"key":"vacuum","asset":"R03/vacuum/QC/vacuum_module_v1","center":[0.065,0.0118,-0.094],"dir":[0.25,0.23,-1],"span":0.032},
+  {"key":"buttons","asset":"R03/hepa/flex_hepa_uv_module","center":[0.344,0.032,0.320],"dir":[0.05,0.16,1],"span":0.100},
+  {"key":"reader-lid","asset":"R03/modules/opentrons_flex_lid_absorbance_plate_reader_module","center":[0.071,0.027,-0.043],"dir":[-0.36,0.58,1.0],"span":0.133},
+  {"key":"cycler-side","asset":"R03/modules/flex_thermocycler_module_v2","center":[0.11,-0.005,-0.128],"dir":[1,0.14,-0.29],"span":0.208}
+]

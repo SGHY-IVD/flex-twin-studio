@@ -1,0 +1,155 @@
+{
+  "baseline": "R12.4",
+  "assets": 21,
+  "changed": 6,
+  "anchors": 247,
+  "results": [
+    {
+      "asset": "R03/hepa/flex_hepa_uv_module",
+      "changed": true,
+      "anchors": 22,
+      "trianglesBefore": 44278,
+      "trianglesAfter": 46162
+    },
+    {
+      "asset": "R03/modules/absorbance_reader_v1",
+      "changed": true,
+      "anchors": 17,
+      "trianglesBefore": 31216,
+      "trianglesAfter": 31218
+    },
+    {
+      "asset": "R03/modules/opentrons_flex_lid_absorbance_plate_reader_module",
+      "changed": true,
+      "anchors": 14,
+      "trianglesBefore": 10812,
+      "trianglesAfter": 7170
+    },
+    {
+      "asset": "R03/vacuum/QC/vacuum_collar_short",
+      "changed": false,
+      "anchors": 11,
+      "trianglesBefore": 6503,
+      "trianglesAfter": 6503
+    },
+    {
+      "asset": "R03/vacuum/QC/vacuum_collar_tall",
+      "changed": false,
+      "anchors": 11,
+      "trianglesBefore": 6503,
+      "trianglesAfter": 6503
+    },
+    {
+      "asset": "R03/vacuum/QC/vacuum_hose_routing_example",
+      "changed": false,
+      "anchors": 11,
+      "trianglesBefore": 14328,
+      "trianglesAfter": 14328
+    },
+    {
+      "asset": "R03/vacuum/QC/vacuum_module_v1",
+      "changed": true,
+      "anchors": 26,
+      "trianglesBefore": 28677,
+      "trianglesAfter": 28731
+    },
+    {
+      "asset": "R03/vacuum/QC/vacuum_spacer_12_8mm",
+      "changed": false,
+      "anchors": 7,
+      "trianglesBefore": 3048,
+      "trianglesAfter": 3048
+    },
+    {
+      "asset": "R03/vacuum/QC/vacuum_spacer_3_2mm",
+      "changed": false,
+      "anchors": 7,
+      "trianglesBefore": 768,
+      "trianglesAfter": 768
+    },
+    {
+      "asset": "R03/vacuum/QC/vacuum_spacer_5_2mm",
+      "changed": false,
+      "anchors": 7,
+      "trianglesBefore": 768,
+      "trianglesAfter": 768
+    },
+    {
+      "asset": "R03/vacuum/QC/vacuum_spacer_7_25mm",
+      "changed": false,
+      "anchors": 7,
+      "trianglesBefore": 768,
+      "trianglesAfter": 768
+    },
+    {
+      "asset": "R03/vacuum/common/vacuum_carboy_holder",
+      "changed": false,
+      "anchors": 8,
+      "trianglesBefore": 11568,
+      "trianglesAfter": 11568
+    },
+    {
+      "asset": "R03/vacuum/common/vacuum_control_box",
+      "changed": true,
+      "anchors": 10,
+      "trianglesBefore": 11524,
+      "trianglesAfter": 11594
+    },
+    {
+      "asset": "R03/vacuum/common/vacuum_support_grid_384",
+      "changed": false,
+      "anchors": 6,
+      "trianglesBefore": 23756,
+      "trianglesAfter": 23756
+    },
+    {
+      "asset": "R03/vacuum/common/vacuum_support_grid_96",
+      "changed": false,
+      "anchors": 6,
+      "trianglesBefore": 8172,
+      "trianglesAfter": 8172
+    },
+    {
+      "asset": "R03/vacuum/common/vacuum_waste_carboy",
+      "changed": false,
+      "anchors": 9,
+      "trianglesBefore": 12864,
+      "trianglesAfter": 12864
+    },
+    {
+      "asset": "R03/vacuum/v10.1.0/vacuum_collar_short",
+      "changed": false,
+      "anchors": 11,
+      "trianglesBefore": 6501,
+      "trianglesAfter": 6501
+    },
+    {
+      "asset": "R03/vacuum/v10.1.0/vacuum_collar_tall",
+      "changed": false,
+      "anchors": 11,
+      "trianglesBefore": 6501,
+      "trianglesAfter": 6501
+    },
+    {
+      "asset": "R03/vacuum/v10.1.0/vacuum_legacy_spacer_short",
+      "changed": false,
+      "anchors": 10,
+      "trianglesBefore": 3816,
+      "trianglesAfter": 3816
+    },
+    {
+      "asset": "R03/vacuum/v10.1.0/vacuum_legacy_spacer_tall",
+      "changed": false,
+      "anchors": 10,
+      "trianglesBefore": 3816,
+      "trianglesAfter": 3816
+    },
+    {
+      "asset": "R03/vacuum/v10.1.0/vacuum_module_v1",
+      "changed": true,
+      "anchors": 26,
+      "trianglesBefore": 28672,
+      "trianglesAfter": 28726
+    }
+  ]
+}

@@ -35,7 +35,7 @@ FRAME = """
 """
 
 
-def photograph(entry, output, executable):
+def photograph(entry, output, executable, clean=False):
     entry=entry.resolve()
     output.parent.mkdir(parents=True,exist_ok=True)
     pose={'eye':[1.36,1.60,-.03],'target':[.52,1.42,-1.16]}
@@ -53,6 +53,8 @@ def photograph(entry, output, executable):
         page.wait_for_function("e=>readShot().eye.every((v,i)=>v===e[i])",arg=pose['eye'])
         screenshot_state=page.evaluate('({camera:readShot(),walk:flexWalkControls.state(),installed:flexReview.state().placed.length})')
         assert screenshot_state['walk']['mode']=='walk' and screenshot_state['installed']==8
+        if clean:
+            page.add_style_tag(content='#stage > :not(canvas){visibility:hidden!important}')
         page.screenshot(path=output,quality=96,timeout=120000)
         screenshot_state.update(pose=pose,entry=entry.name,sourceSHA256=sha256(entry.read_bytes()).hexdigest(),
                                 screenshotSHA256=sha256(output.read_bytes()).hexdigest())
@@ -63,4 +65,5 @@ def photograph(entry, output, executable):
 if __name__=='__main__':
     a=argparse.ArgumentParser(description=__doc__)
     a.add_argument('entry',type=Path);a.add_argument('jpeg',type=Path);a.add_argument('--chromium',default='/tmp/chromium')
-    opt=a.parse_args();photograph(opt.entry,opt.jpeg,opt.chromium)
+    a.add_argument('--clean',action='store_true',help='omit on-screen controls from the scene still')
+    opt=a.parse_args();photograph(opt.entry,opt.jpeg,opt.chromium,opt.clean)

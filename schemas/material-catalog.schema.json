@@ -45,6 +45,8 @@
         "opacity": { "type": "number", "minimum": 0, "maximum": 1 },
         "roughness": { "type": "number", "minimum": 0, "maximum": 1 },
         "metalness": { "type": "number", "minimum": 0, "maximum": 1 },
+        "clearcoat": { "type": "number", "minimum": 0, "maximum": 1 },
+        "clearcoatRoughness": { "type": "number", "minimum": 0, "maximum": 1 },
         "emissiveColor": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
       }
     }

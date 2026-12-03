@@ -1,5 +1,7 @@
 # Material System Contract
 
+The Flex workbench implements shared finish tokens, per-primitive archetype slots, and portable paint variants. [Mesh and finish authoring standard](FLEX_MESH_AND_FINISH_STANDARD.md)
+
 The material system is the shared language between asset authoring, renderer style, interaction picking, and runtime state presentation.
 
 It must stay split into four concerns:

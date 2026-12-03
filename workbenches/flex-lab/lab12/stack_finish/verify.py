@@ -63,7 +63,7 @@ def ray_hits(groups, y, z):
     return sorted(hits, key=lambda hit: hit[0], reverse=True)
 
 
-def verify(old, new):
+def verify(old, new, cover_roughness=None):
     parts = {
         PANEL: {"POLYCARBONATE_OUTER_PANE_MESH", "POLYCARBONATE_INSET_MESH",
                 "LOWER_OPAQUE_INTERFACE_MESH"},
@@ -93,7 +93,12 @@ def verify(old, new):
         for dy, dz in ((.0071, .0083), (-.027, -.031), (.011, -.023)):
             assert not ray_hits(panel, seat[1] + dy, seat[2] + dz), row
             hit = ray_hits(cover, dy, dz)[0][1]
-            assert hit["extras"]["stackerExterior"] and hit["pbrMetallicRoughness"]["roughnessFactor"] <= .34
+            assert hit["extras"]["stackerExterior"]
+            roughness = hit["pbrMetallicRoughness"]["roughnessFactor"]
+            if cover_roughness is None:
+                assert roughness <= .34  # original R12.4 cover
+            else:
+                assert roughness == cover_roughness
         if row != "A":
             assert ray_hits(panel, seat[1] + .0071, seat[2] - .0535), row
     print("Four through-open routes; four seated covers block the corresponding routes. "

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "flex.surface-finishes",
+  "label": "Flex 表面材质",
+  "tokens": [
+    {"id":"flex.paint.silver","label":"银色细纹喷漆","family":"paint","semanticKind":"visual","appearance":{"color":"#C0C2C2","metalness":0.32,"roughness":0.49,"clearcoat":0.075,"clearcoatRoughness":0.50}},
+    {"id":"flex.paint.black","label":"黑色细纹喷漆","family":"paint","semanticKind":"visual","appearance":{"color":"#343638","metalness":0.12,"roughness":0.52,"clearcoat":0.075,"clearcoatRoughness":0.50}},
+    {"id":"flex.surface.print","label":"铭牌与面板印刷","family":"label","semanticKind":"visual","appearance":{}},
+    {"id":"flex.surface.contact","label":"导电触点与镀层","family":"metal","semanticKind":"visual","appearance":{}},
+    {"id":"flex.surface.insulator","label":"接口绝缘体","family":"plastic","semanticKind":"visual","appearance":{}},
+    {"id":"flex.surface.indicator","label":"状态指示光学面","family":"emissive","semanticKind":"state-surface","surfaceRole":"indicator","appearance":{}},
+    {"id":"flex.surface.thermal","label":"传热金属面","family":"metal","semanticKind":"visual","appearance":{}},
+    {"id":"flex.surface.seal","label":"橡胶密封件","family":"rubber","semanticKind":"visual","appearance":{}}
+  ],
+  "bindings": [
+    {"materialName":"MAT_FLEX_PAINT_SILVER","tokenId":"flex.paint.silver","source":"asset-material-name"},
+    {"materialName":"MAT_FLEX_PAINT_BLACK","tokenId":"flex.paint.black","source":"asset-material-name"}
+  ]
+}

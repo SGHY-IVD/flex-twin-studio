@@ -1,0 +1,300 @@
+{
+  "release": "R12.5",
+  "baselineCommit": "550f86d2eab17bf2ed43d20c8ac61224f915f1ff",
+  "artifacts": {
+    "Flex_Lab_R12.html": {
+      "sha256": "00ec2190a325099a961feedb06acdc06679e6ccd199a7d4e579815decc2961ba",
+      "bytes": 57490544
+    },
+    "Flex_Lab_R12_Stream.html": {
+      "sha256": "71ebf564f04bd0ec89efa1dc7b833d68d1bae4e185d66fb049d258dccd47dc2c",
+      "bytes": 6117105
+    },
+    "assets-r12.json": {
+      "sha256": "9d727f275839d539ffb2d2d15f03fe4c713af2745e022b951df6c53d9ca2ad0f",
+      "bytes": 269839
+    },
+    "studio.hdr": {
+      "sha256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+      "bytes": 6312947
+    }
+  },
+  "reproducibleManifestFromCleanSourceAndAlternateHashSeed": "9d727f275839d539ffb2d2d15f03fe4c713af2745e022b951df6c53d9ca2ad0f",
+  "coverage": {
+    "hardwareEntries": 67,
+    "hardwareChanged": 50,
+    "flex.paint.black": 99,
+    "variantAssets": 32,
+    "flex.paint.silver": 170,
+    "unchangedOutsideScope": 62,
+    "verifiedHardwareDatums": 4916,
+    "verifiedHardwareClips": 47
+  },
+  "khronosAndThree": {
+    "inputFiles": 129,
+    "completed": 129,
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "reciprocalClipPairs": 17,
+    "lampBindings": 14,
+    "embeddedImages": 2054,
+    "clips": 48,
+    "contractActions": 64
+  },
+  "validatorWarningsByCode": {
+    "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": 1998
+  },
+  "offlinePacking": {
+    "decodedPages": 388,
+    "reconstructedModelFiles": 129,
+    "catalogEntries": 128,
+    "matchedStandaloneGLBsByteForByte": true,
+    "portableImages": true,
+    "studioHDRVerified": true,
+    "totalNodeOccurrences": 20045,
+    "totalAnchorNamedNodeOccurrences": 13282,
+    "totalAnimationClipOccurrences": 48
+  },
+  "surfaceVariants": {
+    "spec": "KHR_materials_variants",
+    "palettePickerOffline": {
+      "factory": {
+        "paintMaterials": 31,
+        "protectedMaterials": 152
+      },
+      "ink": {
+        "paintMaterials": 31,
+        "protectedMaterials": 152
+      },
+      "sand": {
+        "paintMaterials": 31,
+        "protectedMaterials": 152
+      },
+      "restored": {
+        "paintMaterials": 31,
+        "protectedMaterials": 152
+      },
+      "freshInspection": {
+        "paintMaterials": 4,
+        "protectedMaterials": 19
+      },
+      "restoredInspection": {
+        "paintMaterials": 4,
+        "protectedMaterials": 19
+      }
+    },
+    "nativeGlbRenderPixelChange": {
+      "factory": 0.0,
+      "ink": 0.34727,
+      "sand": 0.34238
+    }
+  },
+  "placementGeometry": {
+    "placements": 51,
+    "frameTriangles": 13750,
+    "seatingContacts": [
+      {
+        "asset": "R03/modules/temperature_module_v2_left",
+        "slot": "D1",
+        "node": "CADDY_DECK_SOCKET_HEADS_R12",
+        "contactHeightMM": 0.0
+      },
+      {
+        "asset": "R03/modules/temperature_module_v2_left",
+        "slot": "C1",
+        "node": "CADDY_DECK_SOCKET_HEADS_R12",
+        "contactHeightMM": 0.0
+      },
+      {
+        "asset": "R03/modules/temperature_module_v2_left",
+        "slot": "B1",
+        "node": "CADDY_DECK_SOCKET_HEADS_R12",
+        "contactHeightMM": 0.0
+      },
+      {
+        "asset": "R03/modules/temperature_module_v2_left",
+        "slot": "A1",
+        "node": "CADDY_DECK_SOCKET_HEADS_R12",
+        "contactHeightMM": 0.0
+      },
+      {
+        "asset": "R03/modules/temperature_module_v2_right",
+        "slot": "D3",
+        "node": "CADDY_DECK_SOCKET_HEADS_R12",
+        "contactHeightMM": 0.0
+      },
+      {
+        "asset": "R03/modules/temperature_module_v2_right",
+        "slot": "C3",
+        "node": "CADDY_DECK_SOCKET_HEADS_R12",
+        "contactHeightMM": 0.0
+      },
+      {
+        "asset": "R03/modules/temperature_module_v2_right",
+        "slot": "B3",
+        "node": "CADDY_DECK_SOCKET_HEADS_R12",
+        "contactHeightMM": 0.0
+      },
+      {
+        "asset": "R03/modules/temperature_module_v2_right",
+        "slot": "A3",
+        "node": "CADDY_DECK_SOCKET_HEADS_R12",
+        "contactHeightMM": 0.0
+      }
+    ],
+    "intersections": []
+  },
+  "runtimeInstallRestoreRemove": {
+    "sha256": "71ebf564f04bd0ec89efa1dc7b833d68d1bae4e185d66fb049d258dccd47dc2c",
+    "checks": {
+      "default": {
+        "coverPresent": true,
+        "framePresent": true,
+        "coverVisible": true,
+        "frameVisible": true,
+        "thermocyclerInstalled": false
+      },
+      "installed": {
+        "coverPresent": true,
+        "framePresent": true,
+        "coverVisible": false,
+        "frameVisible": true,
+        "thermocyclerInstalled": true
+      },
+      "restored": {
+        "coverPresent": true,
+        "framePresent": true,
+        "coverVisible": false,
+        "frameVisible": true,
+        "thermocyclerInstalled": true
+      },
+      "removed": {
+        "coverPresent": true,
+        "framePresent": true,
+        "coverVisible": true,
+        "frameVisible": true,
+        "thermocyclerInstalled": false
+      }
+    }
+  },
+  "deckConfiguration": {
+    "passed": true,
+    "threeRevision": "187",
+    "stablePlacedIds": true,
+    "savedVersion": 1,
+    "nativeSlots": 14,
+    "testedTipPorts": 96,
+    "failureIsolation": [
+      "incoming GLB failed",
+      "helper GLB failed",
+      "post-attach observer failed",
+      "children edited during preload",
+      "concurrent same-slot replacement"
+    ],
+    "multislot": [
+      "B1",
+      "A1"
+    ],
+    "hydratedPlacements": 4,
+    "stagedSHA256": {
+      "assembly/assembly.js": "6c236fd1bef6eecb7358afdb351bbb027e7f9889b18dd906b5baa262eb7298c9",
+      "assembly/deck.js": "7eae187c514f74fcd2d886b02ca76d430583ad6f88661af6cb42c332fc8c9710",
+      "assembly/placement.js": "077e1f28baef8ee9cafa946d8e25ddf4689708714e859400d6148a6d8c9114f3",
+      "assembly/mounts.json": "90c141b676fbdc1e43ab31c30ccf6a94c7448cdf1f7a4de6a4570a31936f0f72"
+    }
+  },
+  "thermocyclerClearance": {
+    "R03/modules/flex_magnetic_block_v1": {
+      "original_nodes_checked": 239,
+      "rings": 96,
+      "shared_ring_meshes": 1,
+      "passive_travel_mm": 0.5
+    },
+    "R03/modules/flex_thermocycler_module_v2": {
+      "original_nodes_checked": 108,
+      "clear_apertures": 240,
+      "backing_depth_mm": [
+        3.62,
+        3.62
+      ],
+      "closed_LWH_mm": [
+        244.95,
+        172.0,
+        170.35
+      ],
+      "open_height_mm": 310.1,
+      "guard_intersection_checks": 2664
+    },
+    "R04/other/opentrons_calibration_adapter_thermocycler_module": {
+      "original_nodes_checked": 38,
+      "probe_targets": 6,
+      "well_anchors": 6
+    }
+  },
+  "sameCameraViews": [
+    {
+      "view": "frame",
+      "rgbChangedByAtLeast4": 0.17836
+    },
+    {
+      "view": "deck",
+      "rgbChangedByAtLeast4": 0.44103
+    },
+    {
+      "view": "rear",
+      "rgbChangedByAtLeast4": 0.15935
+    },
+    {
+      "view": "mount",
+      "rgbChangedByAtLeast4": 0.36839
+    },
+    {
+      "view": "temperature",
+      "rgbChangedByAtLeast4": 0.31305
+    },
+    {
+      "view": "cycler",
+      "rgbChangedByAtLeast4": 0.39809
+    },
+    {
+      "view": "shaker",
+      "rgbChangedByAtLeast4": 0.21821
+    },
+    {
+      "view": "magnetic",
+      "rgbChangedByAtLeast4": 0.21876
+    },
+    {
+      "view": "reader",
+      "rgbChangedByAtLeast4": 0.09991
+    },
+    {
+      "view": "hepa",
+      "rgbChangedByAtLeast4": 0.26401
+    },
+    {
+      "view": "hub",
+      "rgbChangedByAtLeast4": 0.39351
+    },
+    {
+      "view": "vacuum",
+      "rgbChangedByAtLeast4": 0.00795
+    },
+    {
+      "view": "buttons",
+      "rgbChangedByAtLeast4": 0.2565
+    },
+    {
+      "view": "reader-lid",
+      "rgbChangedByAtLeast4": 0.47103
+    },
+    {
+      "view": "cycler-side",
+      "rgbChangedByAtLeast4": 0.35823
+    }
+  ],
+  "mainApp": {
+    "passingTests": 121,
+    "productionBuild": true
+  }
+}
