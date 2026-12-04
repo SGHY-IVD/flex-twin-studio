@@ -1,0 +1,468 @@
+{
+  "status": "accepted-local-digital-baseline",
+  "asset": "Flex Magnetic Block GEN1",
+  "version": "R7",
+  "acceptance": "Sentinel_df126c3ba47c8191a73f885444d9adc4",
+  "proofScope": "3D asset and digital installation checks, not physical tolerance or calibration",
+  "pinnedDeck": {
+    "path": "shared-data/deck/definitions/5/ot3_standard.json",
+    "sha256": "5cd5198d5321751470152b3486b99baef522c9741cb0a3878857e0f1f84d2683"
+  },
+  "native": {
+    "file": "Flex_Magnetic_Block_GEN1_Master.blend",
+    "bytes": 3143318,
+    "sha256": "652fa1236687a4af8570d48bc7a83fd886faeb999380d70adfea9f641a799f94",
+    "path": "Blender/Flex_Magnetic_Block_GEN1_Master.blend"
+  },
+  "lods": {
+    "LOD0": {
+      "bytes": 4543108,
+      "triangles": 336052,
+      "uniqueTriangles": 112042,
+      "primitivesInstanced": 109,
+      "sha256": "62956d32ab4f2d0705187399274b54155e898d1af7d29f1824daf26241949366",
+      "file": "Flex_Magnetic_Block_GEN1_R7_LOD0.glb",
+      "anchorCount": 109,
+      "nodeCount": 248,
+      "mounts": {
+        "D1": {
+          "mountXYZMm": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "workOriginXYZMm": [
+            0.0,
+            38.000003,
+            0.0
+          ],
+          "errorMm": 2.5033950805664062e-06
+        },
+        "C1": {
+          "mountXYZMm": [
+            0.0,
+            0.0,
+            -107.0
+          ],
+          "workOriginXYZMm": [
+            0.0,
+            38.000003,
+            -107.0
+          ],
+          "errorMm": 2.6205716057992706e-06
+        },
+        "B1": {
+          "mountXYZMm": [
+            0.0,
+            0.0,
+            -214.0
+          ],
+          "workOriginXYZMm": [
+            0.0,
+            38.000003,
+            -214.0
+          ],
+          "errorMm": 2.9442522609778567e-06
+        },
+        "A1": {
+          "mountXYZMm": [
+            0.0,
+            0.0,
+            -321.0
+          ],
+          "workOriginXYZMm": [
+            0.0,
+            38.000003,
+            -321.0
+          ],
+          "errorMm": 1.0090628029732459e-05
+        },
+        "D2": {
+          "mountXYZMm": [
+            164.0,
+            0.0,
+            -0.0
+          ],
+          "workOriginXYZMm": [
+            164.0,
+            38.000003,
+            0.0
+          ],
+          "errorMm": 5.175660454295256e-06
+        },
+        "C2": {
+          "mountXYZMm": [
+            164.0,
+            0.0,
+            -107.0
+          ],
+          "workOriginXYZMm": [
+            164.0,
+            38.000003,
+            -107.0
+          ],
+          "errorMm": 5.233342120468817e-06
+        },
+        "B2": {
+          "mountXYZMm": [
+            164.0,
+            0.0,
+            -214.0
+          ],
+          "workOriginXYZMm": [
+            164.0,
+            38.000003,
+            -214.0
+          ],
+          "errorMm": 5.402693363964396e-06
+        },
+        "A2": {
+          "mountXYZMm": [
+            164.0,
+            0.0,
+            -321.0
+          ],
+          "workOriginXYZMm": [
+            164.0,
+            38.000003,
+            -321.0
+          ],
+          "errorMm": 1.1060797812236423e-05
+        },
+        "D3": {
+          "mountXYZMm": [
+            328.0,
+            0.0,
+            -0.0
+          ],
+          "workOriginXYZMm": [
+            328.0,
+            38.000003,
+            0.0
+          ],
+          "errorMm": 9.399408692274788e-06
+        },
+        "C3": {
+          "mountXYZMm": [
+            328.0,
+            0.0,
+            -107.0
+          ],
+          "workOriginXYZMm": [
+            328.0,
+            38.000003,
+            -107.0
+          ],
+          "errorMm": 9.431293250457656e-06
+        },
+        "B3": {
+          "mountXYZMm": [
+            328.0,
+            0.0,
+            -214.0
+          ],
+          "workOriginXYZMm": [
+            328.0,
+            38.000003,
+            -214.0
+          ],
+          "errorMm": 9.52630664062836e-06
+        },
+        "A3": {
+          "mountXYZMm": [
+            328.0,
+            0.0,
+            -321.0
+          ],
+          "workOriginXYZMm": [
+            328.0,
+            38.000003,
+            -321.0
+          ],
+          "errorMm": 1.3561071892347933e-05
+        }
+      },
+      "labwareFits": {
+        "NEST_DEEPWELL_SEATED_ORIGIN_ANCHOR": {
+          "sceneLocalXYZMm": [
+            0.0,
+            35.340004,
+            0.0
+          ],
+          "applicationOffsetRobotXYZMm": [
+            0.0,
+            0.0,
+            35.34
+          ]
+        },
+        "TOUGH_PCR_SEATED_ORIGIN_ANCHOR": {
+          "sceneLocalXYZMm": [
+            0.0,
+            34.460001,
+            0.0
+          ],
+          "applicationOffsetRobotXYZMm": [
+            0.0,
+            0.0,
+            34.46
+          ]
+        }
+      },
+      "animationTravelSceneMm": {
+        "Spring_bed_passive_load": [
+          0.0,
+          -0.5,
+          0.0
+        ],
+        "R10_Mag_Bed_Release": [
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "workAreaOriginFromCutoutRobotXYZMm": [
+        0,
+        0,
+        38
+      ],
+      "officialDeckFixtureCount": 12,
+      "notes": [
+        "Appearance mesh and hierarchy change: black upper now under SPRING_MOUNTED_BED with its magnets and face print.",
+        "Legacy R12.5 fixed product mark / old appearance tests are not the R7 release contract."
+      ],
+      "removedOptionalAppearanceExtensions": [
+        "KHR_materials_variants"
+      ],
+      "ringAppearanceAttributesRemoved": [
+        "TEXCOORD_1"
+      ],
+      "path": "GLB/Flex_Magnetic_Block_GEN1_R7_LOD0.glb"
+    },
+    "LOD1": {
+      "bytes": 2730696,
+      "triangles": 99916,
+      "uniqueTriangles": 52226,
+      "primitivesInstanced": 109,
+      "sha256": "7ed0ca26a7bfa8307d494aba2c2abe23898a947aa6b1c48036c5ed823f313616",
+      "file": "Flex_Magnetic_Block_GEN1_R7_LOD1.glb",
+      "anchorCount": 109,
+      "nodeCount": 248,
+      "mounts": {
+        "D1": {
+          "mountXYZMm": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "workOriginXYZMm": [
+            0.0,
+            38.000003,
+            0.0
+          ],
+          "errorMm": 2.5033950805664062e-06
+        },
+        "C1": {
+          "mountXYZMm": [
+            0.0,
+            0.0,
+            -107.0
+          ],
+          "workOriginXYZMm": [
+            0.0,
+            38.000003,
+            -107.0
+          ],
+          "errorMm": 2.6205716057992706e-06
+        },
+        "B1": {
+          "mountXYZMm": [
+            0.0,
+            0.0,
+            -214.0
+          ],
+          "workOriginXYZMm": [
+            0.0,
+            38.000003,
+            -214.0
+          ],
+          "errorMm": 2.9442522609778567e-06
+        },
+        "A1": {
+          "mountXYZMm": [
+            0.0,
+            0.0,
+            -321.0
+          ],
+          "workOriginXYZMm": [
+            0.0,
+            38.000003,
+            -321.0
+          ],
+          "errorMm": 1.0090628029732459e-05
+        },
+        "D2": {
+          "mountXYZMm": [
+            164.0,
+            0.0,
+            -0.0
+          ],
+          "workOriginXYZMm": [
+            164.0,
+            38.000003,
+            0.0
+          ],
+          "errorMm": 5.175660454295256e-06
+        },
+        "C2": {
+          "mountXYZMm": [
+            164.0,
+            0.0,
+            -107.0
+          ],
+          "workOriginXYZMm": [
+            164.0,
+            38.000003,
+            -107.0
+          ],
+          "errorMm": 5.233342120468817e-06
+        },
+        "B2": {
+          "mountXYZMm": [
+            164.0,
+            0.0,
+            -214.0
+          ],
+          "workOriginXYZMm": [
+            164.0,
+            38.000003,
+            -214.0
+          ],
+          "errorMm": 5.402693363964396e-06
+        },
+        "A2": {
+          "mountXYZMm": [
+            164.0,
+            0.0,
+            -321.0
+          ],
+          "workOriginXYZMm": [
+            164.0,
+            38.000003,
+            -321.0
+          ],
+          "errorMm": 1.1060797812236423e-05
+        },
+        "D3": {
+          "mountXYZMm": [
+            328.0,
+            0.0,
+            -0.0
+          ],
+          "workOriginXYZMm": [
+            328.0,
+            38.000003,
+            0.0
+          ],
+          "errorMm": 9.399408692274788e-06
+        },
+        "C3": {
+          "mountXYZMm": [
+            328.0,
+            0.0,
+            -107.0
+          ],
+          "workOriginXYZMm": [
+            328.0,
+            38.000003,
+            -107.0
+          ],
+          "errorMm": 9.431293250457656e-06
+        },
+        "B3": {
+          "mountXYZMm": [
+            328.0,
+            0.0,
+            -214.0
+          ],
+          "workOriginXYZMm": [
+            328.0,
+            38.000003,
+            -214.0
+          ],
+          "errorMm": 9.52630664062836e-06
+        },
+        "A3": {
+          "mountXYZMm": [
+            328.0,
+            0.0,
+            -321.0
+          ],
+          "workOriginXYZMm": [
+            328.0,
+            38.000003,
+            -321.0
+          ],
+          "errorMm": 1.3561071892347933e-05
+        }
+      },
+      "labwareFits": {
+        "NEST_DEEPWELL_SEATED_ORIGIN_ANCHOR": {
+          "sceneLocalXYZMm": [
+            0.0,
+            35.340004,
+            0.0
+          ],
+          "applicationOffsetRobotXYZMm": [
+            0.0,
+            0.0,
+            35.34
+          ]
+        },
+        "TOUGH_PCR_SEATED_ORIGIN_ANCHOR": {
+          "sceneLocalXYZMm": [
+            0.0,
+            34.460001,
+            0.0
+          ],
+          "applicationOffsetRobotXYZMm": [
+            0.0,
+            0.0,
+            34.46
+          ]
+        }
+      },
+      "animationTravelSceneMm": {
+        "Spring_bed_passive_load": [
+          0.0,
+          -0.5,
+          0.0
+        ],
+        "R10_Mag_Bed_Release": [
+          0.0,
+          0.5,
+          0.0
+        ]
+      },
+      "workAreaOriginFromCutoutRobotXYZMm": [
+        0,
+        0,
+        38
+      ],
+      "officialDeckFixtureCount": 12,
+      "notes": [
+        "Appearance mesh and hierarchy change: black upper now under SPRING_MOUNTED_BED with its magnets and face print.",
+        "Legacy R12.5 fixed product mark / old appearance tests are not the R7 release contract."
+      ],
+      "removedOptionalAppearanceExtensions": [
+        "KHR_materials_variants"
+      ],
+      "ringAppearanceAttributesRemoved": [
+        "TEXCOORD_1"
+      ],
+      "path": "GLB/Flex_Magnetic_Block_GEN1_R7_LOD1.glb"
+    }
+  },
+  "published": false,
+  "artifactIntake": "Sentinel_0cb8515938e8819198573d112aabb71c",
+  "applicationAliasReplaced": false
+}
