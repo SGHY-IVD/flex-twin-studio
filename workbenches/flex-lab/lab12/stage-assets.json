@@ -41,6 +41,15 @@
       ]
     },
     "temperatureModule": {
+      "stageApproval": {
+        "status": "accepted-stage-baseline",
+        "scope": "Current reviewed asset and installed caddy, both LODs. Stage approval is not a statement of physical validation.",
+        "basis": "User confirmed the current temperature and heater-shaker assets were already reviewed and are fixed for this iteration.",
+        "productSHA256": {
+          "deck_fit/GLB/Flex_Temperature_GEN2_LOD0.glb": "5df0cec1e409d2e2a04254ceaea40bf39b52a1a2ff6fb1cb54eec2d860c094ea",
+          "deck_fit/GLB/Flex_Temperature_GEN2_LOD1.glb": "93d1a64c915dcfb1be7d62adf5191d914a28a8cc90b015f48a1443378ba09c0a"
+        }
+      },
       "role": "existing-reference",
       "fit": "deck_fit/QA/official_coordinates.json",
       "products": [
@@ -58,6 +67,15 @@
       ]
     },
     "heaterShakerModule": {
+      "stageApproval": {
+        "status": "accepted-stage-baseline",
+        "scope": "Current reviewed asset and installed caddy, both LODs. Stage approval is not a statement of physical validation.",
+        "basis": "User confirmed the current temperature and heater-shaker assets were already reviewed and are fixed for this iteration.",
+        "productSHA256": {
+          "deck_fit/GLB/Flex_Heater_Shaker_GEN1_LOD0.glb": "45868daa81d503be3064e4156df6c3251197f49d80297e3a157453ea685a7276",
+          "deck_fit/GLB/Flex_Heater_Shaker_GEN1_LOD1.glb": "40480342913a1251267c021c6afb9e497ecfd79a395988bd2c5c86cf22c6cd09"
+        }
+      },
       "role": "existing-reference",
       "authoring": "heater_shaker_indicator/AUTHORING.md",
       "fit": "deck_fit/QA/official_coordinates.json",
@@ -68,6 +86,76 @@
       ],
       "authoringStatus": "verified-current-native-LOD0",
       "nativeVerification": "heater_shaker_indicator/QA/native_verified.json"
+    },
+    "magneticBlockGen1": {
+      "status": "accepted-stage-baseline",
+      "baseline": "R7",
+      "productRecord": "magnetic_block_gen1/QA/release.json",
+      "guide": "magnetic_block_gen1/README.md",
+      "currentEditable": "magnetic_block_gen1/Blender/Flex_Magnetic_Block_GEN1_Master.blend",
+      "products": [
+        "magnetic_block_gen1/GLB/Flex_Magnetic_Block_GEN1_R7_LOD0.glb",
+        "magnetic_block_gen1/GLB/Flex_Magnetic_Block_GEN1_R7_LOD1.glb"
+      ],
+      "defaultRuntimeLOD": "LOD1",
+      "deploymentStatus": "registered-source-only; legacy runtime alias and Pages unchanged",
+      "approval": {
+        "scope": "Flex Magnetic Block GEN1 R7, both GLB detail levels and editable Blender master",
+        "productSHA256": {
+          "Flex_Magnetic_Block_GEN1_R7_LOD0.glb": "62956d32ab4f2d0705187399274b54155e898d1af7d29f1824daf26241949366",
+          "Flex_Magnetic_Block_GEN1_R7_LOD1.glb": "7ed0ca26a7bfa8307d494aba2c2abe23898a947aa6b1c48036c5ed823f313616"
+        }
+      }
+    },
+    "thermocyclerGen2": {
+      "status": "accepted-stage-baseline",
+      "baseline": "R17",
+      "dataRevision": 1,
+      "productRecord": "thermocycler_gen2/QA/release.json",
+      "guide": "thermocycler_gen2/README.md",
+      "currentEditable": "thermocycler_gen2/Blender/Flex_Thermocycler_GEN2_R17_Master.blend",
+      "authoringStatus": "verified-current-editable-recovered-from-accepted-LOD0",
+      "rebuild": "thermocycler_gen2/Sources/finalize.py",
+      "anchorCatalog": "thermocycler_gen2/QA/anchor-catalog.json",
+      "nativeVerification": "thermocycler_gen2/QA/native.json",
+      "productChecks": [
+        "thermocycler_gen2/Sources/verify.py",
+        "thermocycler_gen2/QA/anchor-validator.json",
+        "thermocycler_gen2/QA/gltf-validator.jsonl"
+      ],
+      "products": [
+        "thermocycler_gen2/GLB/Flex_Thermocycler_GEN2_R17_LOD0.glb",
+        "thermocycler_gen2/GLB/Flex_Thermocycler_GEN2_R17_LOD1.glb"
+      ],
+      "defaultRuntimeLOD": "LOD1",
+      "deploymentStatus": "registered-source-only; legacy runtime alias and Pages unchanged",
+      "approval": {
+        "scope": "Accepted R17 Thermocycler GEN2 and Caddy: LOD0/LOD1 and checked editable master; digital, not physical",
+        "productSHA256": {
+          "Flex_Thermocycler_GEN2_R17_LOD0.glb": "149d5bf022c3a383690dd83d19c035c3560ee4baa66a22258edaacfec43d6277",
+          "Flex_Thermocycler_GEN2_R17_LOD1.glb": "5cd44b1553e2b46a28623117830a2fc97e9b65744608648b0cd5f0fb7432aa8b"
+        }
+      }
+    },
+    "stagingAreaRightSlot": {
+      "status": "reviewed-coordinate-verified",
+      "baseline": "R4",
+      "productRecord": "staging_area/QA/release-check.json",
+      "guide": "staging_area/README.md",
+      "currentEditable": "staging_area/Blender/Flex_Staging_Area_Master.blend",
+      "productChecks": [
+        "staging_area/verify.py"
+      ],
+      "products": [
+        "staging_area/GLB/Flex_Staging_Area_R4_LOD0.glb",
+        "staging_area/GLB/Flex_Staging_Area_R4_LOD1.glb"
+      ],
+      "defaultRuntimeLOD": "LOD1",
+      "deploymentStatus": "registered-source-only; legacy runtime alias and Pages unchanged",
+      "productSHA256": {
+        "Flex_Staging_Area_R4_LOD0.glb": "529cda0444cc70582c291bc2beca70dd128ac0763bbd51c91fcc0a28ffbf8a20",
+        "Flex_Staging_Area_R4_LOD1.glb": "acb441805afe0d3da9630036ed3ad2dda796654046982621d035033de29d13db"
+      }
     }
   },
   "acceptance": {
