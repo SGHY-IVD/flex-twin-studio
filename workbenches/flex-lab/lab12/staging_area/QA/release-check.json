@@ -1,0 +1,1506 @@
+{
+  "asset": "Flex standard right-side staging plate",
+  "version": "R4",
+  "scope": "digital fit and action-region registration, not physical tolerance or robot calibration",
+  "deckDefinition": "shared-data/deck/definitions/5/ot3_standard.json",
+  "sha256Deck": "5cd5198d5321751470152b3486b99baef522c9741cb0a3878857e0f1f84d2683",
+  "fixture": "stagingAreaRightSlot",
+  "lods": {
+    "LOD0": {
+      "sha256": "529cda0444cc70582c291bc2beca70dd128ac0763bbd51c91fcc0a28ffbf8a20",
+      "file": "Flex_Staging_Area_R4_LOD0.glb",
+      "mounts": [
+        {
+          "cutout": "cutoutD3",
+          "pitchMm": 237.49999422580004,
+          "axisResults": [
+            {
+              "side": "LEFT",
+              "deviceXYZMm": [
+                315.5000088736415,
+                43.0000014603138,
+                0.0
+              ],
+              "receiverRadialErrorMm": 2.1797216946937457e-05
+            },
+            {
+              "side": "RIGHT",
+              "deviceXYZMm": [
+                553.0000030994415,
+                43.0000014603138,
+                0.0
+              ],
+              "receiverRadialErrorMm": 1.604065533735661e-05
+            }
+          ]
+        },
+        {
+          "cutout": "cutoutC3",
+          "pitchMm": 237.49999422580004,
+          "axisResults": [
+            {
+              "side": "LEFT",
+              "deviceXYZMm": [
+                315.5000088736415,
+                150.00000223517418,
+                0.0
+              ],
+              "receiverRadialErrorMm": 2.186280297347462e-05
+            },
+            {
+              "side": "RIGHT",
+              "deviceXYZMm": [
+                553.0000030994415,
+                150.00000223517418,
+                0.0
+              ],
+              "receiverRadialErrorMm": 1.6129665553785682e-05
+            }
+          ]
+        },
+        {
+          "cutout": "cutoutB3",
+          "pitchMm": 237.49999422580004,
+          "axisResults": [
+            {
+              "side": "LEFT",
+              "deviceXYZMm": [
+                315.5000088736415,
+                257.00000301003456,
+                0.0
+              ],
+              "receiverRadialErrorMm": 2.195555643352084e-05
+            },
+            {
+              "side": "RIGHT",
+              "deviceXYZMm": [
+                553.0000030994415,
+                257.00000301003456,
+                0.0
+              ],
+              "receiverRadialErrorMm": 1.625516580430751e-05
+            }
+          ]
+        },
+        {
+          "cutout": "cutoutA3",
+          "pitchMm": 237.49999422580004,
+          "axisResults": [
+            {
+              "side": "LEFT",
+              "deviceXYZMm": [
+                315.5000088736415,
+                364.00001123547554,
+                0.0
+              ],
+              "receiverRadialErrorMm": 2.447901266104735e-05
+            },
+            {
+              "side": "RIGHT",
+              "deviceXYZMm": [
+                553.0000030994415,
+                364.00001123547554,
+                0.0
+              ],
+              "receiverRadialErrorMm": 1.9529618989620003e-05
+            }
+          ]
+        }
+      ],
+      "workAreas": [
+        {
+          "slot": "D3",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                328.0,
+                0.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                -0.0,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                456.0,
+                0.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                -0.0,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                328.0,
+                86.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                86.0000029206276,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                456.0,
+                86.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                86.0000029206276,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                392.0,
+                43.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                392.0000120997429,
+                43.0000014603138,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.2099742889404297e-05
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "D4",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                492.0,
+                0.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                -0.0,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906062702794e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                620.0,
+                0.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                -0.0,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                492.0,
+                86.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                86.0,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906062702794e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                620.0,
+                86.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                86.0,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                556.0,
+                43.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                556.000009059906,
+                43.0,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "C3",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                328.0,
+                107.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                107.00000077486038,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                456.0,
+                107.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                107.00000077486038,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                328.0,
+                193.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                193.00000369548798,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                456.0,
+                193.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                193.00000369548798,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                392.0,
+                150.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                392.0000120997429,
+                150.00000223517418,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.2099742889404297e-05
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "C4",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                492.0,
+                107.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                107.00000077486038,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906062702794e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                620.0,
+                107.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                107.00000077486038,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                492.0,
+                193.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                193.0000007748604,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906062702794e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                620.0,
+                193.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                193.0000007748604,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                556.0,
+                150.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                556.000009059906,
+                150.00000077486038,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "B3",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                328.0,
+                214.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                214.00000154972076,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                456.0,
+                214.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                214.00000154972076,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                328.0,
+                300.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                300.00000447034836,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                456.0,
+                300.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                300.00000447034836,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                392.0,
+                257.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                392.0000120997429,
+                257.00000301003456,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.2099742889404297e-05
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "B4",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                492.0,
+                214.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                214.00000154972076,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906062702794e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                620.0,
+                214.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                214.00000154972076,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                492.0,
+                300.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                300.00000154972076,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906062702794e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                620.0,
+                300.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                300.00000154972076,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                556.0,
+                257.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                556.000009059906,
+                257.00000154972076,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "A3",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                328.0,
+                321.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                321.00000977516174,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.775161743164062e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                456.0,
+                321.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                321.00000977516174,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                328.0,
+                407.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                407.00001269578934,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.2695789337158203e-05
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                456.0,
+                407.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                407.00001269578934,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                392.0,
+                364.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                392.0000120997429,
+                364.00001123547554,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.2099742889404297e-05
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "A4",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                492.0,
+                321.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                321.00000977516174,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.775161743164062e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                620.0,
+                321.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                321.00000977516174,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.775161743164062e-06
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                492.0,
+                407.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                407.00000977516174,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.775161743164062e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                620.0,
+                407.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                407.00000977516174,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.775161743164062e-06
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                556.0,
+                364.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                556.000009059906,
+                364.00000977516174,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.775161743164062e-06
+            }
+          ],
+          "surfaceProbes": 16
+        }
+      ],
+      "bytes": 981748,
+      "triangles": 29118,
+      "uniqueTriangles": 19856,
+      "primitivesInstanced": 22
+    },
+    "LOD1": {
+      "sha256": "acb441805afe0d3da9630036ed3ad2dda796654046982621d035033de29d13db",
+      "file": "Flex_Staging_Area_R4_LOD1.glb",
+      "mounts": [
+        {
+          "cutout": "cutoutD3",
+          "pitchMm": 237.49999422580004,
+          "axisResults": [
+            {
+              "side": "LEFT",
+              "deviceXYZMm": [
+                315.5000088736415,
+                43.0000014603138,
+                0.0
+              ],
+              "receiverRadialErrorMm": 2.1797216946937457e-05
+            },
+            {
+              "side": "RIGHT",
+              "deviceXYZMm": [
+                553.0000030994415,
+                43.0000014603138,
+                0.0
+              ],
+              "receiverRadialErrorMm": 1.604065533735661e-05
+            }
+          ]
+        },
+        {
+          "cutout": "cutoutC3",
+          "pitchMm": 237.49999422580004,
+          "axisResults": [
+            {
+              "side": "LEFT",
+              "deviceXYZMm": [
+                315.5000088736415,
+                150.00000223517418,
+                0.0
+              ],
+              "receiverRadialErrorMm": 2.186280297347462e-05
+            },
+            {
+              "side": "RIGHT",
+              "deviceXYZMm": [
+                553.0000030994415,
+                150.00000223517418,
+                0.0
+              ],
+              "receiverRadialErrorMm": 1.6129665553785682e-05
+            }
+          ]
+        },
+        {
+          "cutout": "cutoutB3",
+          "pitchMm": 237.49999422580004,
+          "axisResults": [
+            {
+              "side": "LEFT",
+              "deviceXYZMm": [
+                315.5000088736415,
+                257.00000301003456,
+                0.0
+              ],
+              "receiverRadialErrorMm": 2.195555643352084e-05
+            },
+            {
+              "side": "RIGHT",
+              "deviceXYZMm": [
+                553.0000030994415,
+                257.00000301003456,
+                0.0
+              ],
+              "receiverRadialErrorMm": 1.625516580430751e-05
+            }
+          ]
+        },
+        {
+          "cutout": "cutoutA3",
+          "pitchMm": 237.49999422580004,
+          "axisResults": [
+            {
+              "side": "LEFT",
+              "deviceXYZMm": [
+                315.5000088736415,
+                364.00001123547554,
+                0.0
+              ],
+              "receiverRadialErrorMm": 2.447901266104735e-05
+            },
+            {
+              "side": "RIGHT",
+              "deviceXYZMm": [
+                553.0000030994415,
+                364.00001123547554,
+                0.0
+              ],
+              "receiverRadialErrorMm": 1.9529618989620003e-05
+            }
+          ]
+        }
+      ],
+      "workAreas": [
+        {
+          "slot": "D3",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                328.0,
+                0.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                -0.0,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                456.0,
+                0.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                -0.0,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                328.0,
+                86.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                86.0000029206276,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                456.0,
+                86.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                86.0000029206276,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                392.0,
+                43.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                392.0000120997429,
+                43.0000014603138,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.2099742889404297e-05
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "D4",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                492.0,
+                0.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                -0.0,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906062702794e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                620.0,
+                0.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                -0.0,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                492.0,
+                86.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                86.0,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906062702794e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                620.0,
+                86.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                86.0,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                556.0,
+                43.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                556.000009059906,
+                43.0,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "C3",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                328.0,
+                107.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                107.00000077486038,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                456.0,
+                107.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                107.00000077486038,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                328.0,
+                193.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                193.00000369548798,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                456.0,
+                193.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                193.00000369548798,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                392.0,
+                150.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                392.0000120997429,
+                150.00000223517418,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.2099742889404297e-05
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "C4",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                492.0,
+                107.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                107.00000077486038,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906062702794e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                620.0,
+                107.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                107.00000077486038,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                492.0,
+                193.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                193.0000007748604,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906062702794e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                620.0,
+                193.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                193.0000007748604,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                556.0,
+                150.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                556.000009059906,
+                150.00000077486038,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "B3",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                328.0,
+                214.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                214.00000154972076,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                456.0,
+                214.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                214.00000154972076,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                328.0,
+                300.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                300.00000447034836,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                456.0,
+                300.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                300.00000447034836,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                392.0,
+                257.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                392.0000120997429,
+                257.00000301003456,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.2099742889404297e-05
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "B4",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                492.0,
+                214.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                214.00000154972076,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906062702794e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                620.0,
+                214.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                214.00000154972076,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                492.0,
+                300.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                300.00000154972076,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906062702794e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                620.0,
+                300.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                300.00000154972076,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                556.0,
+                257.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                556.000009059906,
+                257.00000154972076,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.059906005859375e-06
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "A3",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                328.0,
+                321.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                321.00000977516174,
+                0.0
+              ],
+              "maxAxisErrorMm": 9.775161743164062e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                456.0,
+                321.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                321.00000977516174,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                328.0,
+                407.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                328.000009059906,
+                407.00001269578934,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.2695789337158203e-05
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                456.0,
+                407.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                456.0000151395798,
+                407.00001269578934,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.5139579772949219e-05
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                392.0,
+                364.0,
+                0.0
+              ],
+              "actualDeviceXYZMm": [
+                392.0000120997429,
+                364.00001123547554,
+                0.0
+              ],
+              "maxAxisErrorMm": 1.2099742889404297e-05
+            }
+          ],
+          "surfaceProbes": 16
+        },
+        {
+          "slot": "A4",
+          "sizeMm": [
+            128.0,
+            86.0
+          ],
+          "cornersAndCenter": [
+            {
+              "name": "ORIGIN",
+              "expectedDeviceXYZMm": [
+                492.0,
+                321.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                321.00000977516174,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.775161743164062e-06
+            },
+            {
+              "name": "FRONT_RIGHT",
+              "expectedDeviceXYZMm": [
+                620.0,
+                321.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                321.00000977516174,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.775161743164062e-06
+            },
+            {
+              "name": "REAR_LEFT",
+              "expectedDeviceXYZMm": [
+                492.0,
+                407.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                492.00000905990606,
+                407.00000977516174,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.775161743164062e-06
+            },
+            {
+              "name": "OPPOSITE_CORNER",
+              "expectedDeviceXYZMm": [
+                620.0,
+                407.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                620.000009059906,
+                407.00000977516174,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.775161743164062e-06
+            },
+            {
+              "name": "CENTER",
+              "expectedDeviceXYZMm": [
+                556.0,
+                364.0,
+                14.5
+              ],
+              "actualDeviceXYZMm": [
+                556.000009059906,
+                364.00000977516174,
+                14.5
+              ],
+              "maxAxisErrorMm": 9.775161743164062e-06
+            }
+          ],
+          "surfaceProbes": 16
+        }
+      ],
+      "bytes": 712136,
+      "triangles": 20528,
+      "uniqueTriangles": 15177,
+      "primitivesInstanced": 22
+    }
+  }
+}
