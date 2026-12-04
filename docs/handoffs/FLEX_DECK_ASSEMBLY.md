@@ -8,7 +8,7 @@
 
 ## 接手后先运行
 
-在仓库根目录执行以下命令。可直接用浏览器打开已提交的 HTML。需要重新构建或验收时，建议使用 Linux，检出时保留 Git 符号链接；Blender 和 Python 依赖以仓库 CI 配置为准。
+在仓库根目录执行以下命令。仓库内原有 HTML 是历史快照，查看当前主机请按下方命令重新生成离线预览。需要重新构建或验收时，建议使用 Linux，检出时保留 Git 符号链接；Blender 和 Python 依赖以仓库 CI 配置为准。
 
 ```sh
 lab=workbenches/flex-lab/lab12
@@ -17,7 +17,7 @@ npm run assets:verify:stage
 python3 "$lab/acceptance/test_drift.py"
 ```
 
-预览有整机、甲板俯视、双模块及两个单模块视角，可旋转、缩放和开合前门。模型与渲染器均内嵌。构建脚本从当前 LOD1 成品打包；要更新预览，重建 HTML 后同步本页配图。GitHub Pages 上的实验室应用有独立发布流程。
+预览有整机、甲板俯视、双模块及两个单模块视角，可旋转、缩放和开合前门。模型与渲染器均内嵌。构建脚本从当前 LOD1 成品打包；要更新预览，输出到工作树之外，不提交生成的 HTML。GitHub Pages 上的实验室应用有独立发布流程。
 
 ## 哪一份是修改入口
 
@@ -28,7 +28,7 @@ python3 "$lab/acceptance/test_drift.py"
 | 普通甲板及 A1 盖板 | [deck_assets](../../workbenches/flex-lab/lab12/deck_assets/README.md) 下的 Blender 原件、共享材质与 Sources/release.py | 三种甲板和盖板共 8 个正式 GLB。两档 R1 已登记。三列应用 URI 从 LOD1 生成，导出时补偿历史原点。 |
 | 温控 GEN2 | [temperature_gen2](../../workbenches/flex-lab/lab12/temperature_gen2/README.md) 下的 Inputs、build.py 与当前可编辑工程 | 两档正式装配在 deck_fit/GLB。当前 .blend 从已配准 LOD0 恢复；可编辑外观，修改后仍需生成新的两档输入并重新验收。History 是早期原件。 |
 | 热振荡 GEN1 | [heater_shaker_indicator 制作说明](../../workbenches/flex-lab/lab12/heater_shaker_indicator/AUTHORING.md) | 当前成品为两档整件、caddy 和本体，共 6 件；heater_shaker_master 提供 R5 构建输入。检视动作时重点看夹爪绕轴闭合、向内折翼和中段余隙。 |
-| 主机 | [bare_host](../../workbenches/flex-lab/lab12/bare_host/README.md) 的 Flex_Bare_Host_Master.blend、门动作、孔系及周边 QA | 空主机提供横梁、底架、门窗、龙门和挂座。装配接口已核对，整机外观仍待打磨。 |
+| 主机 | [bare_host](../../workbenches/flex-lab/lab12/bare_host/README.md) 的 Flex_Bare_Host_Master.blend、门动作、孔系及周边 QA | 当前为已验收的主机 R11 外观 / R12 运行低模；保留原装配坐标、门动作、摄像头和屏幕接口。 |
 | 安装螺丝、材质 | caddies/deck_mount.py、caddies/Flex_Deck_Socket_Head.glb、deck_assets/Blender/Flex_Deck_Finishes.blend、hardware_finishes/black_powder.py | 甲板和 caddy 复用安装螺丝，承托上面与甲板嵌件用拉丝金属，盖板与主机细纹黑漆共用定义。 |
 | 场景 | assembly_preview/build.py、view.js、shell.html | 7 份 LOD1 源模型按位置实例化。改展示布局从 build.py 进入，改视角或灯光从 view.js 进入。 |
 
@@ -43,4 +43,4 @@ python3 "$lab/acceptance/test_drift.py"
 
 阶段验收从原件或登记输入重建 8 份甲板、2 份温控和 6 份热振荡产物。覆盖 24 个普通板放置案例、32 个模块工作区案例以及每档主机的 26 处接收孔。报告中的安装孔最大误差约 0.000105 mm，模块工作区角点最大误差约 0.0000061 mm。这些值描述数字几何与项目基准的配准精度。实物制造公差另计。
 
-下一位开发者接到新模块后，从 [资产契约](../ASSET_PIPELINE_CONTRACT.md) 及 [阶段验收入口](../../workbenches/flex-lab/lab12/acceptance/README.md) 开始，登记原件、适用安装位、动作与操作锚点，输出并校验两档，再装回主机核对。若正式更换 R1 基线，单独记录批准的版本并更新清单。主机外观、更多模块满配时的首载时间与真机帧率仍待单独评估。当前整机预览已做浏览器功能检查，无满配性能结论。
+下一位开发者接到新模块后，从 [资产契约](../ASSET_PIPELINE_CONTRACT.md) 及 [阶段验收入口](../../workbenches/flex-lab/lab12/acceptance/README.md) 开始，登记原件、适用安装位、动作与操作锚点，输出并校验两档，再装回主机核对。若正式更换 R1 基线，单独记录批准的版本并更新清单。主机外观已验收；更多模块满配时的首载时间与目标设备帧率仍待单独评估。当前整机预览已做浏览器功能检查，无满配性能结论。

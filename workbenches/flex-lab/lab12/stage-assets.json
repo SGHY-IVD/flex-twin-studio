@@ -29,7 +29,9 @@
       }
     },
     "flexHost": {
-      "externalAppearanceStatus": "deferred",
+      "externalAppearanceStatus": "accepted-host-refinement",
+      "baseline": "Host R11 appearance / R12 runtime LOD",
+      "acceptanceRecord": "bare_host/QA/appearance-baseline.json",
       "assemblyInterfaceStatus": "verified-reference",
       "reference": "bare_host/README.md",
       "checks": [

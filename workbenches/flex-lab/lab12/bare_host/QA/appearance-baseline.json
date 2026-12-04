@@ -1,0 +1,26 @@
+{
+  "version": "Host R11 appearance / R12 runtime LOD",
+  "status": "accepted-digital-asset",
+  "sha256": {
+    "Blender/Flex_Bare_Host_Master.blend": "42f2cf36b5bd6153ea0f62320bbeaeda97ec3579fdfe0538573e25cbf956e11f",
+    "GLB/Flex_Bare_Host_LOD0.glb": "f0a47a3d9ee317b7fa4ed06240f0f3154409a8806d83d0e1836c75fb94b67e7e",
+    "GLB/Flex_Bare_Host_LOD1.glb": "9167e2d203bb659a78856379ffda15045745fe672023fccef8342c03f14cc2f8"
+  },
+  "previousSameAppearanceLOD1": {
+    "bytes": 10981040,
+    "triangles": 167869
+  },
+  "validation": {
+    "report": "validation.json",
+    "doorScreenSamplesPerLOD": 49,
+    "deckAnchors": 12,
+    "receiversPerLOD": 26,
+    "physicalCertification": false,
+    "targetDeviceFrameRateMeasured": false
+  },
+  "scope": [
+    "Locked LOD0 artwork and editable Blender source",
+    "LOD1 normal-mapped grip flutes with retained real hex recesses and a simplified rear pocket depth profile",
+    "Unchanged deck registration, door actions, app-controlled screen and lighting, and reference camera"
+  ]
+}

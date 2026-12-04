@@ -1,21 +1,19 @@
 # Flex 空主机
 
-本阶段已核对甲板装配接口。主机整体外观打磨待定。当前阶段入口见 [甲板资产记录](../deck_assets/README.md)。
+当前基线为已验收的 **主机 R11 外观 / R12 运行低模**；甲板装配基准不变。见 [本轮资产与验证记录](QA/appearance-baseline.json) 及 [甲板资产记录](../deck_assets/README.md)。
 
 这套主机供独立查看与模块试装。机架保留固定横梁、承托板、接收螺钉的底块、门窗、屏幕、龙门和空挂座。可拆甲板、扩展盖、caddy、模块、移液器、抓手和耗材由上层装配引用。12 个 CUTOUT 锚点与已注册整机共用坐标。
 
 ## 修改与构建
 
-Blender/Flex_Bare_Host_Master.blend 是日常编辑的原件，内含贴图、材质与上下两片前门的动作。native.py 的 export 在内存中从同一工程生成两档，finish.py 压紧实际使用的 UV 通道、恢复表面槽，LOD1 额外缩小部分微表面纹理。运行以下命令需要 Blender 4.3、Python、NumPy、SciPy 和 Pillow。在当前目录执行。
+[Blender 母版](Blender/Flex_Bare_Host_Master.blend) 保留贴图、语义节点与前门动作。应用从 `GLB/` 读取已验收的 LOD0 与 LOD1。两档是已交付的发布文件；不要用旧版 `native.py` / `finish.py` 配方直接覆盖它们：旧配方不会重建本轮定向减面与法线贴图。
 
-```sh
-blender -b --python-exit-code 1 -P native.py -- export Blender/Flex_Bare_Host_Master.blend GLB
-python finish.py GLB
-python verify.py > QA/validation.json
-python review.py Flex_Bare_Host_Compare.html
-```
+- LOD0：精修外观与近景基准，207,692 三角面。
+- LOD1：运行版，134,989 三角面、7.41 MB。相较同外观的优化前低模减约 20% 三角面与 33% 体积。背板螺丝防滑纹改用共享的随灯光变化的法线贴图，保留厚头及内六角；接口凹腔减少曲面深度方向分段。未用贴图代替关键通孔、屏幕缺口、定位面及装配节点。
+- 背板检修缝/铭牌薄边、舱内铁片、穿板紧固件、摄像头机位、灯光挂点与屏幕贴图槽均已保留。摄像头仅为场景参考，非实机光学校准。材料颜色、亮度和屏幕内容仍由场景设置。
 
-review.py 复用温控与热振荡对照工作流中的离线引擎模板。两个 GLB 可分别被应用按需加载，对照 HTML 为便于转交嵌入了两档。
+在本目录运行 `python verify.py` 和 `python verify_refinement.py`；第二项锁定已批准的产物并检查精修语义节点。离线预览为临时产物，按需生成至工作树之外，不提交 HTML。
+
 
 ## 来源与尺寸
 

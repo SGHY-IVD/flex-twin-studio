@@ -173,6 +173,7 @@ def audit(tmp):
     equal(refs["blobSHA1"],invariants["sourceOfficialBlob"],"official reference in coordinate summary")
     hosts = json.loads(run([sys.executable,LAB/"bare_host/verify.py"]))
     equal(hosts,load(LAB/"bare_host/QA/validation.json"),"host receiver report")
+    run([sys.executable, LAB/"bare_host/verify_refinement.py"])
     outline = np.asarray(opening())
     rim = {}
     for level in (0,1):

@@ -34,5 +34,5 @@
     "origin": "recovered from registered LOD0"
   },
   "heaterShakerNative": 5,
-  "hostAppearance": "deferred"
+  "hostAppearance": "accepted-host-refinement"
 }
