@@ -1,0 +1,1120 @@
+{
+  "status": "accepted-local-digital-baseline",
+  "asset": "Flex Thermocycler GEN2 + Caddy",
+  "version": "R17",
+  "releaseDataRevision": 1,
+  "approval": "R17 visual baseline accepted by asset owner",
+  "defaultRuntimeLOD": "LOD1",
+  "scope": "Digital assembly, GLB and material check. Not hardware measurement, calibration or actual force validation.",
+  "pinnedDeck": {
+    "path": "shared-data/deck/definitions/5/ot3_standard.json",
+    "sha256": "5cd5198d5321751470152b3486b99baef522c9741cb0a3878857e0f1f84d2683"
+  },
+  "referenceConsumable": {
+    "path": "shared-data/labware/definitions/2/opentrons_96_wellplate_200ul_pcr_full_skirt/4.json",
+    "sha256": "114c2465d74d51471e9836f0f328ae3e5562e016e9d8a5fc7cb05181e1d69e00"
+  },
+  "applicationAliasReplaced": false,
+  "published": false,
+  "lods": {
+    "LOD0": {
+      "nodeCount": 151,
+      "meshCount": 80,
+      "primitives": 125,
+      "triangles": 608119,
+      "uniqueTriangles": 608119,
+      "clipCount": 5,
+      "animationClips": [
+        "R10_TC_Lid_Open",
+        "R10_TC_Lid_Close",
+        "R10_TC_Plate_Lift",
+        "TC14_Caddy_Clamp_1",
+        "TC14_Caddy_Clamp_2"
+      ],
+      "worstNormalLengthDeviation": 1.1920928955078125e-07,
+      "noInvalidIndexOrZeroArea": true,
+      "unreferencedMeshes": 0,
+      "finishAssignments": [
+        {
+          "node": "TC2_B1_DECK_SOCKET_HEAD_LEFT",
+          "primitive": 0,
+          "reference": "Heater-Shaker GEN1 / R12_CADDY_SOCKET_HEAD_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC2_B1_DECK_SOCKET_HEAD_RIGHT",
+          "primitive": 0,
+          "reference": "Heater-Shaker GEN1 / R12_CADDY_SOCKET_HEAD_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC17_CLAMP_DRIVE_PIVOT_1",
+          "primitive": 0,
+          "reference": "Heater-Shaker GEN1 / R12_CADDY_SOCKET_HEAD_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC17_CLAMP_DRIVE_PIVOT_2",
+          "primitive": 0,
+          "reference": "Heater-Shaker GEN1 / R12_CADDY_SOCKET_HEAD_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC16_CADDY_UPPER_STANDOFF_SCREWS",
+          "primitive": 0,
+          "reference": "Temperature GEN2 / R125_CADDY_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC16_CADDY_LOWER_STANDOFF_SCREWS",
+          "primitive": 0,
+          "reference": "Temperature GEN2 / R125_CADDY_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC4_CADDY_CABLE_BRACKET_HANGER",
+          "primitive": 0,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC14_BOTTOM_FRAME_SCREWS",
+          "primitive": 0,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC14_DUCT_TOP_MOUNTS",
+          "primitive": 2,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "R125_TC_FIXED_REAR_GUARD",
+          "primitive": 2,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "UNDERSIDE_FOOT_MESH",
+          "primitive": 2,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC3_PROUD_POWER_RECEPTACLE",
+          "primitive": 6,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "CHAMBER_SURROUND_MESH",
+          "primitive": 2,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "THERMAL_BLOCK_96_CAVITIES_MESH",
+          "primitive": 3,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC1_TAMPER_FRONT_CORNER",
+          "primitive": 0,
+          "reference": "Magnetic Block GEN1 / MAG1_BLACK_TAMPER_FOIL",
+          "parametersMatch": true,
+          "texture": "shared-foil-art-byte-identical"
+        },
+        {
+          "node": "TC1_TAMPER_REAR_CORNER",
+          "primitive": 0,
+          "reference": "Magnetic Block GEN1 / MAG1_BLACK_TAMPER_FOIL",
+          "parametersMatch": true,
+          "texture": "shared-foil-art-byte-identical"
+        },
+        {
+          "node": "TC1_TAMPER_FRONT_CORNER",
+          "primitive": 1,
+          "reference": "Magnetic Block GEN1 / MAG2_TAMPER_LAMINATE_EDGE",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC1_TAMPER_REAR_CORNER",
+          "primitive": 1,
+          "reference": "Magnetic Block GEN1 / MAG2_TAMPER_LAMINATE_EDGE",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC1_SERIAL_SAMPLE",
+          "primitive": 0,
+          "reference": "Temperature GEN2 / SERIAL_BARCODE_LABEL",
+          "parametersMatch": true,
+          "texture": "module-specific SAMPLE art retained"
+        },
+        {
+          "node": "TC1_SERIAL_SAMPLE",
+          "primitive": 1,
+          "reference": "Temperature GEN2 / SERIAL_BARCODE_LABEL_CUT_EDGE",
+          "parametersMatch": true,
+          "texture": null
+        }
+      ],
+      "canonicalHousingPaintTextureTier": "Temperature GEN2 LOD1, both R17 detail levels retain approved resolution",
+      "acceptedAppearanceComparison": {
+        "identicalVisiblePrimitives": 125,
+        "identicalEmbeddedTextureBindings": 85,
+        "visibleActionSamplesUnchanged": true
+      },
+      "anchorCount": 20,
+      "anchors": [
+        {
+          "node": "LID_HEATED_FACE_CENTER_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            43.875,
+            110.7,
+            15.21
+          ],
+          "metadataErrorMm": 1.1253356930751579e-05
+        },
+        {
+          "node": "LID_HINGE_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            43.87,
+            230.0,
+            25.55
+          ],
+          "metadataErrorMm": 5.75661659496518e-06
+        },
+        {
+          "node": "BLOCK_A1_GRID_REFERENCE_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            -5.625,
+            142.2,
+            10.96
+          ],
+          "metadataErrorMm": 8.03470612709134e-06
+        },
+        {
+          "node": "BLOCK_H12_GRID_REFERENCE_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            93.375,
+            79.2,
+            10.96
+          ],
+          "metadataErrorMm": 4.827976226806641e-06
+        },
+        {
+          "node": "LABWARE_INTERFACE_CENTER_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            43.875,
+            110.7,
+            10.96
+          ],
+          "metadataErrorMm": 3.802776333827751e-06
+        },
+        {
+          "node": "LABWARE_PLACEMENT_FRONT_RIGHT_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            107.995,
+            67.96,
+            10.96
+          ],
+          "metadataErrorMm": 1.0912418360931042e-05
+        },
+        {
+          "node": "LABWARE_PLACEMENT_ORIGIN_ANCHOR",
+          "source": "official-shared-data",
+          "robotLocalMm": [
+            -20.005,
+            67.96,
+            10.96
+          ],
+          "metadataErrorMm": 1.5282630982937917e-06
+        },
+        {
+          "node": "LABWARE_PLACEMENT_REAR_LEFT_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            -20.005,
+            153.96,
+            10.96
+          ],
+          "metadataErrorMm": 4.448890678077078e-06
+        },
+        {
+          "node": "LABWARE_PLACEMENT_REAR_RIGHT_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            107.995,
+            153.96,
+            10.96
+          ],
+          "metadataErrorMm": 1.0912418360931042e-05
+        },
+        {
+          "node": "TOUGH_PCR_V4_SEATED_ORIGIN_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            -20.005,
+            67.96,
+            0.26
+          ],
+          "metadataErrorMm": 1.5282630982937917e-06
+        },
+        {
+          "node": "TOUGH_PCR_V4_TOP_CENTER_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            43.875,
+            110.7,
+            16.26
+          ],
+          "metadataErrorMm": 3.802776333827751e-06
+        },
+        {
+          "node": "PLATE_LIFT_REFERENCE_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            43.87,
+            98.6,
+            8.5
+          ],
+          "metadataErrorMm": 5.75661659496518e-06
+        },
+        {
+          "node": "LID_BUTTON_CENTER_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            114.27,
+            17.61,
+            12.75
+          ],
+          "metadataErrorMm": 9.10043716828568e-06
+        },
+        {
+          "node": "STATUS_LED_CENTER_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            35.87,
+            17.66,
+            10.33
+          ],
+          "metadataErrorMm": 4.445314409906587e-06
+        },
+        {
+          "node": "FRONT_CUTOUT_MOUNT_ANCHOR",
+          "source": "official-shared-data",
+          "robotLocalMm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "metadataErrorMm": 0.0
+        },
+        {
+          "node": "REAR_CUTOUT_MOUNT_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            0.0,
+            107.0,
+            0.0
+          ],
+          "metadataErrorMm": 8.225440979003906e-06
+        },
+        {
+          "node": "ASSET_ORIGIN_ANCHOR",
+          "source": "official-shared-data",
+          "robotLocalMm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "metadataErrorMm": 0.0
+        },
+        {
+          "node": "CHASSIS_LOWER_FRONT_LEFT_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            -42.13,
+            -0.84,
+            -98.0
+          ],
+          "metadataErrorMm": 4.887580871582031e-06
+        },
+        {
+          "node": "B1_CADDY_LEFT_FASTENER_AXIS_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            -97.0,
+            43.0,
+            0.0
+          ],
+          "metadataErrorMm": 0.0
+        },
+        {
+          "node": "B1_CADDY_RIGHT_FASTENER_AXIS_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            140.5,
+            43.0,
+            0.0
+          ],
+          "metadataErrorMm": 0.0
+        }
+      ],
+      "requiredGroups": [
+        "DECK_INTERFACE_ANCHORS",
+        "FRAME_ANCHORS",
+        "LABWARE_PLACEMENT_ANCHORS",
+        "LID_ANCHORS",
+        "MOVING_PART_ANCHORS",
+        "STATE_DISPLAY_ANCHORS"
+      ],
+      "fitCoordinates": {
+        "ASSET_ORIGIN_ANCHOR": [
+          0,
+          0,
+          0
+        ],
+        "FRONT_CUTOUT_MOUNT_ANCHOR": [
+          0,
+          0,
+          0
+        ],
+        "REAR_CUTOUT_MOUNT_ANCHOR": [
+          0.0,
+          107.0,
+          0.0
+        ],
+        "LABWARE_PLACEMENT_ORIGIN_ANCHOR": [
+          -20.005,
+          67.96,
+          10.96
+        ],
+        "LABWARE_PLACEMENT_FRONT_RIGHT_ANCHOR": [
+          107.995,
+          67.96,
+          10.96
+        ],
+        "LABWARE_PLACEMENT_REAR_LEFT_ANCHOR": [
+          -20.005,
+          153.95999999999998,
+          10.96
+        ],
+        "LABWARE_PLACEMENT_REAR_RIGHT_ANCHOR": [
+          107.995,
+          153.95999999999998,
+          10.96
+        ],
+        "LABWARE_INTERFACE_CENTER_ANCHOR": [
+          43.875,
+          110.69999999999999,
+          10.96
+        ],
+        "BLOCK_A1_GRID_REFERENCE_ANCHOR": [
+          -5.624999999999998,
+          142.2,
+          10.96
+        ],
+        "BLOCK_H12_GRID_REFERENCE_ANCHOR": [
+          93.375,
+          79.19999999999999,
+          10.96
+        ],
+        "TOUGH_PCR_V4_SEATED_ORIGIN_ANCHOR": [
+          -20.005,
+          67.96,
+          0.26000000000000156
+        ],
+        "TOUGH_PCR_V4_TOP_CENTER_ANCHOR": [
+          43.875,
+          110.69999999999999,
+          16.26
+        ],
+        "B1_CADDY_LEFT_FASTENER_AXIS_ANCHOR": [
+          -97.0,
+          43.0,
+          0.0
+        ],
+        "B1_CADDY_RIGHT_FASTENER_AXIS_ANCHOR": [
+          140.5,
+          43.0,
+          0.0
+        ]
+      },
+      "officialCoordinateMaxErrorMm": 1.0912418360931042e-05,
+      "catalogVsTransformMaxErrorMm": 1.1253356930751579e-05,
+      "B1CutoutRobotMm": [
+        0.0,
+        214.0,
+        0.0
+      ],
+      "A1CutoutRobotMm": [
+        0.0,
+        321.0,
+        0.0
+      ],
+      "workOriginB1LocalRobotMm": [
+        -20.005,
+        67.96,
+        10.96
+      ],
+      "workOriginDeckRobotMm": [
+        -20.005,
+        281.96,
+        10.96
+      ],
+      "workAreaSizeMm": [
+        128.0,
+        86.0,
+        0.0
+      ],
+      "wellGridRaysPassed": 96,
+      "mountCases": [
+        {
+          "hostLOD": 0,
+          "moduleLOD": 0,
+          "pair": [
+            {
+              "side": "LEFT",
+              "robotXYMm": [
+                -97.00000286102295,
+                257.00000301003456
+              ],
+              "projectReceiverXYMm": [
+                -97.0,
+                257.0
+              ],
+              "errorMm": 3.0100345611572266e-06
+            },
+            {
+              "side": "RIGHT",
+              "robotXYMm": [
+                140.4999941587448,
+                257.00000301003456
+              ],
+              "projectReceiverXYMm": [
+                140.5,
+                257.0
+              ],
+              "errorMm": 5.841255187988281e-06
+            }
+          ]
+        },
+        {
+          "hostLOD": 1,
+          "moduleLOD": 0,
+          "pair": [
+            {
+              "side": "LEFT",
+              "robotXYMm": [
+                -97.00000286102295,
+                257.00000301003456
+              ],
+              "projectReceiverXYMm": [
+                -97.0,
+                257.0
+              ],
+              "errorMm": 3.0100345611572266e-06
+            },
+            {
+              "side": "RIGHT",
+              "robotXYMm": [
+                140.4999941587448,
+                257.00000301003456
+              ],
+              "projectReceiverXYMm": [
+                140.5,
+                257.0
+              ],
+              "errorMm": 5.841255187988281e-06
+            }
+          ]
+        }
+      ],
+      "bytes": 21661380,
+      "sha256": "149d5bf022c3a383690dd83d19c035c3560ee4baa66a22258edaacfec43d6277",
+      "path": "GLB/Flex_Thermocycler_GEN2_R17_LOD0.glb"
+    },
+    "LOD1": {
+      "nodeCount": 151,
+      "meshCount": 80,
+      "primitives": 125,
+      "triangles": 215765,
+      "uniqueTriangles": 215765,
+      "clipCount": 5,
+      "animationClips": [
+        "R10_TC_Lid_Open",
+        "R10_TC_Lid_Close",
+        "R10_TC_Plate_Lift",
+        "TC14_Caddy_Clamp_1",
+        "TC14_Caddy_Clamp_2"
+      ],
+      "worstNormalLengthDeviation": 1.1920928955078125e-07,
+      "noInvalidIndexOrZeroArea": true,
+      "unreferencedMeshes": 0,
+      "finishAssignments": [
+        {
+          "node": "TC2_B1_DECK_SOCKET_HEAD_LEFT",
+          "primitive": 0,
+          "reference": "Heater-Shaker GEN1 / R12_CADDY_SOCKET_HEAD_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC2_B1_DECK_SOCKET_HEAD_RIGHT",
+          "primitive": 0,
+          "reference": "Heater-Shaker GEN1 / R12_CADDY_SOCKET_HEAD_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC17_CLAMP_DRIVE_PIVOT_1",
+          "primitive": 0,
+          "reference": "Heater-Shaker GEN1 / R12_CADDY_SOCKET_HEAD_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC17_CLAMP_DRIVE_PIVOT_2",
+          "primitive": 0,
+          "reference": "Heater-Shaker GEN1 / R12_CADDY_SOCKET_HEAD_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC16_CADDY_UPPER_STANDOFF_SCREWS",
+          "primitive": 0,
+          "reference": "Temperature GEN2 / R125_CADDY_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC16_CADDY_LOWER_STANDOFF_SCREWS",
+          "primitive": 0,
+          "reference": "Temperature GEN2 / R125_CADDY_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC4_CADDY_CABLE_BRACKET_HANGER",
+          "primitive": 0,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC14_BOTTOM_FRAME_SCREWS",
+          "primitive": 0,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC14_DUCT_TOP_MOUNTS",
+          "primitive": 2,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "R125_TC_FIXED_REAR_GUARD",
+          "primitive": 2,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "UNDERSIDE_FOOT_MESH",
+          "primitive": 2,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC3_PROUD_POWER_RECEPTACLE",
+          "primitive": 6,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "CHAMBER_SURROUND_MESH",
+          "primitive": 2,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "THERMAL_BLOCK_96_CAVITIES_MESH",
+          "primitive": 3,
+          "reference": "Heater-Shaker GEN1 / HS3_BLACKENED_FASTENER_STEEL",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC1_TAMPER_FRONT_CORNER",
+          "primitive": 0,
+          "reference": "Magnetic Block GEN1 / MAG1_BLACK_TAMPER_FOIL",
+          "parametersMatch": true,
+          "texture": "shared-foil-art-byte-identical"
+        },
+        {
+          "node": "TC1_TAMPER_REAR_CORNER",
+          "primitive": 0,
+          "reference": "Magnetic Block GEN1 / MAG1_BLACK_TAMPER_FOIL",
+          "parametersMatch": true,
+          "texture": "shared-foil-art-byte-identical"
+        },
+        {
+          "node": "TC1_TAMPER_FRONT_CORNER",
+          "primitive": 1,
+          "reference": "Magnetic Block GEN1 / MAG2_TAMPER_LAMINATE_EDGE",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC1_TAMPER_REAR_CORNER",
+          "primitive": 1,
+          "reference": "Magnetic Block GEN1 / MAG2_TAMPER_LAMINATE_EDGE",
+          "parametersMatch": true,
+          "texture": null
+        },
+        {
+          "node": "TC1_SERIAL_SAMPLE",
+          "primitive": 0,
+          "reference": "Temperature GEN2 / SERIAL_BARCODE_LABEL",
+          "parametersMatch": true,
+          "texture": "module-specific SAMPLE art retained"
+        },
+        {
+          "node": "TC1_SERIAL_SAMPLE",
+          "primitive": 1,
+          "reference": "Temperature GEN2 / SERIAL_BARCODE_LABEL_CUT_EDGE",
+          "parametersMatch": true,
+          "texture": null
+        }
+      ],
+      "canonicalHousingPaintTextureTier": "Temperature GEN2 LOD1, both R17 detail levels retain approved resolution",
+      "acceptedAppearanceComparison": {
+        "identicalVisiblePrimitives": 125,
+        "identicalEmbeddedTextureBindings": 85,
+        "visibleActionSamplesUnchanged": true
+      },
+      "anchorCount": 20,
+      "anchors": [
+        {
+          "node": "LID_HEATED_FACE_CENTER_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            43.875,
+            110.7,
+            15.21
+          ],
+          "metadataErrorMm": 1.1253356930751579e-05
+        },
+        {
+          "node": "LID_HINGE_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            43.87,
+            230.0,
+            25.55
+          ],
+          "metadataErrorMm": 5.75661659496518e-06
+        },
+        {
+          "node": "BLOCK_A1_GRID_REFERENCE_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            -5.625,
+            142.2,
+            10.96
+          ],
+          "metadataErrorMm": 8.03470612709134e-06
+        },
+        {
+          "node": "BLOCK_H12_GRID_REFERENCE_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            93.375,
+            79.2,
+            10.96
+          ],
+          "metadataErrorMm": 4.827976226806641e-06
+        },
+        {
+          "node": "LABWARE_INTERFACE_CENTER_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            43.875,
+            110.7,
+            10.96
+          ],
+          "metadataErrorMm": 3.802776333827751e-06
+        },
+        {
+          "node": "LABWARE_PLACEMENT_FRONT_RIGHT_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            107.995,
+            67.96,
+            10.96
+          ],
+          "metadataErrorMm": 1.0912418360931042e-05
+        },
+        {
+          "node": "LABWARE_PLACEMENT_ORIGIN_ANCHOR",
+          "source": "official-shared-data",
+          "robotLocalMm": [
+            -20.005,
+            67.96,
+            10.96
+          ],
+          "metadataErrorMm": 1.5282630982937917e-06
+        },
+        {
+          "node": "LABWARE_PLACEMENT_REAR_LEFT_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            -20.005,
+            153.96,
+            10.96
+          ],
+          "metadataErrorMm": 4.448890678077078e-06
+        },
+        {
+          "node": "LABWARE_PLACEMENT_REAR_RIGHT_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            107.995,
+            153.96,
+            10.96
+          ],
+          "metadataErrorMm": 1.0912418360931042e-05
+        },
+        {
+          "node": "TOUGH_PCR_V4_SEATED_ORIGIN_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            -20.005,
+            67.96,
+            0.26
+          ],
+          "metadataErrorMm": 1.5282630982937917e-06
+        },
+        {
+          "node": "TOUGH_PCR_V4_TOP_CENTER_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            43.875,
+            110.7,
+            16.26
+          ],
+          "metadataErrorMm": 3.802776333827751e-06
+        },
+        {
+          "node": "PLATE_LIFT_REFERENCE_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            43.87,
+            98.6,
+            8.5
+          ],
+          "metadataErrorMm": 5.75661659496518e-06
+        },
+        {
+          "node": "LID_BUTTON_CENTER_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            114.27,
+            17.61,
+            12.75
+          ],
+          "metadataErrorMm": 9.10043716828568e-06
+        },
+        {
+          "node": "STATUS_LED_CENTER_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            35.87,
+            17.66,
+            10.33
+          ],
+          "metadataErrorMm": 4.445314409906587e-06
+        },
+        {
+          "node": "FRONT_CUTOUT_MOUNT_ANCHOR",
+          "source": "official-shared-data",
+          "robotLocalMm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "metadataErrorMm": 0.0
+        },
+        {
+          "node": "REAR_CUTOUT_MOUNT_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            0.0,
+            107.0,
+            0.0
+          ],
+          "metadataErrorMm": 8.225440979003906e-06
+        },
+        {
+          "node": "ASSET_ORIGIN_ANCHOR",
+          "source": "official-shared-data",
+          "robotLocalMm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "metadataErrorMm": 0.0
+        },
+        {
+          "node": "CHASSIS_LOWER_FRONT_LEFT_ANCHOR",
+          "source": "official-derived-helper",
+          "robotLocalMm": [
+            -42.13,
+            -0.84,
+            -98.0
+          ],
+          "metadataErrorMm": 4.887580871582031e-06
+        },
+        {
+          "node": "B1_CADDY_LEFT_FASTENER_AXIS_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            -97.0,
+            43.0,
+            0.0
+          ],
+          "metadataErrorMm": 0.0
+        },
+        {
+          "node": "B1_CADDY_RIGHT_FASTENER_AXIS_ANCHOR",
+          "source": "project-defined",
+          "robotLocalMm": [
+            140.5,
+            43.0,
+            0.0
+          ],
+          "metadataErrorMm": 0.0
+        }
+      ],
+      "requiredGroups": [
+        "DECK_INTERFACE_ANCHORS",
+        "FRAME_ANCHORS",
+        "LABWARE_PLACEMENT_ANCHORS",
+        "LID_ANCHORS",
+        "MOVING_PART_ANCHORS",
+        "STATE_DISPLAY_ANCHORS"
+      ],
+      "fitCoordinates": {
+        "ASSET_ORIGIN_ANCHOR": [
+          0,
+          0,
+          0
+        ],
+        "FRONT_CUTOUT_MOUNT_ANCHOR": [
+          0,
+          0,
+          0
+        ],
+        "REAR_CUTOUT_MOUNT_ANCHOR": [
+          0.0,
+          107.0,
+          0.0
+        ],
+        "LABWARE_PLACEMENT_ORIGIN_ANCHOR": [
+          -20.005,
+          67.96,
+          10.96
+        ],
+        "LABWARE_PLACEMENT_FRONT_RIGHT_ANCHOR": [
+          107.995,
+          67.96,
+          10.96
+        ],
+        "LABWARE_PLACEMENT_REAR_LEFT_ANCHOR": [
+          -20.005,
+          153.95999999999998,
+          10.96
+        ],
+        "LABWARE_PLACEMENT_REAR_RIGHT_ANCHOR": [
+          107.995,
+          153.95999999999998,
+          10.96
+        ],
+        "LABWARE_INTERFACE_CENTER_ANCHOR": [
+          43.875,
+          110.69999999999999,
+          10.96
+        ],
+        "BLOCK_A1_GRID_REFERENCE_ANCHOR": [
+          -5.624999999999998,
+          142.2,
+          10.96
+        ],
+        "BLOCK_H12_GRID_REFERENCE_ANCHOR": [
+          93.375,
+          79.19999999999999,
+          10.96
+        ],
+        "TOUGH_PCR_V4_SEATED_ORIGIN_ANCHOR": [
+          -20.005,
+          67.96,
+          0.26000000000000156
+        ],
+        "TOUGH_PCR_V4_TOP_CENTER_ANCHOR": [
+          43.875,
+          110.69999999999999,
+          16.26
+        ],
+        "B1_CADDY_LEFT_FASTENER_AXIS_ANCHOR": [
+          -97.0,
+          43.0,
+          0.0
+        ],
+        "B1_CADDY_RIGHT_FASTENER_AXIS_ANCHOR": [
+          140.5,
+          43.0,
+          0.0
+        ]
+      },
+      "officialCoordinateMaxErrorMm": 1.0912418360931042e-05,
+      "catalogVsTransformMaxErrorMm": 1.1253356930751579e-05,
+      "B1CutoutRobotMm": [
+        0.0,
+        214.0,
+        0.0
+      ],
+      "A1CutoutRobotMm": [
+        0.0,
+        321.0,
+        0.0
+      ],
+      "workOriginB1LocalRobotMm": [
+        -20.005,
+        67.96,
+        10.96
+      ],
+      "workOriginDeckRobotMm": [
+        -20.005,
+        281.96,
+        10.96
+      ],
+      "workAreaSizeMm": [
+        128.0,
+        86.0,
+        0.0
+      ],
+      "wellGridRaysPassed": 96,
+      "mountCases": [
+        {
+          "hostLOD": 0,
+          "moduleLOD": 1,
+          "pair": [
+            {
+              "side": "LEFT",
+              "robotXYMm": [
+                -97.00000286102295,
+                257.00000301003456
+              ],
+              "projectReceiverXYMm": [
+                -97.0,
+                257.0
+              ],
+              "errorMm": 3.0100345611572266e-06
+            },
+            {
+              "side": "RIGHT",
+              "robotXYMm": [
+                140.4999941587448,
+                257.00000301003456
+              ],
+              "projectReceiverXYMm": [
+                140.5,
+                257.0
+              ],
+              "errorMm": 5.841255187988281e-06
+            }
+          ]
+        },
+        {
+          "hostLOD": 1,
+          "moduleLOD": 1,
+          "pair": [
+            {
+              "side": "LEFT",
+              "robotXYMm": [
+                -97.00000286102295,
+                257.00000301003456
+              ],
+              "projectReceiverXYMm": [
+                -97.0,
+                257.0
+              ],
+              "errorMm": 3.0100345611572266e-06
+            },
+            {
+              "side": "RIGHT",
+              "robotXYMm": [
+                140.4999941587448,
+                257.00000301003456
+              ],
+              "projectReceiverXYMm": [
+                140.5,
+                257.0
+              ],
+              "errorMm": 5.841255187988281e-06
+            }
+          ]
+        }
+      ],
+      "bytes": 9320304,
+      "sha256": "5cd44b1553e2b46a28623117830a2fc97e9b65744608648b0cd5f0fb7432aa8b",
+      "path": "GLB/Flex_Thermocycler_GEN2_R17_LOD1.glb"
+    }
+  },
+  "pairedNodesAndAnimations": true,
+  "native": {
+    "path": "Blender/Flex_Thermocycler_GEN2_R17_Master.blend",
+    "bytes": 15190127,
+    "sha256": "da8ff8f25913357511316adcae20e846f74b41b5c8114a228ac4d2b7af387d32",
+    "verification": "QA/native.json",
+    "origin": "packed editable recovery from released LOD0"
+  },
+  "acceptanceChecks": {
+    "glTFValidation": "0 errors, 37 runtime tangent-space warnings per LOD",
+    "anchorCatalog": "strict project audit and schema passed",
+    "browser": "offline Chromium 158; high/low, mounted view, material close-ups and two independent clamps",
+    "mechanics": "both LODs passed existing assembly, jaw/socket and rear guard sweeps; digital only",
+    "existingDeckStage": "npm run assets:verify:stage completed"
+  }
+}

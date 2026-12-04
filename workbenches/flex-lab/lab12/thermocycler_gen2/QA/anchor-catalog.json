@@ -1,0 +1,992 @@
+{
+  "schemaVersion": 1,
+  "generatedBy": "tools/generate-anchor-catalog.mjs",
+  "generatedAt": "2026-12-04T19:26:32.646Z",
+  "sourceRoot": "workbenches/flex-lab/lab12/thermocycler_gen2/GLB",
+  "assets": [
+    {
+      "uri": "models/modules/flex_thermocycler_gen2_r17_lod0.glb",
+      "profile": "module",
+      "rootNodeName": "THERMOCYCLER_MODULE_V2",
+      "source": "glb-extras",
+      "assetMetadata": {
+        "fdt_anchor_schema_version": 2,
+        "fdt_asset_kind": "module",
+        "fdt_asset_revision": "R17 accepted visual baseline; release data revision 1",
+        "fdt_authoring_status": "accepted-stage-baseline",
+        "fdt_lod": 0,
+        "fdt_material_archetype": "module",
+        "fdt_material_revision": "R17 canonical Flex painted finishes",
+        "fdt_mount_role": "front half B1; rear half A1; exhaust duct faces +Y",
+        "fdt_official_definition_key": "thermocyclerModuleV2",
+        "fdt_official_model": "thermocyclerModuleV2",
+        "fdt_official_schema_version": 3,
+        "fdt_position_mm": "0.0000,0.0000,0.0000",
+        "fdt_reference_data": "v10.1.0 / eaeae71",
+        "fdt_reference_frame": "B1 local. X right, Y rear, Z up.",
+        "fdt_rest_state": "lid_closed",
+        "fdt_role": "module_asset",
+        "fdt_source": "project-defined",
+        "fdt_template_version": "R03",
+        "fdt_visual_model_key": "modules/flex_thermocycler_module_v2",
+        "fdt_visual_model_version": "R17"
+      },
+      "anchorGroups": [
+        {
+          "name": "DECK_INTERFACE_ANCHORS",
+          "role": "anchor_group",
+          "source": "unspecified",
+          "anchorCount": 4,
+          "extras": {}
+        },
+        {
+          "name": "FRAME_ANCHORS",
+          "role": "anchor_group",
+          "source": "unspecified",
+          "anchorCount": 2,
+          "extras": {}
+        },
+        {
+          "name": "LABWARE_PLACEMENT_ANCHORS",
+          "role": "anchor_group",
+          "source": "unspecified",
+          "anchorCount": 9,
+          "extras": {}
+        },
+        {
+          "name": "LID_ANCHORS",
+          "role": "anchor_group",
+          "source": "unspecified",
+          "anchorCount": 2,
+          "extras": {}
+        },
+        {
+          "name": "MOVING_PART_ANCHORS",
+          "role": "anchor_group",
+          "source": "unspecified",
+          "anchorCount": 1,
+          "extras": {}
+        },
+        {
+          "name": "STATE_DISPLAY_ANCHORS",
+          "role": "anchor_group",
+          "source": "unspecified",
+          "anchorCount": 2,
+          "extras": {}
+        }
+      ],
+      "summary": {
+        "anchorCount": 20,
+        "anchorGroupCount": 6,
+        "frameAnchorCount": 2,
+        "wellAnchorCount": 0,
+        "stackAnchorCount": 0,
+        "gripperAnchorCount": 0,
+        "explicitPositionCount": 20,
+        "generatedFromOfficialData": false,
+        "missingRequiredGroups": []
+      },
+      "anchors": [
+        {
+          "id": "lid:lid:heated:face:center",
+          "nodeName": "LID_HEATED_FACE_CENTER_ANCHOR",
+          "role": "heated_lid_pad_center",
+          "group": "LID_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 43.875,
+            "y": 110.7,
+            "z": 15.21
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "heated_lid_pad_center",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "43.8750,110.7000,15.2100",
+            "fdt_definition": "R17 red rubber working face center; follows inherited pressure/retraction delta",
+            "fdt_motion_owner": "HEATED_LID_HINGE",
+            "fdt_legacy_position_mm": "43.8750,110.7000,16.3400"
+          }
+        },
+        {
+          "id": "lid:lid:hinge",
+          "nodeName": "LID_HINGE_ANCHOR",
+          "role": "virtual_lid_hinge_x",
+          "group": "LID_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 43.87,
+            "y": 230,
+            "z": 25.55
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "virtual_lid_hinge_x",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "43.8700,230.0000,25.5500",
+            "fdt_definition": "R17 mechanism pivot at rest; project-owned, not an official placement datum",
+            "fdt_legacy_position_mm": "43.8700,207.4000,36.4000"
+          }
+        },
+        {
+          "id": "labware:placement:block:a1:grid:reference",
+          "nodeName": "BLOCK_A1_GRID_REFERENCE_ANCHOR",
+          "role": "projected_plate_grid_axis",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": -5.625,
+            "y": 142.2,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "projected_plate_grid_axis",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "-5.6250,142.2000,10.9600",
+            "fdt_definition": "Tough PCR plate XY axis projected to P.z; not a liquid-handling well"
+          }
+        },
+        {
+          "id": "labware:placement:block:h12:grid:reference",
+          "nodeName": "BLOCK_H12_GRID_REFERENCE_ANCHOR",
+          "role": "projected_plate_grid_axis",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 93.375,
+            "y": 79.2,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "projected_plate_grid_axis",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "93.3750,79.2000,10.9600",
+            "fdt_definition": "Tough PCR plate XY axis projected to P.z; not a liquid-handling well"
+          }
+        },
+        {
+          "id": "labware:placement:labware:interface:center",
+          "nodeName": "LABWARE_INTERFACE_CENTER_ANCHOR",
+          "role": "actual_plate_interface_center",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 43.875,
+            "y": 110.7,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "actual_plate_interface_center",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "43.8750,110.7000,10.9600",
+            "fdt_definition": "module labwareInterface 127.76 x 85.48 centered from P"
+          }
+        },
+        {
+          "id": "labware:placement:labware:placement:front:right",
+          "nodeName": "LABWARE_PLACEMENT_FRONT_RIGHT_ANCHOR",
+          "role": "labware_placement_front_right",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 107.995,
+            "y": 67.96,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "labware_placement_front_right",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "107.9950,67.9600,10.9600",
+            "fdt_definition": "thermocyclerModuleV2 addressable area offset/boundingBox"
+          }
+        },
+        {
+          "id": "labware:placement:labware:placement:origin",
+          "nodeName": "LABWARE_PLACEMENT_ORIGIN_ANCHOR",
+          "role": "labware_placement_origin",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": -20.005,
+            "y": 67.96,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "labware_placement_origin",
+            "fdt_source": "official-shared-data",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "-20.0050,67.9600,10.9600",
+            "fdt_definition": "thermocyclerModuleV2 addressable area offset/boundingBox"
+          }
+        },
+        {
+          "id": "labware:placement:labware:placement:rear:left",
+          "nodeName": "LABWARE_PLACEMENT_REAR_LEFT_ANCHOR",
+          "role": "labware_placement_rear_left",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": -20.005,
+            "y": 153.96,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "labware_placement_rear_left",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "-20.0050,153.9600,10.9600",
+            "fdt_definition": "thermocyclerModuleV2 addressable area offset/boundingBox"
+          }
+        },
+        {
+          "id": "labware:placement:labware:placement:rear:right",
+          "nodeName": "LABWARE_PLACEMENT_REAR_RIGHT_ANCHOR",
+          "role": "labware_placement_rear_right",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 107.995,
+            "y": 153.96,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "labware_placement_rear_right",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "107.9950,153.9600,10.9600",
+            "fdt_definition": "thermocyclerModuleV2 addressable area offset/boundingBox"
+          }
+        },
+        {
+          "id": "labware:placement:tough:pcr:v4:seated:origin",
+          "nodeName": "TOUGH_PCR_V4_SEATED_ORIGIN_ANCHOR",
+          "role": "sample_plate_seating_origin",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": -20.005,
+            "y": 67.96,
+            "z": 0.26
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_position_mm": "-20.0050,67.9600,0.2600",
+            "fdt_role": "sample_plate_seating_origin",
+            "fdt_source": "official-derived-helper",
+            "fdt_definition": "Specific Tough full-skirt 200uL v4 reference. Nominal addressable area origin minus stackingOffsetWithModule z 10.7.",
+            "fdt_units": "meters_from_official_mm"
+          }
+        },
+        {
+          "id": "labware:placement:tough:pcr:v4:top:center",
+          "nodeName": "TOUGH_PCR_V4_TOP_CENTER_ANCHOR",
+          "role": "sample_plate_top_center",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 43.875,
+            "y": 110.7,
+            "z": 16.26
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_position_mm": "43.8750,110.7000,16.2600",
+            "fdt_role": "sample_plate_top_center",
+            "fdt_source": "official-derived-helper",
+            "fdt_definition": "Same sample plate origin plus half its XY dimensions and full 16 mm height.",
+            "fdt_units": "meters_from_official_mm"
+          }
+        },
+        {
+          "id": "moving:part:plate:lift:reference",
+          "nodeName": "PLATE_LIFT_REFERENCE_ANCHOR",
+          "role": "plate_lift_reference",
+          "group": "MOVING_PART_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 43.87,
+            "y": 98.6,
+            "z": 8.5
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "plate_lift_reference",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "43.8700,98.6000,8.5000",
+            "fdt_definition": "Separate moving plate-lift fingers; travel not specified",
+            "fdt_motion_owner": "PLATE_LIFT_MECHANISM"
+          }
+        },
+        {
+          "id": "state:display:lid:button:center",
+          "nodeName": "LID_BUTTON_CENTER_ANCHOR",
+          "role": "lid_control_button",
+          "group": "STATE_DISPLAY_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 114.27,
+            "y": 17.61,
+            "z": 12.75
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "lid_control_button",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "114.2700,17.6100,12.7500",
+            "fdt_definition": "visible face of the R17 lid button",
+            "fdt_legacy_position_mm": "114.2700,17.6100,11.3600"
+          }
+        },
+        {
+          "id": "state:display:status:led:center",
+          "nodeName": "STATUS_LED_CENTER_ANCHOR",
+          "role": "state_indicator",
+          "group": "STATE_DISPLAY_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 35.87,
+            "y": 17.66,
+            "z": 10.33
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "state_indicator",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "35.8700,17.6600,10.3300",
+            "fdt_definition": "visible outer plane of the R17 status diffuser",
+            "fdt_legacy_position_mm": "35.8700,17.6600,11.1800"
+          }
+        },
+        {
+          "id": "deck:interface:front:cutout:mount",
+          "nodeName": "FRONT_CUTOUT_MOUNT_ANCHOR",
+          "role": "front_deck_mount",
+          "group": "DECK_INTERFACE_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "front_deck_mount",
+            "fdt_source": "official-shared-data",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "0.0000,0.0000,0.0000",
+            "fdt_definition": "thermocyclerModuleV2Front cutoutB1"
+          }
+        },
+        {
+          "id": "deck:interface:rear:cutout:mount",
+          "nodeName": "REAR_CUTOUT_MOUNT_ANCHOR",
+          "role": "rear_deck_mount",
+          "group": "DECK_INTERFACE_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 107,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "rear_deck_mount",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "0.0000,107.0000,0.0000",
+            "fdt_definition": "cutoutA1.position - cutoutB1.position"
+          }
+        },
+        {
+          "id": "frame:asset:origin",
+          "nodeName": "ASSET_ORIGIN_ANCHOR",
+          "role": "asset_origin",
+          "group": "FRAME_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "asset_origin",
+            "fdt_source": "official-shared-data",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "0.0000,0.0000,0.0000",
+            "fdt_definition": "cutoutB1 front fixture, assembly local origin"
+          }
+        },
+        {
+          "id": "frame:chassis:lower:front:left",
+          "nodeName": "CHASSIS_LOWER_FRONT_LEFT_ANCHOR",
+          "role": "transformed_chassis_corner",
+          "group": "FRAME_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": -42.13,
+            "y": -0.84,
+            "z": -98
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "transformed_chassis_corner",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "-42.1300,-0.8400,-98.0000",
+            "fdt_definition": "cornerOffsetFromSlot transformed for B1"
+          }
+        },
+        {
+          "id": "deck:interface:b1:caddy:left:fastener:axis",
+          "nodeName": "B1_CADDY_LEFT_FASTENER_AXIS_ANCHOR",
+          "role": "caddy_b1_fastener_axis",
+          "group": "DECK_INTERFACE_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": -97,
+            "y": 43,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "caddy_b1_fastener_axis",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "-97.0000,43.0000,0.0000",
+            "fdt_definition": "Project-registered standard column-1 receiver axis, at deck plane; compared to host in B1."
+          }
+        },
+        {
+          "id": "deck:interface:b1:caddy:right:fastener:axis",
+          "nodeName": "B1_CADDY_RIGHT_FASTENER_AXIS_ANCHOR",
+          "role": "caddy_b1_fastener_axis",
+          "group": "DECK_INTERFACE_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 140.5,
+            "y": 43,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "caddy_b1_fastener_axis",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "140.5000,43.0000,0.0000",
+            "fdt_definition": "Project-registered standard column-1 receiver axis, at deck plane; compared to host in B1."
+          }
+        }
+      ]
+    },
+    {
+      "uri": "models/modules/flex_thermocycler_gen2_r17_lod1.glb",
+      "profile": "module",
+      "rootNodeName": "THERMOCYCLER_MODULE_V2",
+      "source": "glb-extras",
+      "assetMetadata": {
+        "fdt_anchor_schema_version": 2,
+        "fdt_asset_kind": "module",
+        "fdt_asset_revision": "R17 accepted visual baseline; release data revision 1",
+        "fdt_authoring_status": "accepted-stage-baseline",
+        "fdt_lod": 1,
+        "fdt_material_archetype": "module",
+        "fdt_material_revision": "R17 canonical Flex painted finishes",
+        "fdt_mount_role": "front half B1; rear half A1; exhaust duct faces +Y",
+        "fdt_official_definition_key": "thermocyclerModuleV2",
+        "fdt_official_model": "thermocyclerModuleV2",
+        "fdt_official_schema_version": 3,
+        "fdt_position_mm": "0.0000,0.0000,0.0000",
+        "fdt_reference_data": "v10.1.0 / eaeae71",
+        "fdt_reference_frame": "B1 local. X right, Y rear, Z up.",
+        "fdt_rest_state": "lid_closed",
+        "fdt_role": "module_asset",
+        "fdt_source": "project-defined",
+        "fdt_template_version": "R03",
+        "fdt_visual_model_key": "modules/flex_thermocycler_module_v2",
+        "fdt_visual_model_version": "R17"
+      },
+      "anchorGroups": [
+        {
+          "name": "DECK_INTERFACE_ANCHORS",
+          "role": "anchor_group",
+          "source": "unspecified",
+          "anchorCount": 4,
+          "extras": {}
+        },
+        {
+          "name": "FRAME_ANCHORS",
+          "role": "anchor_group",
+          "source": "unspecified",
+          "anchorCount": 2,
+          "extras": {}
+        },
+        {
+          "name": "LABWARE_PLACEMENT_ANCHORS",
+          "role": "anchor_group",
+          "source": "unspecified",
+          "anchorCount": 9,
+          "extras": {}
+        },
+        {
+          "name": "LID_ANCHORS",
+          "role": "anchor_group",
+          "source": "unspecified",
+          "anchorCount": 2,
+          "extras": {}
+        },
+        {
+          "name": "MOVING_PART_ANCHORS",
+          "role": "anchor_group",
+          "source": "unspecified",
+          "anchorCount": 1,
+          "extras": {}
+        },
+        {
+          "name": "STATE_DISPLAY_ANCHORS",
+          "role": "anchor_group",
+          "source": "unspecified",
+          "anchorCount": 2,
+          "extras": {}
+        }
+      ],
+      "summary": {
+        "anchorCount": 20,
+        "anchorGroupCount": 6,
+        "frameAnchorCount": 2,
+        "wellAnchorCount": 0,
+        "stackAnchorCount": 0,
+        "gripperAnchorCount": 0,
+        "explicitPositionCount": 20,
+        "generatedFromOfficialData": false,
+        "missingRequiredGroups": []
+      },
+      "anchors": [
+        {
+          "id": "lid:lid:heated:face:center",
+          "nodeName": "LID_HEATED_FACE_CENTER_ANCHOR",
+          "role": "heated_lid_pad_center",
+          "group": "LID_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 43.875,
+            "y": 110.7,
+            "z": 15.21
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "heated_lid_pad_center",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "43.8750,110.7000,15.2100",
+            "fdt_definition": "R17 red rubber working face center; follows inherited pressure/retraction delta",
+            "fdt_motion_owner": "HEATED_LID_HINGE",
+            "fdt_legacy_position_mm": "43.8750,110.7000,16.3400"
+          }
+        },
+        {
+          "id": "lid:lid:hinge",
+          "nodeName": "LID_HINGE_ANCHOR",
+          "role": "virtual_lid_hinge_x",
+          "group": "LID_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 43.87,
+            "y": 230,
+            "z": 25.55
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "virtual_lid_hinge_x",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "43.8700,230.0000,25.5500",
+            "fdt_definition": "R17 mechanism pivot at rest; project-owned, not an official placement datum",
+            "fdt_legacy_position_mm": "43.8700,207.4000,36.4000"
+          }
+        },
+        {
+          "id": "labware:placement:block:a1:grid:reference",
+          "nodeName": "BLOCK_A1_GRID_REFERENCE_ANCHOR",
+          "role": "projected_plate_grid_axis",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": -5.625,
+            "y": 142.2,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "projected_plate_grid_axis",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "-5.6250,142.2000,10.9600",
+            "fdt_definition": "Tough PCR plate XY axis projected to P.z; not a liquid-handling well"
+          }
+        },
+        {
+          "id": "labware:placement:block:h12:grid:reference",
+          "nodeName": "BLOCK_H12_GRID_REFERENCE_ANCHOR",
+          "role": "projected_plate_grid_axis",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 93.375,
+            "y": 79.2,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "projected_plate_grid_axis",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "93.3750,79.2000,10.9600",
+            "fdt_definition": "Tough PCR plate XY axis projected to P.z; not a liquid-handling well"
+          }
+        },
+        {
+          "id": "labware:placement:labware:interface:center",
+          "nodeName": "LABWARE_INTERFACE_CENTER_ANCHOR",
+          "role": "actual_plate_interface_center",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 43.875,
+            "y": 110.7,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "actual_plate_interface_center",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "43.8750,110.7000,10.9600",
+            "fdt_definition": "module labwareInterface 127.76 x 85.48 centered from P"
+          }
+        },
+        {
+          "id": "labware:placement:labware:placement:front:right",
+          "nodeName": "LABWARE_PLACEMENT_FRONT_RIGHT_ANCHOR",
+          "role": "labware_placement_front_right",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 107.995,
+            "y": 67.96,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "labware_placement_front_right",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "107.9950,67.9600,10.9600",
+            "fdt_definition": "thermocyclerModuleV2 addressable area offset/boundingBox"
+          }
+        },
+        {
+          "id": "labware:placement:labware:placement:origin",
+          "nodeName": "LABWARE_PLACEMENT_ORIGIN_ANCHOR",
+          "role": "labware_placement_origin",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": -20.005,
+            "y": 67.96,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "labware_placement_origin",
+            "fdt_source": "official-shared-data",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "-20.0050,67.9600,10.9600",
+            "fdt_definition": "thermocyclerModuleV2 addressable area offset/boundingBox"
+          }
+        },
+        {
+          "id": "labware:placement:labware:placement:rear:left",
+          "nodeName": "LABWARE_PLACEMENT_REAR_LEFT_ANCHOR",
+          "role": "labware_placement_rear_left",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": -20.005,
+            "y": 153.96,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "labware_placement_rear_left",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "-20.0050,153.9600,10.9600",
+            "fdt_definition": "thermocyclerModuleV2 addressable area offset/boundingBox"
+          }
+        },
+        {
+          "id": "labware:placement:labware:placement:rear:right",
+          "nodeName": "LABWARE_PLACEMENT_REAR_RIGHT_ANCHOR",
+          "role": "labware_placement_rear_right",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 107.995,
+            "y": 153.96,
+            "z": 10.96
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "labware_placement_rear_right",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "107.9950,153.9600,10.9600",
+            "fdt_definition": "thermocyclerModuleV2 addressable area offset/boundingBox"
+          }
+        },
+        {
+          "id": "labware:placement:tough:pcr:v4:seated:origin",
+          "nodeName": "TOUGH_PCR_V4_SEATED_ORIGIN_ANCHOR",
+          "role": "sample_plate_seating_origin",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": -20.005,
+            "y": 67.96,
+            "z": 0.26
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_position_mm": "-20.0050,67.9600,0.2600",
+            "fdt_role": "sample_plate_seating_origin",
+            "fdt_source": "official-derived-helper",
+            "fdt_definition": "Specific Tough full-skirt 200uL v4 reference. Nominal addressable area origin minus stackingOffsetWithModule z 10.7.",
+            "fdt_units": "meters_from_official_mm"
+          }
+        },
+        {
+          "id": "labware:placement:tough:pcr:v4:top:center",
+          "nodeName": "TOUGH_PCR_V4_TOP_CENTER_ANCHOR",
+          "role": "sample_plate_top_center",
+          "group": "LABWARE_PLACEMENT_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 43.875,
+            "y": 110.7,
+            "z": 16.26
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_position_mm": "43.8750,110.7000,16.2600",
+            "fdt_role": "sample_plate_top_center",
+            "fdt_source": "official-derived-helper",
+            "fdt_definition": "Same sample plate origin plus half its XY dimensions and full 16 mm height.",
+            "fdt_units": "meters_from_official_mm"
+          }
+        },
+        {
+          "id": "moving:part:plate:lift:reference",
+          "nodeName": "PLATE_LIFT_REFERENCE_ANCHOR",
+          "role": "plate_lift_reference",
+          "group": "MOVING_PART_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 43.87,
+            "y": 98.6,
+            "z": 8.5
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "plate_lift_reference",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "43.8700,98.6000,8.5000",
+            "fdt_definition": "Separate moving plate-lift fingers; travel not specified",
+            "fdt_motion_owner": "PLATE_LIFT_MECHANISM"
+          }
+        },
+        {
+          "id": "state:display:lid:button:center",
+          "nodeName": "LID_BUTTON_CENTER_ANCHOR",
+          "role": "lid_control_button",
+          "group": "STATE_DISPLAY_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 114.27,
+            "y": 17.61,
+            "z": 12.75
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "lid_control_button",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "114.2700,17.6100,12.7500",
+            "fdt_definition": "visible face of the R17 lid button",
+            "fdt_legacy_position_mm": "114.2700,17.6100,11.3600"
+          }
+        },
+        {
+          "id": "state:display:status:led:center",
+          "nodeName": "STATUS_LED_CENTER_ANCHOR",
+          "role": "state_indicator",
+          "group": "STATE_DISPLAY_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 35.87,
+            "y": 17.66,
+            "z": 10.33
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "state_indicator",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "35.8700,17.6600,10.3300",
+            "fdt_definition": "visible outer plane of the R17 status diffuser",
+            "fdt_legacy_position_mm": "35.8700,17.6600,11.1800"
+          }
+        },
+        {
+          "id": "deck:interface:front:cutout:mount",
+          "nodeName": "FRONT_CUTOUT_MOUNT_ANCHOR",
+          "role": "front_deck_mount",
+          "group": "DECK_INTERFACE_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "front_deck_mount",
+            "fdt_source": "official-shared-data",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "0.0000,0.0000,0.0000",
+            "fdt_definition": "thermocyclerModuleV2Front cutoutB1"
+          }
+        },
+        {
+          "id": "deck:interface:rear:cutout:mount",
+          "nodeName": "REAR_CUTOUT_MOUNT_ANCHOR",
+          "role": "rear_deck_mount",
+          "group": "DECK_INTERFACE_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 107,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "rear_deck_mount",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "0.0000,107.0000,0.0000",
+            "fdt_definition": "cutoutA1.position - cutoutB1.position"
+          }
+        },
+        {
+          "id": "frame:asset:origin",
+          "nodeName": "ASSET_ORIGIN_ANCHOR",
+          "role": "asset_origin",
+          "group": "FRAME_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "asset_origin",
+            "fdt_source": "official-shared-data",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "0.0000,0.0000,0.0000",
+            "fdt_definition": "cutoutB1 front fixture, assembly local origin"
+          }
+        },
+        {
+          "id": "frame:chassis:lower:front:left",
+          "nodeName": "CHASSIS_LOWER_FRONT_LEFT_ANCHOR",
+          "role": "transformed_chassis_corner",
+          "group": "FRAME_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": -42.13,
+            "y": -0.84,
+            "z": -98
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "transformed_chassis_corner",
+            "fdt_source": "official-derived-helper",
+            "fdt_units": "meters_from_official_mm",
+            "fdt_position_mm": "-42.1300,-0.8400,-98.0000",
+            "fdt_definition": "cornerOffsetFromSlot transformed for B1"
+          }
+        },
+        {
+          "id": "deck:interface:b1:caddy:left:fastener:axis",
+          "nodeName": "B1_CADDY_LEFT_FASTENER_AXIS_ANCHOR",
+          "role": "caddy_b1_fastener_axis",
+          "group": "DECK_INTERFACE_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": -97,
+            "y": 43,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "caddy_b1_fastener_axis",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "-97.0000,43.0000,0.0000",
+            "fdt_definition": "Project-registered standard column-1 receiver axis, at deck plane; compared to host in B1."
+          }
+        },
+        {
+          "id": "deck:interface:b1:caddy:right:fastener:axis",
+          "nodeName": "B1_CADDY_RIGHT_FASTENER_AXIS_ANCHOR",
+          "role": "caddy_b1_fastener_axis",
+          "group": "DECK_INTERFACE_ANCHORS",
+          "position": {
+            "frame": "asset-local-mm",
+            "x": 140.5,
+            "y": 43,
+            "z": 0
+          },
+          "source": "fdt-position-mm",
+          "extras": {
+            "fdt_role": "caddy_b1_fastener_axis",
+            "fdt_source": "project-defined",
+            "fdt_units": "meters_from_project_mm",
+            "fdt_position_mm": "140.5000,43.0000,0.0000",
+            "fdt_definition": "Project-registered standard column-1 receiver axis, at deck plane; compared to host in B1."
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

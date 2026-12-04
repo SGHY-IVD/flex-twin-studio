@@ -1,0 +1,11 @@
+{
+  "blender": "4.3.2",
+  "source": "recovered accepted LOD0, not original CAD history",
+  "native": "Blender/Flex_Thermocycler_GEN2_R17_Master.blend",
+  "triangleCount": 608119,
+  "meshObjects": 80,
+  "packedImages": 20,
+  "actionCount": 19,
+  "checkedStaticDatums": 23,
+  "maxStaticDatumErrorMm": 5.841255201755047e-06
+}
