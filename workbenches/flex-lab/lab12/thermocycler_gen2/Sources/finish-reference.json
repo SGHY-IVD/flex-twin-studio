@@ -1,0 +1,119 @@
+{
+  "Temperature GEN2": {
+    "pathFromStage": "deck_fit/GLB/Flex_Temperature_GEN2_LOD0.glb",
+    "referenceGlbSHA256": "5df0cec1e409d2e2a04254ceaea40bf39b52a1a2ff6fb1cb54eec2d860c094ea",
+    "materials": {
+      "R125_CADDY_FASTENER_STEEL": {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.34,
+            0.36,
+            0.35,
+            1
+          ],
+          "metallicFactor": 0.86,
+          "roughnessFactor": 0.38
+        },
+        "extras": {}
+      },
+      "SERIAL_BARCODE_LABEL": {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.57
+        },
+        "extras": {
+          "fdt_material_token": "flex.surface.print"
+        },
+        "textureSha256": "65859db1d05dec6f226d9da8df6d0f48c68268cffc977222c09e0d04f6ee6d3b"
+      },
+      "SERIAL_BARCODE_LABEL_CUT_EDGE": {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.5972017883637634,
+            0.6038273388553378,
+            0.5583403896342679,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.52
+        },
+        "extras": {
+          "fdt_material_token": "flex.surface.print"
+        }
+      }
+    }
+  },
+  "Heater-Shaker GEN1": {
+    "pathFromStage": "deck_fit/GLB/Flex_Heater_Shaker_GEN1_LOD0.glb",
+    "referenceGlbSHA256": "45868daa81d503be3064e4156df6c3251197f49d80297e3a157453ea685a7276",
+    "materials": {
+      "HS3_BLACKENED_FASTENER_STEEL": {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.038,
+            0.04,
+            0.042,
+            1.0
+          ],
+          "metallicFactor": 0.82,
+          "roughnessFactor": 0.33
+        },
+        "extras": {}
+      },
+      "R12_CADDY_SOCKET_HEAD_STEEL": {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.41,
+            0.42,
+            0.42,
+            1.0
+          ],
+          "metallicFactor": 0.83,
+          "roughnessFactor": 0.38
+        },
+        "extras": {
+          "r12Surface": "small-steel"
+        }
+      }
+    }
+  },
+  "Magnetic Block GEN1": {
+    "pathFromStage": "magnetic_block_gen1/GLB/Flex_Magnetic_Block_GEN1_R7_LOD0.glb",
+    "referenceGlbSHA256": "62956d32ab4f2d0705187399274b54155e898d1af7d29f1824daf26241949366",
+    "materials": {
+      "MAG1_BLACK_TAMPER_FOIL": {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.38
+        },
+        "extras": {},
+        "textureSha256": "c51b5730ca51b4443d16fcdff00cb7b2edd9525558e2850db721508b33123e3a"
+      },
+      "MAG2_TAMPER_LAMINATE_EDGE": {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.046,
+            0.052,
+            0.055,
+            1
+          ],
+          "metallicFactor": 0.03,
+          "roughnessFactor": 0.43
+        },
+        "extras": {}
+      }
+    }
+  }
+}
